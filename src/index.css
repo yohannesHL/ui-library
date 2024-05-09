@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import "./styles/theme.css";
+
+@plugin "tailwindcss-animate";
+@plugin "tailwindcss-react-aria-components";
+
+/* Base styles for the UI library */
+@layer base {
+  * {
+    @apply border-border-primary;
+  }
+  body {
+    @apply bg-bg-primary text-text-primary;
+  }
+}

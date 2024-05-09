@@ -15,3 +15,7 @@ export { useClipboard } from "./hooks/use-clipboard";
 
 // Types
 export type { UILibraryConfig, ColorMode } from "./types/config";
+
+// Tailwind CSS
+import './index.css';
+
