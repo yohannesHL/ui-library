@@ -4,8 +4,26 @@ This is a general UI library for React applications.
 
 ## Installation
 
+### From npm (when published)
+
 ```bash
 npm install @yohanneshl/ui-library
+```
+
+### From GitHub
+
+```bash
+npm install github:yohanneshl/ui-library
+```
+
+Or add to your `package.json`:
+
+```json
+{
+  "dependencies": {
+    "@yohanneshl/ui-library": "github:yohanneshl/ui-library"
+  }
+}
 ```
 
 ## Usage
