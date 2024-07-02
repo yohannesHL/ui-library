@@ -6,6 +6,11 @@ export default defineConfig([
       index: "src/index.ts",
     },
     format: ["esm", "cjs"],
+    outExtension({ format }) {
+      return {
+        js: format === "esm" ? ".mjs" : ".js",
+      };
+    },
     dts: true,
     sourcemap: true,
     clean: true,
