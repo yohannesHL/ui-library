@@ -25,7 +25,7 @@ export const Avatar = React.forwardRef<HTMLDivElement, AvatarProps>(
         className={cn(
           "relative flex shrink-0 overflow-hidden rounded-full bg-[hsl(var(--muted))]",
           avatarSizes[size],
-          className
+          className,
         )}
         {...props}
       >
@@ -41,13 +41,13 @@ export const Avatar = React.forwardRef<HTMLDivElement, AvatarProps>(
             {fallback
               ? fallback.slice(0, 2).toUpperCase()
               : alt
-              ? alt.slice(0, 2).toUpperCase()
-              : "?"}
+                ? alt.slice(0, 2).toUpperCase()
+                : "?"}
           </span>
         )}
       </div>
     );
-  }
+  },
 );
 
 Avatar.displayName = "Avatar";

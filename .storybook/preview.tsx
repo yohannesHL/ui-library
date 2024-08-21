@@ -1,14 +1,13 @@
-import type { Preview } from '@storybook/react-vite'
-import React from 'react';
-import '../src/index.css';
-import { ThemeProvider } from '../src/components/base/ThemeProvider';
+import type { Preview } from "@storybook/react-vite";
+import { ThemeProvider } from "../src/components/base/ThemeProvider";
+import "../src/index.css";
 
 const preview: Preview = {
   parameters: {
     controls: {
       matchers: {
-       color: /(background|color)$/i,
-       date: /Date$/i,
+        color: /(background|color)$/i,
+        date: /Date$/i,
       },
     },
 
@@ -16,12 +15,12 @@ const preview: Preview = {
       // 'todo' - show a11y violations in the test UI only
       // 'error' - fail CI on a11y violations
       // 'off' - skip a11y checks entirely
-      test: 'todo'
-    }
+      test: "todo",
+    },
   },
   decorators: [
     (Story) => (
-      <ThemeProvider defaultTheme="light">
+      <ThemeProvider name="default" defaultColorMode="light">
         <div className="min-h-screen bg-bg-primary text-text-primary p-4 antialiased">
           <Story />
         </div>

@@ -1,10 +1,14 @@
-export * from "./Button";
-export * from "./Input";
-export * from "./Badge";
-export * from "./Checkbox";
-export * from "./Switch";
-export * from "./Select";
-export * from "./Dialog";
-export * from "./Tooltip";
-export * from "./Avatar";
-export * from "./Tabs";
+// Base components
+export * from "./base";
+
+// Form components
+export * from "./form";
+
+// Feedback components
+export * from "./feedback";
+
+// Data display components
+export * from "./data-display";
+
+// Container components
+export * from "./containers";

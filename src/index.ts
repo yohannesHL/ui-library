@@ -7,15 +7,25 @@ export * from "./themes";
 // Utils
 export { cn } from "./utils/cn";
 export { cx, sortCx } from "./utils/cx";
-export { isFunctionComponent, isClassComponent, isForwardRefComponent, isReactComponent } from "./utils/is-react-component";
+export {
+  isClassComponent,
+  isForwardRefComponent,
+  isFunctionComponent,
+  isReactComponent,
+} from "./utils/is-react-component";
 
 // Hooks
+export { useTheme } from "./components/base/ThemeProvider";
 export { useBreakpoint } from "./hooks/use-breakpoint";
 export { useClipboard } from "./hooks/use-clipboard";
 
 // Types
-export type { UILibraryConfig, ColorMode } from "./types/config";
+export type {
+  ThemeProviderProps,
+  ThemeProviderState,
+} from "./components/base/ThemeProvider";
+export type { Theme, ThemeColors } from "./themes/types";
+export type { ColorMode, UILibraryConfig } from "./types/config";
 
 // Tailwind CSS
-import './index.css';
-
+import "./index.css";

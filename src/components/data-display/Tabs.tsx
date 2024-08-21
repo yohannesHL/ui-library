@@ -1,8 +1,8 @@
 import React from "react";
 import {
   Tabs as AriaTabs,
-  TabList,
   Tab,
+  TabList,
   TabPanel,
   type TabsProps as AriaTabsProps,
 } from "react-aria-components";
@@ -21,16 +21,24 @@ export interface TabsProps extends AriaTabsProps {
   listClassName?: string;
 }
 
-export function Tabs({ tabs, className, listClassName, children, ...props }: TabsProps) {
+export function Tabs({
+  tabs,
+  className,
+  listClassName,
+  children,
+  ...props
+}: TabsProps) {
   return (
     <AriaTabs className={cn("flex flex-col gap-2", className)} {...props}>
       {tabs ? (
         <>
-          <TabList className={cn(
-            "inline-flex h-10 items-center justify-center rounded-[var(--radius)] bg-[hsl(var(--muted))] p-1",
-            "text-[hsl(var(--muted-foreground))]",
-            listClassName
-          )}>
+          <TabList
+            className={cn(
+              "inline-flex h-10 items-center justify-center rounded-[var(--radius)] bg-[hsl(var(--muted))] p-1",
+              "text-[hsl(var(--muted-foreground))]",
+              listClassName,
+            )}
+          >
             {tabs.map((tab) => (
               <Tab
                 key={tab.id}
@@ -41,7 +49,7 @@ export function Tabs({ tabs, className, listClassName, children, ...props }: Tab
                   "text-sm font-medium transition-all",
                   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[hsl(var(--ring))] focus-visible:ring-offset-2",
                   "disabled:pointer-events-none disabled:opacity-50",
-                  "rac-selected:bg-[hsl(var(--background))] rac-selected:text-[hsl(var(--foreground))] rac-selected:shadow-sm"
+                  "rac-selected:bg-[hsl(var(--background))] rac-selected:text-[hsl(var(--foreground))] rac-selected:shadow-sm",
                 )}
               >
                 {tab.label}
