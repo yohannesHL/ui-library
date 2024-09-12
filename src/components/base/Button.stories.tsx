@@ -9,9 +9,9 @@ const meta = {
   },
   tags: ["autodocs"],
   argTypes: {
-    variant: {
+    color: {
       control: "select",
-      options: ["primary", "secondary", "danger"],
+      options: ["primary", "secondary", "primary-destructive"],
     },
     isDisabled: {
       control: "boolean",
@@ -24,28 +24,28 @@ type Story = StoryObj<typeof meta>;
 
 export const Primary: Story = {
   args: {
-    variant: "primary",
+    color: "primary",
     children: "Primary Button",
   },
 };
 
 export const Secondary: Story = {
   args: {
-    variant: "secondary",
+    color: "secondary",
     children: "Secondary Button",
   },
 };
 
 export const Destructive: Story = {
   args: {
-    variant: "destructive",
+    color: "primary-destructive",
     children: "Destructive Button",
   },
 };
 
 export const Disabled: Story = {
   args: {
-    variant: "primary",
+    color: "primary",
     isDisabled: true,
     children: "Disabled Button",
   },

@@ -41,12 +41,20 @@
     "tailwindcss": ">=3"
   },
   "dependencies": {
+    "@react-aria/utils": "^3.34.0",
+    "@react-stately/utils": "^3.12.0",
     "@tailwindcss/typography": "^0.5.19",
     "@untitledui/icons": "^0.0.22",
     "clsx": "latest",
+    "input-otp": "^1.4.2",
+    "motion": "^12.38.0",
     "prompts": "latest",
-    "react-aria-components": "latest",
-    "tailwind-merge": "latest",
+    "qr-code-styling": "^1.9.2",
+    "react-aria": "^3.48.0",
+    "react-aria-components": "^1.17.0",
+    "react-hook-form": "^7.73.1",
+    "react-image-crop": "^11.0.10",
+    "tailwind-merge": "^3.5.0",
     "tailwindcss-animate": "latest",
     "tailwindcss-react-aria-components": "^1.2.0"
   },
