@@ -9,8 +9,8 @@ import {
   ListBoxItem as AriaListBoxItem,
   Text as AriaText,
 } from "react-aria-components";
-import type { SelectItemType } from "./select-shared";
-import { SelectContext } from "./select-shared";
+import type { SelectItemType } from "./SelectShared";
+import { SelectContext } from "./SelectShared";
 
 const sizes = {
   sm: {

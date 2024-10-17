@@ -1,13 +1,13 @@
 import { Avatar } from "@/components/base/avatar/Avatar";
 import type { IconComponentType } from "@/components/base/badges/badge-types";
-import { HintText } from "@/components/base/input/hint-text";
+import { HintText } from "@/components/base/input/HintText";
 import { Label } from "@/components/base/input/label";
 import { Popover } from "@/components/base/select/popover";
 import {
   type SelectItemType,
   sizes,
-} from "@/components/base/select/select-shared";
-import { TagCloseX } from "@/components/base/tags/base-components/tag-close-x";
+} from "@/components/base/select/SelectShared";
+import { TagCloseX } from "@/components/base/tags/base-components/TagCloseX";
 import { useResizeObserver } from "@/hooks/use-resize-observer";
 import { cx } from "@/utils/cx";
 import { SearchLg } from "@untitledui/icons";

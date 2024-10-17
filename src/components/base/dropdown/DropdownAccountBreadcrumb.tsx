@@ -7,7 +7,7 @@ import {
   Button as AriaButton,
   MenuItem as AriaMenuItem,
 } from "react-aria-components";
-import { RadioButtonBase } from "../radio-buttons/radio-buttons";
+import { RadioButtonBase } from "../radio-buttons/RadioButtons";
 
 const accounts = [
   {

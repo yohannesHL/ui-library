@@ -1,7 +1,7 @@
 import { Badge } from "@/components/base/badges/Badges";
 import { Toggle } from "@/components/base/toggle/Toggle";
-import { BackgroundStripes } from "@/components/marketing/header-section/base-components/background-stripes";
-import { PricingTierCardIcon } from "@/components/marketing/pricing-sections/base-components/pricing-tier-card";
+import { BackgroundStripes } from "@/components/marketing/header-section/base-components/BackgroundStripes";
+import { PricingTierCardIcon } from "@/components/marketing/pricing-sections/base-components/PricingTierCard";
 import { LayersThree01, LayersTwo01, Zap } from "@untitledui/icons";
 import { useState } from "react";
 

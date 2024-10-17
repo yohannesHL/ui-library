@@ -1,4 +1,4 @@
-import { HintText } from "@/components/base/input/hint-text";
+import { HintText } from "@/components/base/input/HintText";
 import type { InputProps } from "@/components/base/input/Input";
 import { InputBase, TextField } from "@/components/base/input/Input";
 import { Label } from "@/components/base/input/label";

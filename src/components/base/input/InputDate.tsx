@@ -18,7 +18,7 @@ import {
   type DateValue,
 } from "react-aria-components";
 import { Tooltip, TooltipTrigger } from "../tooltip/Tooltip";
-import { HintText } from "./hint-text";
+import { HintText } from "./HintText";
 import { Label } from "./label";
 
 const DateFieldContext = createContext<{

@@ -1,6 +1,6 @@
 import { Button } from "@/components/base/buttons/Button";
 import { InputBase } from "@/components/base/input/Input";
-import { InputGroup } from "@/components/base/input/input-group";
+import { InputGroup } from "@/components/base/input/InputGroup";
 import { cx } from "@/utils/cx";
 import type { ReactNode } from "react";
 import { useRef, useState } from "react";

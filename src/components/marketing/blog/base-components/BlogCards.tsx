@@ -1,5 +1,5 @@
 import { Avatar } from "@/components/base/avatar/Avatar";
-import { BadgeGroup } from "@/components/base/badges/badge-groups";
+import { BadgeGroup } from "@/components/base/badges/BadgeGroup";
 import { Badge, type BadgeColor } from "@/components/base/badges/Badges";
 import { Button } from "@/components/base/buttons/Button";
 import { cx } from "@/utils/cx";

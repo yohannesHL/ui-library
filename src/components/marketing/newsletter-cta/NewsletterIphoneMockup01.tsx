@@ -1,7 +1,7 @@
 import { Button } from "@/components/base/buttons/Button";
 import { Form } from "@/components/base/form/Form";
 import { Input } from "@/components/base/input/Input";
-import { IPhoneMockup } from "@/components/shared-assets/iphone-mockup";
+import { IPhoneMockup } from "@/components/shared-assets/IphoneMockup";
 
 export const NewsletterIPhoneMockup01 = () => {
   return (

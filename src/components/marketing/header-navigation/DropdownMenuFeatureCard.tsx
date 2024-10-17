@@ -1,7 +1,7 @@
 import { Button } from "@/components/base/buttons/Button";
 import { BookClosed, FileCode01, PlayCircle, Stars02 } from "@untitledui/icons";
-import { NavMenuItemLink } from "./base-components/nav-menu-item";
-import { FeatureCardVertical } from "./base-components/nav-menu-item-card";
+import { NavMenuItemLink } from "./base-components/NavMenuItem";
+import { FeatureCardVertical } from "./base-components/NavMenuItemCard";
 
 const items = [
   {

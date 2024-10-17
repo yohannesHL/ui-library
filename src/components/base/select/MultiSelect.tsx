@@ -1,7 +1,7 @@
 import { Button } from "@/components/base/buttons/Button";
-import { HintText } from "@/components/base/input/hint-text";
+import { HintText } from "@/components/base/input/HintText";
 import { Label } from "@/components/base/input/label";
-import { FeaturedIcon } from "@/components/foundations/featured-icon/featured-icon";
+import { FeaturedIcon } from "@/components/foundations/featured-icon/FeaturedIcon";
 import { cx } from "@/utils/cx";
 import { ChevronDown, SearchLg } from "@untitledui/icons";
 import type { ReactNode, RefAttributes } from "react";
@@ -18,13 +18,13 @@ import {
   Popover as AriaPopover,
   SearchField as AriaSearchField,
 } from "react-aria-components";
-import { SelectItem } from "./select-item";
+import { SelectItem } from "./SelectItem";
 import {
   type CommonProps,
   SelectContext,
   type SelectItemType,
   sizes,
-} from "./select-shared";
+} from "./SelectShared
 
 const searchSizes = {
   sm: {

@@ -1,4 +1,4 @@
-import { HintText } from "@/components/base/input/hint-text";
+import { HintText } from "@/components/base/input/HintText";
 import { Label } from "@/components/base/input/label";
 import { Tag, TagGroup, TagList } from "@/components/base/tags/tags";
 import { Tooltip, TooltipTrigger } from "@/components/base/tooltip/Tooltip";

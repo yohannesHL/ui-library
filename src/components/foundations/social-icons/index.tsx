@@ -1,4 +1,4 @@
-export { default as AngelList } from "./angel-list";
+export { default as AngelList } from "./AngelList";
 export { default as Apple } from "./apple";
 export { default as Clubhouse } from "./clubhouse";
 export { default as Discord } from "./discord";

@@ -1,4 +1,4 @@
-import { Dot } from "@/components/foundations/dot-icon";
+import { Dot } from "@/components/foundations/DotIcon";
 import { cx } from "@/utils/cx";
 import { X as CloseX } from "@untitledui/icons";
 import type { MouseEventHandler, ReactNode } from "react";

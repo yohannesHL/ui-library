@@ -12,7 +12,7 @@ import {
   type DateValue,
 } from "react-aria-components";
 import { Button } from "../buttons/Button";
-import { HintText } from "./hint-text";
+import { HintText } from "./HintText";
 import { Label } from "./label";
 
 const NumberFieldContext = createContext<{

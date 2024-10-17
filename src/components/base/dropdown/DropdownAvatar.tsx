@@ -14,7 +14,7 @@ import {
 import { useState } from "react";
 import type { Selection } from "react-aria-components";
 import { Button as AriaButton, SubmenuTrigger } from "react-aria-components";
-import { AvatarLabelGroup } from "../avatar/avatar-label-group";
+import { AvatarLabelGroup } from "../avatar/AvatarLabelGroup";
 
 export const DropdownAvatar = () => {
   const [selectedTheme, setSelectedTheme] = useState<Selection>(
