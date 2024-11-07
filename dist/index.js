@@ -2,7 +2,7 @@
 
 var tailwindMerge = require('tailwind-merge');
 var icons = require('@untitledui/icons');
-var React2 = require('react');
+var React3 = require('react');
 var reactAriaComponents = require('react-aria-components');
 var jsxRuntime = require('react/jsx-runtime');
 var utils = require('@react-aria/utils');
@@ -14,7 +14,7 @@ var ReactCrop = require('react-image-crop');
 
 function _interopDefault (e) { return e && e.__esModule ? e : { default: e }; }
 
-var React2__default = /*#__PURE__*/_interopDefault(React2);
+var React3__default = /*#__PURE__*/_interopDefault(React3);
 var QRCodeStyling__default = /*#__PURE__*/_interopDefault(QRCodeStyling);
 var ReactCrop__default = /*#__PURE__*/_interopDefault(ReactCrop);
 
@@ -253,7 +253,7 @@ var Avatar = ({
   className,
   contentClassName
 }) => {
-  const [isFailed, setIsFailed] = React2.useState(false);
+  const [isFailed, setIsFailed] = React3.useState(false);
   const canShowImage = src && !isFailed;
   const renderMainContent = () => {
     if (canShowImage) {
@@ -553,7 +553,7 @@ var initialState = {
   setColorMode: () => null,
   availableThemes: themeNames
 };
-var ThemeProviderContext = React2.createContext(initialState);
+var ThemeProviderContext = React3.createContext(initialState);
 function getSystemColorMode() {
   if (typeof window === "undefined") return "light";
   return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
@@ -578,20 +578,20 @@ function ThemeProvider({
   defaultColorMode = "system",
   storageKey = "ui-color-mode"
 }) {
-  const [themeId, setThemeId] = React2.useState(name);
-  const [colorMode, setColorModeState] = React2.useState(() => {
+  const [themeId, setThemeId] = React3.useState(name);
+  const [colorMode, setColorModeState] = React3.useState(() => {
     if (typeof window === "undefined") return defaultColorMode;
     return localStorage.getItem(storageKey) || defaultColorMode;
   });
-  const [systemMode, setSystemMode] = React2.useState(
+  const [systemMode, setSystemMode] = React3.useState(
     getSystemColorMode
   );
-  const theme = React2.useMemo(() => themes[themeId] ?? themes.default, [themeId]);
-  const resolvedColorMode = React2.useMemo(
+  const theme = React3.useMemo(() => themes[themeId] ?? themes.default, [themeId]);
+  const resolvedColorMode = React3.useMemo(
     () => colorMode === "system" ? systemMode : colorMode,
     [colorMode, systemMode]
   );
-  React2.useEffect(() => {
+  React3.useEffect(() => {
     const mediaQuery = window.matchMedia("(prefers-color-scheme: dark)");
     const handler = (e) => {
       setSystemMode(e.matches ? "dark" : "light");
@@ -599,15 +599,15 @@ function ThemeProvider({
     mediaQuery.addEventListener("change", handler);
     return () => mediaQuery.removeEventListener("change", handler);
   }, []);
-  React2.useEffect(() => {
+  React3.useEffect(() => {
     applyThemeToDOM(theme, resolvedColorMode);
   }, [theme, resolvedColorMode]);
-  React2.useEffect(() => {
+  React3.useEffect(() => {
     if (name !== themeId) {
       setThemeId(name);
     }
   }, [name]);
-  const setTheme = React2.useCallback((newThemeId) => {
+  const setTheme = React3.useCallback((newThemeId) => {
     if (themes[newThemeId]) {
       setThemeId(newThemeId);
     } else {
@@ -616,14 +616,14 @@ function ThemeProvider({
       );
     }
   }, []);
-  const setColorMode = React2.useCallback(
+  const setColorMode = React3.useCallback(
     (mode) => {
       localStorage.setItem(storageKey, mode);
       setColorModeState(mode);
     },
     [storageKey]
   );
-  const value = React2.useMemo(
+  const value = React3.useMemo(
     () => ({
       theme,
       themeId,
@@ -638,7 +638,7 @@ function ThemeProvider({
   return /* @__PURE__ */ jsxRuntime.jsx(ThemeProviderContext.Provider, { value, children });
 }
 function useTheme() {
-  const context = React2.useContext(ThemeProviderContext);
+  const context = React3.useContext(ThemeProviderContext);
   if (context === void 0) {
     throw new Error("useTheme must be used within a ThemeProvider");
   }
@@ -800,7 +800,7 @@ var BadgeGroup = ({
       /* @__PURE__ */ jsxRuntime.jsxs("span", { className: addonClasses, children: [
         addonText,
         isReactComponent(IconTrailing) && /* @__PURE__ */ jsxRuntime.jsx(IconTrailing, { className: iconClasses }),
-        React2.isValidElement(IconTrailing) && IconTrailing
+        React3.isValidElement(IconTrailing) && IconTrailing
       ] })
     ] });
   }
@@ -811,10 +811,214 @@ var BadgeGroup = ({
     ] }),
     children,
     isReactComponent(IconTrailing) && /* @__PURE__ */ jsxRuntime.jsx(IconTrailing, { className: iconClasses }),
-    React2.isValidElement(IconTrailing) && IconTrailing
+    React3.isValidElement(IconTrailing) && IconTrailing
   ] });
 };
 var styles3 = sortCx({
+  common: {
+    root: [
+      "group relative inline-flex h-max cursor-pointer items-center justify-center whitespace-nowrap outline-brand transition duration-100 ease-linear before:absolute focus-visible:outline-2 focus-visible:outline-offset-2",
+      // When button is used within `InputGroup`
+      "in-data-input-wrapper:shadow-xs in-data-input-wrapper:focus:!z-50 in-data-input-wrapper:in-data-leading:-mr-px in-data-input-wrapper:in-data-leading:rounded-r-none in-data-input-wrapper:in-data-leading:before:rounded-r-none in-data-input-wrapper:in-data-trailing:-ml-px in-data-input-wrapper:in-data-trailing:rounded-l-none in-data-input-wrapper:in-data-trailing:before:rounded-l-none",
+      // Disabled styles
+      "disabled:cursor-not-allowed disabled:opacity-50 in-data-input-wrapper:disabled:opacity-100",
+      // Same as `icon` but for SSR icons that cannot be passed to the client as functions.
+      "*:data-icon:pointer-events-none *:data-icon:size-5 *:data-icon:shrink-0 *:data-icon:transition-inherit-all"
+    ].join(" "),
+    icon: "pointer-events-none size-5 shrink-0 transition-inherit-all"
+  },
+  sizes: {
+    xs: {
+      root: [
+        "gap-1 rounded-lg px-2.5 py-1.5 text-sm font-semibold before:rounded-[7px] data-icon-only:p-2",
+        "in-data-input-wrapper:px-3.5 in-data-input-wrapper:py-2.5 in-data-input-wrapper:data-icon-only:p-2.5",
+        "*:data-icon:size-4 *:data-icon:stroke-[2.25px]"
+      ].join(" "),
+      linkRoot: "gap-1 *:data-text:underline-offset-3"
+    },
+    sm: {
+      root: [
+        "gap-1 rounded-lg px-3 py-2 text-sm font-semibold before:rounded-[7px] data-icon-only:p-2",
+        "in-data-input-wrapper:px-3.5 in-data-input-wrapper:py-2.5 in-data-input-wrapper:data-icon-only:p-2.5"
+      ].join(" "),
+      linkRoot: "gap-1 *:data-text:underline-offset-3"
+    },
+    md: {
+      root: [
+        "gap-1 rounded-lg px-3.5 py-2.5 text-sm font-semibold before:rounded-[7px] data-icon-only:p-2.5",
+        "in-data-input-wrapper:gap-1.5 in-data-input-wrapper:px-4 in-data-input-wrapper:text-md in-data-input-wrapper:data-icon-only:p-3"
+      ].join(" "),
+      linkRoot: "gap-1 *:data-text:underline-offset-4"
+    },
+    lg: {
+      root: "gap-1.5 rounded-lg px-4 py-2.5 text-md font-semibold before:rounded-[7px] data-icon-only:p-3",
+      linkRoot: "gap-1.5 *:data-text:underline-offset-4"
+    },
+    xl: {
+      root: "gap-1.5 rounded-lg px-4.5 py-3 text-md font-semibold before:rounded-[7px] data-icon-only:p-3.5",
+      linkRoot: "gap-1.5 *:data-text:underline-offset-4"
+    }
+  },
+  colors: {
+    primary: {
+      root: [
+        "bg-brand-solid text-white shadow-xs-skeuomorphic ring-1 ring-transparent ring-inset hover:bg-brand-solid_hover data-loading:bg-brand-solid_hover",
+        // Inner border gradient
+        "before:absolute before:inset-px before:border before:border-white/12 before:mask-b-from-0%",
+        // Icon styles
+        "*:data-icon:text-white/60 hover:*:data-icon:text-white/70"
+      ].join(" ")
+    },
+    secondary: {
+      root: [
+        "bg-primary text-secondary shadow-xs-skeuomorphic ring-1 ring-primary ring-inset hover:bg-primary_hover hover:text-secondary_hover data-loading:bg-primary_hover",
+        // Icon styles
+        "*:data-icon:text-fg-quaternary hover:*:data-icon:text-fg-quaternary_hover"
+      ].join(" ")
+    },
+    tertiary: {
+      root: [
+        "text-tertiary hover:bg-primary_hover hover:text-tertiary_hover data-loading:bg-primary_hover",
+        // Icon styles
+        "*:data-icon:text-fg-quaternary hover:*:data-icon:text-fg-quaternary_hover"
+      ].join(" ")
+    },
+    "link-color": {
+      root: [
+        "justify-normal rounded p-0! text-brand-secondary hover:text-brand-secondary_hover",
+        // Inner text underline
+        "*:data-text:underline *:data-text:decoration-transparent hover:*:data-text:decoration-fg-brand-secondary_alt",
+        // Icon styles
+        "*:data-icon:text-fg-brand-secondary_alt hover:*:data-icon:text-fg-brand-secondary_hover"
+      ].join(" ")
+    },
+    "link-gray": {
+      root: [
+        "justify-normal rounded p-0! text-tertiary hover:text-tertiary_hover",
+        // Inner text underline
+        "*:data-text:underline *:data-text:decoration-transparent hover:*:data-text:decoration-fg-quaternary",
+        // Icon styles
+        "*:data-icon:text-fg-quaternary hover:*:data-icon:text-fg-quaternary_hover"
+      ].join(" ")
+    },
+    "primary-destructive": {
+      root: [
+        "bg-error-solid text-white shadow-xs-skeuomorphic ring-1 ring-transparent outline-error ring-inset hover:bg-error-solid_hover data-loading:bg-error-solid_hover",
+        // Inner border gradient
+        "before:absolute before:inset-px before:border before:border-white/12 before:mask-b-from-0%",
+        // Icon styles
+        "*:data-icon:text-white/60 hover:*:data-icon:text-white/70"
+      ].join(" ")
+    },
+    "secondary-destructive": {
+      root: [
+        "bg-primary text-error-primary shadow-xs-skeuomorphic ring-1 ring-error_subtle outline-error ring-inset hover:bg-error-primary hover:text-error-primary_hover data-loading:bg-error-primary",
+        // Icon styles
+        "*:data-icon:text-fg-error-secondary hover:*:data-icon:text-fg-error-primary"
+      ].join(" ")
+    },
+    "tertiary-destructive": {
+      root: [
+        "text-error-primary outline-error hover:bg-error-primary hover:text-error-primary_hover data-loading:bg-error-primary",
+        // Icon styles
+        "*:data-icon:text-fg-error-secondary hover:*:data-icon:text-fg-error-primary"
+      ].join(" ")
+    },
+    "link-destructive": {
+      root: [
+        "justify-normal rounded p-0! text-error-primary outline-error hover:text-error-primary_hover",
+        // Inner text underline
+        "*:data-text:underline *:data-text:decoration-transparent *:data-text:underline-offset-2 hover:*:data-text:decoration-current",
+        // Icon styles
+        "*:data-icon:text-fg-error-secondary hover:*:data-icon:text-fg-error-primary"
+      ].join(" ")
+    }
+  }
+});
+var Button = ({
+  size = "sm",
+  color = "primary",
+  children,
+  className,
+  noTextPadding,
+  iconLeading: IconLeading,
+  iconTrailing: IconTrailing,
+  isDisabled: disabled,
+  isLoading: loading,
+  showTextWhileLoading,
+  ...otherProps
+}) => {
+  const href = "href" in otherProps ? otherProps.href : void 0;
+  const Component = href ? reactAriaComponents.Link : reactAriaComponents.Button;
+  const isIcon = (IconLeading || IconTrailing) && !children;
+  const isLinkType = ["link-gray", "link-color", "link-destructive"].includes(color);
+  noTextPadding = isLinkType || noTextPadding;
+  let props = {};
+  if (href) {
+    props = {
+      ...otherProps,
+      href: disabled ? void 0 : href
+    };
+  } else {
+    props = {
+      ...otherProps,
+      type: otherProps.type || "button",
+      isPending: loading
+    };
+  }
+  return /* @__PURE__ */ jsxRuntime.jsxs(
+    Component,
+    {
+      "data-loading": loading ? true : void 0,
+      "data-icon-only": isIcon ? true : void 0,
+      ...props,
+      isDisabled: disabled,
+      className: cx(
+        styles3.common.root,
+        styles3.sizes[size].root,
+        styles3.colors[color].root,
+        isLinkType && styles3.sizes[size].linkRoot,
+        (loading || href && (disabled || loading)) && "pointer-events-none",
+        // If in `loading` state, hide everything except the loading icon (and text if `showTextWhileLoading` is true).
+        loading && (showTextWhileLoading ? "[&>*:not([data-icon=loading]):not([data-text])]:hidden" : "[&>*:not([data-icon=loading])]:invisible"),
+        className
+      ),
+      children: [
+        React3.isValidElement(IconLeading) && IconLeading,
+        isReactComponent(IconLeading) && /* @__PURE__ */ jsxRuntime.jsx(IconLeading, { "data-icon": "leading", className: styles3.common.icon }),
+        loading && /* @__PURE__ */ jsxRuntime.jsxs(
+          "svg",
+          {
+            fill: "none",
+            "data-icon": "loading",
+            viewBox: "0 0 20 20",
+            className: cx(styles3.common.icon, !showTextWhileLoading && "absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"),
+            children: [
+              /* @__PURE__ */ jsxRuntime.jsx("circle", { className: "stroke-current opacity-30", cx: "10", cy: "10", r: "8", fill: "none", strokeWidth: "2" }),
+              /* @__PURE__ */ jsxRuntime.jsx(
+                "circle",
+                {
+                  className: "origin-center animate-spin stroke-current",
+                  cx: "10",
+                  cy: "10",
+                  r: "8",
+                  fill: "none",
+                  strokeWidth: "2",
+                  strokeDasharray: "12.5 50",
+                  strokeLinecap: "round"
+                }
+              )
+            ]
+          }
+        ),
+        children && /* @__PURE__ */ jsxRuntime.jsx("span", { "data-text": true, className: cx("transition-inherit-all", !noTextPadding && "px-0.5"), children }),
+        React3.isValidElement(IconTrailing) && IconTrailing,
+        isReactComponent(IconTrailing) && /* @__PURE__ */ jsxRuntime.jsx(IconTrailing, { "data-icon": "trailing", className: styles3.common.icon })
+      ]
+    }
+  );
+};
+var styles4 = sortCx({
   common: {
     root: [
       "group/button-group inline-flex h-max cursor-pointer items-center bg-primary font-semibold whitespace-nowrap text-secondary shadow-skeuomorphic ring-1 ring-primary outline-brand transition duration-100 ease-linear ring-inset",
@@ -842,7 +1046,7 @@ var styles3 = sortCx({
     }
   }
 });
-var ButtonGroupContext = React2.createContext({ size: "md" });
+var ButtonGroupContext = React3.createContext({ size: "md" });
 var ButtonGroupItem = ({
   iconLeading: IconLeading,
   iconTrailing: IconTrailing,
@@ -850,7 +1054,7 @@ var ButtonGroupItem = ({
   className,
   ...otherProps
 }) => {
-  const context = React2.useContext(ButtonGroupContext);
+  const context = React3.useContext(ButtonGroupContext);
   if (!context) {
     throw new Error("ButtonGroupItem must be used within a ButtonGroup component");
   }
@@ -862,13 +1066,13 @@ var ButtonGroupItem = ({
       ...otherProps,
       "data-icon-only": isIcon ? true : void 0,
       "data-icon-leading": IconLeading ? true : void 0,
-      className: cx(styles3.common.root, styles3.sizes[size].root, className),
+      className: cx(styles4.common.root, styles4.sizes[size].root, className),
       children: [
-        isReactComponent(IconLeading) && /* @__PURE__ */ jsxRuntime.jsx(IconLeading, { className: cx(styles3.common.icon, styles3.sizes[size].icon) }),
-        React2.isValidElement(IconLeading) && IconLeading,
+        isReactComponent(IconLeading) && /* @__PURE__ */ jsxRuntime.jsx(IconLeading, { className: cx(styles4.common.icon, styles4.sizes[size].icon) }),
+        React3.isValidElement(IconLeading) && IconLeading,
         children,
-        isReactComponent(IconTrailing) && /* @__PURE__ */ jsxRuntime.jsx(IconTrailing, { className: cx(styles3.common.icon, styles3.sizes[size].icon) }),
-        React2.isValidElement(IconTrailing) && IconTrailing
+        isReactComponent(IconTrailing) && /* @__PURE__ */ jsxRuntime.jsx(IconTrailing, { className: cx(styles4.common.icon, styles4.sizes[size].icon) }),
+        React3.isValidElement(IconTrailing) && IconTrailing
       ]
     }
   );
@@ -1845,7 +2049,7 @@ var Checkbox = ({
   );
 };
 Checkbox.displayName = "Checkbox";
-var RadioGroupContext = React2.createContext(null);
+var RadioGroupContext = React3.createContext(null);
 var RadioButtonBase = ({ className, isFocusVisible, isSelected, isDisabled, size = "sm" }) => {
   return /* @__PURE__ */ jsxRuntime.jsx(
     "div",
@@ -1865,7 +2069,7 @@ var RadioButtonBase = ({ className, isFocusVisible, isSelected, isDisabled, size
 };
 RadioButtonBase.displayName = "RadioButtonBase";
 var RadioButton = ({ label, hint, className, size = "sm", ...ariaRadioProps }) => {
-  const context = React2.useContext(RadioGroupContext);
+  const context = React3.useContext(RadioGroupContext);
   size = context?.size ?? size;
   const sizes13 = {
     sm: {
@@ -1971,7 +2175,7 @@ var ToggleBase = ({ className, isHovered, isDisabled, isFocusVisible, isSelected
     }
   );
 };
-var styles4 = {
+var styles5 = {
   sm: {
     root: "gap-2",
     textWrapper: "",
@@ -1993,7 +2197,7 @@ var Toggle = ({ label, hint, className, size = "sm", slim, ...ariaSwitchProps })
       className: (state) => cx(
         "flex w-max items-start",
         state.isDisabled && "cursor-not-allowed",
-        styles4[size].root,
+        styles5[size].root,
         typeof className === "function" ? className(state) : className
       ),
       children: ({ isSelected, isDisabled, isFocusVisible, isHovered }) => /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
@@ -2009,9 +2213,9 @@ var Toggle = ({ label, hint, className, size = "sm", slim, ...ariaSwitchProps })
             className: slim ? "mt-0.5" : ""
           }
         ),
-        (label || hint) && /* @__PURE__ */ jsxRuntime.jsxs("div", { className: cx("flex flex-col", styles4[size].textWrapper), children: [
-          label && /* @__PURE__ */ jsxRuntime.jsx("p", { className: cx("text-secondary select-none", styles4[size].label), children: label }),
-          hint && /* @__PURE__ */ jsxRuntime.jsx("span", { className: cx("text-tertiary", styles4[size].hint), onClick: (event) => event.stopPropagation(), children: hint })
+        (label || hint) && /* @__PURE__ */ jsxRuntime.jsxs("div", { className: cx("flex flex-col", styles5[size].textWrapper), children: [
+          label && /* @__PURE__ */ jsxRuntime.jsx("p", { className: cx("text-secondary select-none", styles5[size].label), children: label }),
+          hint && /* @__PURE__ */ jsxRuntime.jsx("span", { className: cx("text-tertiary", styles5[size].hint), onClick: (event) => event.stopPropagation(), children: hint })
         ] })
       ] })
     }
@@ -2066,7 +2270,7 @@ var accounts = [
   }
 ];
 var DropdownAccountBreadcrumb = () => {
-  const [selectedAccountKey, setSelectedAccountKey] = React2.useState("caitlyn");
+  const [selectedAccountKey, setSelectedAccountKey] = React3.useState("caitlyn");
   const selectedAccount = accounts.find(
     (account) => account.id === selectedAccountKey
   );
@@ -2143,10 +2347,10 @@ var DropdownAccountBreadcrumb = () => {
 };
 var FileTrigger = (props) => {
   const { children, onSelect, acceptedFileTypes, allowsMultiple, defaultCamera, acceptDirectory, ...rest } = props;
-  const inputRef = React2.useRef(null);
+  const inputRef = React3.useRef(null);
   const domProps = utils.filterDOMProps(rest);
-  const clonableElement = React2__default.default.Children.only(children);
-  const mainElement = React2.cloneElement(clonableElement, {
+  const clonableElement = React3__default.default.Children.only(children);
+  const mainElement = React3.cloneElement(clonableElement, {
     onClick: () => {
       if (inputRef.current?.value) {
         inputRef.current.value = "";
@@ -2172,7 +2376,7 @@ var FileTrigger = (props) => {
     )
   ] });
 };
-var FormFieldContext = React2.createContext({});
+var FormFieldContext = React3.createContext({});
 var HookForm = ({ form, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx(reactHookForm.FormProvider, { ...form, children: /* @__PURE__ */ jsxRuntime.jsx(reactAriaComponents.Form, { ...props }) });
 };
@@ -2181,7 +2385,7 @@ var FormField = ({
   children,
   ...props
 }) => {
-  const id = "form-item-" + React2.useId();
+  const id = "form-item-" + React3.useId();
   const control = reactHookForm.useController(props);
   const withValidationBehavior = {
     ...control,
@@ -2294,10 +2498,10 @@ var InputBase = ({
   type = "text",
   ...inputProps
 }) => {
-  const [isPasswordVisible, setIsPasswordVisible] = React2.useState(false);
+  const [isPasswordVisible, setIsPasswordVisible] = React3.useState(false);
   const hasTrailingIcon = tooltip || isInvalid;
   const hasLeadingIcon = Icon;
-  const context = React2.useContext(TextFieldContext);
+  const context = React3.useContext(TextFieldContext);
   const inputSize = context?.size || size;
   const sizes13 = sortCx({
     sm: {
@@ -2436,7 +2640,7 @@ var InputBase = ({
   );
 };
 InputBase.displayName = "InputBase";
-var TextFieldContext = React2.createContext({});
+var TextFieldContext = React3.createContext({});
 var TextField = ({
   className,
   size = "md",
@@ -2674,7 +2878,7 @@ var ProgressBarHalfCircle = ({ value, min = 0, max = 100, size, label, valueForm
     label && size === "xxs" && /* @__PURE__ */ jsxRuntime.jsx("div", { className: labelClass, children: label })
   ] });
 };
-var styles5 = sortCx({
+var styles6 = sortCx({
   default: "hidden",
   bottom: "absolute top-2 left-1/2 -translate-x-1/2 translate-y-full text-md font-medium text-primary",
   "top-floating": "absolute -top-2 left-1/2 -translate-x-1/2 -translate-y-full rounded-lg bg-primary px-2 py-1.5 text-xs font-semibold text-secondary shadow-lg ring-1 ring-secondary_alt"
@@ -2711,7 +2915,7 @@ var Slider = ({ labelPosition = "default", minValue = 0, maxValue = 100, labelFo
                 isFocusVisible && "outline-2 outline-offset-2 outline-focus-ring",
                 isDragging && "cursor-grabbing"
               ),
-              children: /* @__PURE__ */ jsxRuntime.jsx(reactAriaComponents.SliderOutput, { className: cx("whitespace-nowrap", styles5[labelPosition]), children: labelFormatter ? labelFormatter(getThumbValue(index)) : getFormattedValue(getThumbValue(index) / 100) })
+              children: /* @__PURE__ */ jsxRuntime.jsx(reactAriaComponents.SliderOutput, { className: cx("whitespace-nowrap", styles6[labelPosition]), children: labelFormatter ? labelFormatter(getThumbValue(index)) : getFormattedValue(getThumbValue(index) / 100) })
             },
             index
           );
@@ -2751,13 +2955,13 @@ var sizes4 = {
   md: { root: "py-2 px-3 gap-2 *:data-icon:size-5", withIcon: "", text: "text-md", textContainer: "gap-x-1.5", shortcut: "pr-2.5" },
   lg: { root: "py-2.5 px-3.5 gap-2 *:data-icon:size-5", withIcon: "", text: "text-md", textContainer: "gap-x-1.5", shortcut: "pr-3" }
 };
-var SelectContext = React2.createContext({ size: "md" });
+var SelectContext = React3.createContext({ size: "md" });
 function hasResizeObserver() {
   return typeof window.ResizeObserver !== "undefined";
 }
 function useResizeObserver(options) {
   const { ref, box, onResize } = options;
-  React2.useEffect(() => {
+  React3.useEffect(() => {
     const element = ref?.current;
     if (!element) {
       return;
@@ -2791,7 +2995,7 @@ var ComboBoxValue = ({
   icon: IconProp,
   ...otherProps
 }) => {
-  const state = React2.useContext(reactAriaComponents.ComboBoxStateContext);
+  const state = React3.useContext(reactAriaComponents.ComboBoxStateContext);
   const value = state?.selectedItem?.value || null;
   const inputValue = state?.inputValue || null;
   const first = inputValue?.split(value?.supportingText)?.[0] || "";
@@ -2816,7 +3020,7 @@ var ComboBoxValue = ({
             className: "pointer-events-none",
             "aria-hidden": "true"
           }
-        ) : React2.isValidElement(IconProp) ? IconProp : /* @__PURE__ */ jsxRuntime.jsx(
+        ) : React3.isValidElement(IconProp) ? IconProp : /* @__PURE__ */ jsxRuntime.jsx(
           icons.SearchLg,
           {
             "data-icon": true,
@@ -2883,9 +3087,9 @@ var ComboBox = ({
   hideRequiredIndicator,
   ...otherProps
 }) => {
-  const placeholderRef = React2.useRef(null);
-  const [popoverWidth, setPopoverWidth] = React2.useState("");
-  const onResize = React2.useCallback(() => {
+  const placeholderRef = React3.useRef(null);
+  const [popoverWidth, setPopoverWidth] = React3.useState("");
+  const onResize = React3.useCallback(() => {
     if (!placeholderRef.current) return;
     const divRect = placeholderRef.current?.getBoundingClientRect();
     setPopoverWidth(divRect.width + "px");
@@ -2974,7 +3178,7 @@ var SelectItem = ({
   selectionIndicatorAlign = "right",
   ...props
 }) => {
-  const { size } = React2.useContext(SelectContext);
+  const { size } = React3.useContext(SelectContext);
   const labelOrChildren = label || (typeof children === "string" ? children : "");
   const textValue = supportingText ? labelOrChildren + " " + supportingText : labelOrChildren;
   const isLeft = selectionIndicatorAlign === "left";
@@ -3028,7 +3232,7 @@ var SelectItem = ({
                 alt: label,
                 className: cx(size === "sm" && "size-5")
               }
-            ) : isReactComponent(Icon) ? /* @__PURE__ */ jsxRuntime.jsx(Icon, { "data-icon": true, "aria-hidden": "true" }) : React2.isValidElement(Icon) ? Icon : null,
+            ) : isReactComponent(Icon) ? /* @__PURE__ */ jsxRuntime.jsx(Icon, { "data-icon": true, "aria-hidden": "true" }) : React3.isValidElement(Icon) ? Icon : null,
             /* @__PURE__ */ jsxRuntime.jsxs(
               "div",
               {
@@ -3125,7 +3329,7 @@ var SelectValue = ({
                   alt: selectedItem.label,
                   className: cx(size === "sm" && "size-5")
                 }
-              ) : isReactComponent(Icon) ? /* @__PURE__ */ jsxRuntime.jsx(Icon, { "data-icon": true, "aria-hidden": "true" }) : React2.isValidElement(Icon) ? Icon : null,
+              ) : isReactComponent(Icon) ? /* @__PURE__ */ jsxRuntime.jsx(Icon, { "data-icon": true, "aria-hidden": "true" }) : React3.isValidElement(Icon) ? Icon : null,
               selectedItem ? /* @__PURE__ */ jsxRuntime.jsxs(
                 "section",
                 {
@@ -3262,7 +3466,7 @@ var TagCheckbox = ({ className, isFocused, isSelected, isDisabled, size = "sm" }
   );
 };
 TagCheckbox.displayName = "TagCheckbox";
-var styles6 = {
+var styles7 = {
   sm: { root: "p-0.5", icon: "size-2.5 stroke-[3.6px]" },
   md: { root: "p-0.5", icon: "size-3 stroke-[2.86px]" },
   lg: { root: "p-0.75", icon: "size-3.5 stroke-3" }
@@ -3275,11 +3479,11 @@ var TagCloseX = ({ size = "md", className, ...otherProps }) => {
       "aria-label": "Remove this tag",
       className: cx(
         "flex cursor-pointer rounded-[3px] text-fg-quaternary outline-transparent transition duration-100 ease-linear hover:bg-primary_hover hover:text-fg-quaternary_hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring disabled:cursor-not-allowed",
-        styles6[size].root,
+        styles7[size].root,
         className
       ),
       ...otherProps,
-      children: /* @__PURE__ */ jsxRuntime.jsx(icons.XClose, { className: cx("transition-inherit-all", styles6[size].icon) })
+      children: /* @__PURE__ */ jsxRuntime.jsx(icons.XClose, { className: cx("transition-inherit-all", styles7[size].icon) })
     }
   );
 };
@@ -3289,7 +3493,7 @@ var TagAvatar = ({
   contrastBorder = true,
   className
 }) => {
-  const [isFailed, setIsFailed] = React2.useState(false);
+  const [isFailed, setIsFailed] = React3.useState(false);
   return /* @__PURE__ */ jsxRuntime.jsx(
     "div",
     {
@@ -3311,7 +3515,7 @@ var TagAvatar = ({
     }
   );
 };
-var TagGroupContext = React2.createContext({
+var TagGroupContext = React3.createContext({
   selectionMode: "none",
   size: "sm"
 });
@@ -3334,7 +3538,7 @@ var TagGroup = ({
   ) });
 };
 var TagList = reactAriaComponents.TagList;
-var styles7 = {
+var styles8 = {
   sm: {
     root: {
       base: "px-2 py-0.75 text-xs font-medium",
@@ -3384,7 +3588,7 @@ var Tag = ({
   children,
   onClose
 }) => {
-  const context = React2.useContext(TagGroupContext);
+  const context = React3.useContext(TagGroupContext);
   const leadingContent = avatarSrc ? /* @__PURE__ */ jsxRuntime.jsx(
     TagAvatar,
     {
@@ -3401,17 +3605,17 @@ var Tag = ({
       textValue: typeof children === "string" ? children : void 0,
       className: (state) => cx(
         "flex cursor-default items-center gap-0.75 rounded-md bg-primary text-secondary ring-1 ring-primary outline-focus-ring transition duration-50 ease-linear ring-inset focus-visible:outline-2 focus-visible:outline-offset-2",
-        styles7[context.size].root.base,
+        styles8[context.size].root.base,
         // With avatar
-        avatarSrc && styles7[context.size].root.withAvatar,
+        avatarSrc && styles8[context.size].root.withAvatar,
         // With X button
-        (onClose || state.allowsRemoving) && styles7[context.size].root.withClose,
+        (onClose || state.allowsRemoving) && styles8[context.size].root.withClose,
         // With dot
-        dot && styles7[context.size].root.withDot,
+        dot && styles8[context.size].root.withDot,
         // With count
-        typeof count === "number" && styles7[context.size].root.withCount,
+        typeof count === "number" && styles8[context.size].root.withCount,
         // With checkbox
-        context.selectionMode !== "none" && styles7[context.size].root.withCheckbox,
+        context.selectionMode !== "none" && styles8[context.size].root.withCheckbox,
         // Disabled
         isDisabled && "cursor-not-allowed",
         typeof className === "function" ? className(state) : className
@@ -3422,7 +3626,7 @@ var Tag = ({
           {
             className: cx(
               "flex items-center gap-1",
-              styles7[context.size].content
+              styles8[context.size].content
             ),
             children: [
               context.selectionMode !== "none" && /* @__PURE__ */ jsxRuntime.jsx(
@@ -3440,7 +3644,7 @@ var Tag = ({
                 {
                   className: cx(
                     "flex items-center justify-center rounded-[3px] bg-tertiary text-center",
-                    styles7[context.size].count
+                    styles8[context.size].count
                   ),
                   children: count
                 }
@@ -3620,7 +3824,7 @@ var iconsSizes = {
   lg: "*:data-icon:size-6",
   xl: "*:data-icon:size-7"
 };
-var styles8 = sortCx({
+var styles9 = sortCx({
   light: {
     base: "rounded-full",
     sizes: {
@@ -3732,20 +3936,20 @@ var FeaturedIcon = (props) => {
       className: cx(
         "relative flex shrink-0 items-center justify-center",
         iconsSizes[size],
-        styles8[variant].base,
-        styles8[variant].sizes[size],
-        styles8[variant].colors[color],
+        styles9[variant].base,
+        styles9[variant].sizes[size],
+        styles9[variant].colors[color],
         props.className
       ),
       children: [
         isReactComponent(Icon) && /* @__PURE__ */ jsxRuntime.jsx(Icon, { "data-icon": true, className: "z-1" }),
-        React2.isValidElement(Icon) && /* @__PURE__ */ jsxRuntime.jsx("div", { className: "z-1", children: Icon }),
+        React3.isValidElement(Icon) && /* @__PURE__ */ jsxRuntime.jsx("div", { className: "z-1", children: Icon }),
         props.children
       ]
     }
   );
 };
-var styles9 = {
+var styles10 = {
   brand: {
     back: "fill-brand-700",
     front: "fill-brand-600"
@@ -3774,7 +3978,7 @@ var Open = ({ color, ...props }) => /* @__PURE__ */ jsxRuntime.jsxs("svg", { wid
       fillRule: "evenodd",
       clipRule: "evenodd",
       d: "M8 3C3.58172 3 0 6.58172 0 11V19.8V19.954V32.2C0 36.6804 0 38.9206 0.871948 40.6319C1.63893 42.1372 2.86278 43.3611 4.36808 44.1281C6.07937 45 8.31958 45 12.8 45H33.6C38.6405 45 41.1607 45 43.0859 44.0191C44.7794 43.1562 46.1562 41.7794 47.0191 40.0859C48 38.1607 48 35.6405 48 30.6V19.8C48 15.3196 48 13.0794 47.1281 11.3681C46.3611 9.86278 45.1372 8.63893 43.6319 7.87195C41.9206 7 39.6804 7 35.2 7H26.5719C22.7981 7 19.2047 3 15.431 3H8Z",
-      className: styles9[color].back
+      className: styles10[color].back
     }
   ),
   /* @__PURE__ */ jsxRuntime.jsx(
@@ -3790,7 +3994,7 @@ var Open = ({ color, ...props }) => /* @__PURE__ */ jsxRuntime.jsxs("svg", { wid
     "path",
     {
       d: "M17.5186 13.5H38.9209C42.0493 13.5 44.3622 13.5008 46.1436 13.6621C47.8117 13.8132 48.9547 14.101 49.8301 14.6211L50.002 14.7285C51.5379 15.736 52.6468 17.2696 53.126 19.0342L53.2139 19.3906C53.444 20.4383 53.3193 21.6558 52.8359 23.376C52.4731 24.6673 51.9196 26.2056 51.1953 28.127L50.4141 30.1816L47.9746 36.582C46.8989 39.4034 46.3621 40.7917 45.5605 41.7861L45.3965 41.9805C44.6919 42.7738 43.8279 43.4072 42.8633 43.8408L42.4443 44.0137C41.1815 44.4918 39.7026 44.5 36.4814 44.5H15.0791C11.9507 44.5 9.63777 44.4992 7.85645 44.3379C6.18828 44.1868 5.04527 43.899 4.16992 43.3789L3.99805 43.2715C2.46212 42.264 1.35322 40.7304 0.874023 38.9658L0.786133 38.6094C0.555983 37.5617 0.680678 36.3442 1.16406 34.624C1.52693 33.3327 2.0804 31.7944 2.80469 29.873L3.58594 27.8184L6.02539 21.418C7.10105 18.5966 7.63789 17.2083 8.43945 16.2139L8.60352 16.0195C9.30806 15.2262 10.1721 14.5928 11.1367 14.1592L11.5557 13.9863C12.8185 13.5082 14.2974 13.5 17.5186 13.5Z",
-      className: styles9[color].front,
+      className: styles10[color].front,
       stroke: "url(#paint1_linear_7585_9253)"
     }
   ),
@@ -3832,7 +4036,7 @@ var Closed = ({ color, ...props }) => /* @__PURE__ */ jsxRuntime.jsxs("svg", { w
       fillRule: "evenodd",
       clipRule: "evenodd",
       d: "M8 3C3.58172 3 0 6.58172 0 11V19.8V19.954V32.2C0 36.6804 0 38.9206 0.871948 40.6319C1.63893 42.1372 2.86278 43.3611 4.36808 44.1281C6.07937 45 8.31958 45 12.8 45H35.2C39.6804 45 41.9206 45 43.6319 44.1281C45.1372 43.3611 46.3611 42.1372 47.1281 40.6319C48 38.9206 48 36.6804 48 32.2V19.8C48 15.3196 48 13.0794 47.1281 11.3681C46.3611 9.86278 45.1372 8.63893 43.6319 7.87195C41.9206 7 39.6804 7 35.2 7H26.5719C22.7981 7 19.2047 3 15.431 3H8Z",
-      className: styles9[color].back
+      className: styles10[color].back
     }
   ),
   /* @__PURE__ */ jsxRuntime.jsx(
@@ -3844,7 +4048,7 @@ var Closed = ({ color, ...props }) => /* @__PURE__ */ jsxRuntime.jsxs("svg", { w
     }
   ),
   /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M3 14C3 11.7909 4.79086 10 7 10H41C43.2091 10 45 11.7909 45 14V38C45 40.2091 43.2091 42 41 42H7C4.79086 42 3 40.2091 3 38V14Z", fill: "white" }),
-  /* @__PURE__ */ jsxRuntime.jsx("rect", { x: "0.5", y: "13.5", width: "47", height: "31", rx: "7.5", className: styles9[color].front, stroke: "url(#paint1_linear_7585_9241)" }),
+  /* @__PURE__ */ jsxRuntime.jsx("rect", { x: "0.5", y: "13.5", width: "47", height: "31", rx: "7.5", className: styles10[color].front, stroke: "url(#paint1_linear_7585_9241)" }),
   /* @__PURE__ */ jsxRuntime.jsx("rect", { opacity: "0.2", y: "13", width: "48", height: "32", rx: "8", fill: "url(#paint2_linear_7585_9241)" }),
   /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
     /* @__PURE__ */ jsxRuntime.jsxs("linearGradient", { id: "paint0_linear_7585_9241", x1: "24", y1: "3", x2: "24", y2: "45", gradientUnits: "userSpaceOnUse", children: [
@@ -3862,7 +4066,7 @@ var Closed = ({ color, ...props }) => /* @__PURE__ */ jsxRuntime.jsxs("svg", { w
   ] })
 ] });
 var UntitledLogoMinimal = (props) => {
-  const id = React2.useId();
+  const id = React3.useId();
   return /* @__PURE__ */ jsxRuntime.jsxs("svg", { viewBox: "0 0 38 38", fill: "none", ...props, className: cx("size-8 origin-center scale-[1.2]", props.className), children: [
     /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: `url(#filter0-${id}`, children: [
       /* @__PURE__ */ jsxRuntime.jsxs("g", { clipPath: `url(#clip0-${id}`, children: [
@@ -4163,7 +4367,7 @@ var getStarProgress = (starPosition, rating, maxRating = 5) => {
   return Math.round(diff * 100);
 };
 var StarIcon = ({ progress = 100, ...props }) => {
-  const id = React2.useId();
+  const id = React3.useId();
   return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: "20", height: "20", viewBox: "0 0 20 20", fill: "none", ...props, className: cx("size-5 text-yellow-400", props.className), children: [
     /* @__PURE__ */ jsxRuntime.jsx(
       "path",
@@ -4686,210 +4890,6 @@ var Badge = (props) => {
     }
   );
 };
-var styles10 = sortCx({
-  common: {
-    root: [
-      "group relative inline-flex h-max cursor-pointer items-center justify-center whitespace-nowrap outline-brand transition duration-100 ease-linear before:absolute focus-visible:outline-2 focus-visible:outline-offset-2",
-      // When button is used within `InputGroup`
-      "in-data-input-wrapper:shadow-xs in-data-input-wrapper:focus:!z-50 in-data-input-wrapper:in-data-leading:-mr-px in-data-input-wrapper:in-data-leading:rounded-r-none in-data-input-wrapper:in-data-leading:before:rounded-r-none in-data-input-wrapper:in-data-trailing:-ml-px in-data-input-wrapper:in-data-trailing:rounded-l-none in-data-input-wrapper:in-data-trailing:before:rounded-l-none",
-      // Disabled styles
-      "disabled:cursor-not-allowed disabled:opacity-50 in-data-input-wrapper:disabled:opacity-100",
-      // Same as `icon` but for SSR icons that cannot be passed to the client as functions.
-      "*:data-icon:pointer-events-none *:data-icon:size-5 *:data-icon:shrink-0 *:data-icon:transition-inherit-all"
-    ].join(" "),
-    icon: "pointer-events-none size-5 shrink-0 transition-inherit-all"
-  },
-  sizes: {
-    xs: {
-      root: [
-        "gap-1 rounded-lg px-2.5 py-1.5 text-sm font-semibold before:rounded-[7px] data-icon-only:p-2",
-        "in-data-input-wrapper:px-3.5 in-data-input-wrapper:py-2.5 in-data-input-wrapper:data-icon-only:p-2.5",
-        "*:data-icon:size-4 *:data-icon:stroke-[2.25px]"
-      ].join(" "),
-      linkRoot: "gap-1 *:data-text:underline-offset-3"
-    },
-    sm: {
-      root: [
-        "gap-1 rounded-lg px-3 py-2 text-sm font-semibold before:rounded-[7px] data-icon-only:p-2",
-        "in-data-input-wrapper:px-3.5 in-data-input-wrapper:py-2.5 in-data-input-wrapper:data-icon-only:p-2.5"
-      ].join(" "),
-      linkRoot: "gap-1 *:data-text:underline-offset-3"
-    },
-    md: {
-      root: [
-        "gap-1 rounded-lg px-3.5 py-2.5 text-sm font-semibold before:rounded-[7px] data-icon-only:p-2.5",
-        "in-data-input-wrapper:gap-1.5 in-data-input-wrapper:px-4 in-data-input-wrapper:text-md in-data-input-wrapper:data-icon-only:p-3"
-      ].join(" "),
-      linkRoot: "gap-1 *:data-text:underline-offset-4"
-    },
-    lg: {
-      root: "gap-1.5 rounded-lg px-4 py-2.5 text-md font-semibold before:rounded-[7px] data-icon-only:p-3",
-      linkRoot: "gap-1.5 *:data-text:underline-offset-4"
-    },
-    xl: {
-      root: "gap-1.5 rounded-lg px-4.5 py-3 text-md font-semibold before:rounded-[7px] data-icon-only:p-3.5",
-      linkRoot: "gap-1.5 *:data-text:underline-offset-4"
-    }
-  },
-  colors: {
-    primary: {
-      root: [
-        "bg-brand-solid text-white shadow-xs-skeuomorphic ring-1 ring-transparent ring-inset hover:bg-brand-solid_hover data-loading:bg-brand-solid_hover",
-        // Inner border gradient
-        "before:absolute before:inset-px before:border before:border-white/12 before:mask-b-from-0%",
-        // Icon styles
-        "*:data-icon:text-white/60 hover:*:data-icon:text-white/70"
-      ].join(" ")
-    },
-    secondary: {
-      root: [
-        "bg-primary text-secondary shadow-xs-skeuomorphic ring-1 ring-primary ring-inset hover:bg-primary_hover hover:text-secondary_hover data-loading:bg-primary_hover",
-        // Icon styles
-        "*:data-icon:text-fg-quaternary hover:*:data-icon:text-fg-quaternary_hover"
-      ].join(" ")
-    },
-    tertiary: {
-      root: [
-        "text-tertiary hover:bg-primary_hover hover:text-tertiary_hover data-loading:bg-primary_hover",
-        // Icon styles
-        "*:data-icon:text-fg-quaternary hover:*:data-icon:text-fg-quaternary_hover"
-      ].join(" ")
-    },
-    "link-color": {
-      root: [
-        "justify-normal rounded p-0! text-brand-secondary hover:text-brand-secondary_hover",
-        // Inner text underline
-        "*:data-text:underline *:data-text:decoration-transparent hover:*:data-text:decoration-fg-brand-secondary_alt",
-        // Icon styles
-        "*:data-icon:text-fg-brand-secondary_alt hover:*:data-icon:text-fg-brand-secondary_hover"
-      ].join(" ")
-    },
-    "link-gray": {
-      root: [
-        "justify-normal rounded p-0! text-tertiary hover:text-tertiary_hover",
-        // Inner text underline
-        "*:data-text:underline *:data-text:decoration-transparent hover:*:data-text:decoration-fg-quaternary",
-        // Icon styles
-        "*:data-icon:text-fg-quaternary hover:*:data-icon:text-fg-quaternary_hover"
-      ].join(" ")
-    },
-    "primary-destructive": {
-      root: [
-        "bg-error-solid text-white shadow-xs-skeuomorphic ring-1 ring-transparent outline-error ring-inset hover:bg-error-solid_hover data-loading:bg-error-solid_hover",
-        // Inner border gradient
-        "before:absolute before:inset-px before:border before:border-white/12 before:mask-b-from-0%",
-        // Icon styles
-        "*:data-icon:text-white/60 hover:*:data-icon:text-white/70"
-      ].join(" ")
-    },
-    "secondary-destructive": {
-      root: [
-        "bg-primary text-error-primary shadow-xs-skeuomorphic ring-1 ring-error_subtle outline-error ring-inset hover:bg-error-primary hover:text-error-primary_hover data-loading:bg-error-primary",
-        // Icon styles
-        "*:data-icon:text-fg-error-secondary hover:*:data-icon:text-fg-error-primary"
-      ].join(" ")
-    },
-    "tertiary-destructive": {
-      root: [
-        "text-error-primary outline-error hover:bg-error-primary hover:text-error-primary_hover data-loading:bg-error-primary",
-        // Icon styles
-        "*:data-icon:text-fg-error-secondary hover:*:data-icon:text-fg-error-primary"
-      ].join(" ")
-    },
-    "link-destructive": {
-      root: [
-        "justify-normal rounded p-0! text-error-primary outline-error hover:text-error-primary_hover",
-        // Inner text underline
-        "*:data-text:underline *:data-text:decoration-transparent *:data-text:underline-offset-2 hover:*:data-text:decoration-current",
-        // Icon styles
-        "*:data-icon:text-fg-error-secondary hover:*:data-icon:text-fg-error-primary"
-      ].join(" ")
-    }
-  }
-});
-var Button = ({
-  size = "sm",
-  color = "primary",
-  children,
-  className,
-  noTextPadding,
-  iconLeading: IconLeading,
-  iconTrailing: IconTrailing,
-  isDisabled: disabled,
-  isLoading: loading,
-  showTextWhileLoading,
-  ...otherProps
-}) => {
-  const href = "href" in otherProps ? otherProps.href : void 0;
-  const Component = href ? reactAriaComponents.Link : reactAriaComponents.Button;
-  const isIcon = (IconLeading || IconTrailing) && !children;
-  const isLinkType = ["link-gray", "link-color", "link-destructive"].includes(color);
-  noTextPadding = isLinkType || noTextPadding;
-  let props = {};
-  if (href) {
-    props = {
-      ...otherProps,
-      href: disabled ? void 0 : href
-    };
-  } else {
-    props = {
-      ...otherProps,
-      type: otherProps.type || "button",
-      isPending: loading
-    };
-  }
-  return /* @__PURE__ */ jsxRuntime.jsxs(
-    Component,
-    {
-      "data-loading": loading ? true : void 0,
-      "data-icon-only": isIcon ? true : void 0,
-      ...props,
-      isDisabled: disabled,
-      className: cx(
-        styles10.common.root,
-        styles10.sizes[size].root,
-        styles10.colors[color].root,
-        isLinkType && styles10.sizes[size].linkRoot,
-        (loading || href && (disabled || loading)) && "pointer-events-none",
-        // If in `loading` state, hide everything except the loading icon (and text if `showTextWhileLoading` is true).
-        loading && (showTextWhileLoading ? "[&>*:not([data-icon=loading]):not([data-text])]:hidden" : "[&>*:not([data-icon=loading])]:invisible"),
-        className
-      ),
-      children: [
-        React2.isValidElement(IconLeading) && IconLeading,
-        isReactComponent(IconLeading) && /* @__PURE__ */ jsxRuntime.jsx(IconLeading, { "data-icon": "leading", className: styles10.common.icon }),
-        loading && /* @__PURE__ */ jsxRuntime.jsxs(
-          "svg",
-          {
-            fill: "none",
-            "data-icon": "loading",
-            viewBox: "0 0 20 20",
-            className: cx(styles10.common.icon, !showTextWhileLoading && "absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"),
-            children: [
-              /* @__PURE__ */ jsxRuntime.jsx("circle", { className: "stroke-current opacity-30", cx: "10", cy: "10", r: "8", fill: "none", strokeWidth: "2" }),
-              /* @__PURE__ */ jsxRuntime.jsx(
-                "circle",
-                {
-                  className: "origin-center animate-spin stroke-current",
-                  cx: "10",
-                  cy: "10",
-                  r: "8",
-                  fill: "none",
-                  strokeWidth: "2",
-                  strokeDasharray: "12.5 50",
-                  strokeLinecap: "round"
-                }
-              )
-            ]
-          }
-        ),
-        children && /* @__PURE__ */ jsxRuntime.jsx("span", { "data-text": true, className: cx("transition-inherit-all", !noTextPadding && "px-0.5"), children }),
-        React2.isValidElement(IconTrailing) && IconTrailing,
-        isReactComponent(IconTrailing) && /* @__PURE__ */ jsxRuntime.jsx(IconTrailing, { "data-icon": "trailing", className: styles10.common.icon })
-      ]
-    }
-  );
-};
 var Dribbble = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
     "path",
@@ -4936,7 +4936,7 @@ var X = ({ size = 24, ...props }) => {
 var x_default = X;
 var DEFAULT_TIMEOUT = 2e3;
 var useClipboard = () => {
-  const [copied, setCopied] = React2.useState(false);
+  const [copied, setCopied] = React3.useState(false);
   const fallback = (text, id) => {
     try {
       const textArea = document.createElement("textarea");
@@ -4957,7 +4957,7 @@ var useClipboard = () => {
       };
     }
   };
-  const copy = React2.useCallback(async (text, id) => {
+  const copy = React3.useCallback(async (text, id) => {
     if (navigator.clipboard && window.isSecureContext) {
       try {
         await navigator.clipboard.writeText(text);
@@ -5261,7 +5261,7 @@ var faqsExtended = [
   }
 ];
 var FAQAccordion01Brand = () => {
-  const [openQuestions, setOpenQuestions] = React2.useState(/* @__PURE__ */ new Set([0]));
+  const [openQuestions, setOpenQuestions] = React3.useState(/* @__PURE__ */ new Set([0]));
   const handleToggle = (index) => {
     openQuestions.has(index) ? openQuestions.delete(index) : openQuestions.add(index);
     setOpenQuestions(new Set(openQuestions));
@@ -5859,7 +5859,7 @@ var NavMenuItemLink = ({
       className
     ),
     children: [
-      React2.isValidElement(Icon) && Icon,
+      React3.isValidElement(Icon) && Icon,
       isReactComponent(Icon) && /* @__PURE__ */ jsxRuntime.jsx(Icon, { className: cx("size-5 shrink-0 text-fg-brand-primary", iconClassName) }),
       /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "flex flex-col gap-3", children: [
         /* @__PURE__ */ jsxRuntime.jsxs("div", { className: cx("flex flex-col gap-1", textContainerClassName), children: [
@@ -5975,7 +5975,7 @@ var Form = (props) => {
 };
 Form.displayName = "Form";
 var IPhoneMockup = ({ image, imageDark, theme, className, ...svgProps }) => {
-  const id = React2.useId();
+  const id = React3.useId();
   return /* @__PURE__ */ jsxRuntime.jsxs(
     "svg",
     {
@@ -6277,7 +6277,7 @@ var BackgroundStripes = () => {
   ] }) });
 };
 var PricingAbstractAngles = () => {
-  const [selectedPlan, setSelectedPlan] = React2.useState("monthly");
+  const [selectedPlan, setSelectedPlan] = React3.useState("monthly");
   const plans = [
     {
       title: "Basic plan",
@@ -6639,9 +6639,9 @@ var styles11 = {
   lg: { root: "p-3", qr: { width: 128, height: 128 } }
 };
 var QRCode = ({ size = "md", value, options, className }) => {
-  const ref = React2.useRef(null);
-  const [qrCode, setQrCode] = React2.useState(null);
-  React2.useEffect(() => {
+  const ref = React3.useRef(null);
+  const [qrCode, setQrCode] = React3.useState(null);
+  React3.useEffect(() => {
     if (!ref.current) return;
     const qrCode2 = new QRCodeStyling__default.default({
       width: styles11[size].qr.width,
@@ -6653,7 +6653,7 @@ var QRCode = ({ size = "md", value, options, className }) => {
     setQrCode(qrCode2);
     qrCode2.append(ref.current);
   }, [options, size, value]);
-  React2.useEffect(() => {
+  React3.useEffect(() => {
     if (!qrCode) return;
     qrCode.update(options);
   }, [qrCode, value, options]);
@@ -9605,7 +9605,7 @@ var CreditCard = ({
 }) => {
   const originalWidth = 316;
   const originalHeight = 190;
-  const { scale, scaledWidth, scaledHeight } = React2.useMemo(() => {
+  const { scale, scaledWidth, scaledHeight } = React3.useMemo(() => {
     if (!width)
       return {
         scale: 1,
@@ -13739,7 +13739,7 @@ var NotFoundIllustration01 = () => {
   ] }) });
 };
 var SignupCardCombined = () => {
-  const [password, setPassword] = React2.useState("");
+  const [password, setPassword] = React3.useState("");
   return /* @__PURE__ */ jsxRuntime.jsx("section", { className: "min-h-screen bg-primary px-4 py-12 sm:bg-secondary md:px-8 md:pt-24 md:pb-[270px]", children: /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "flex w-full flex-col gap-6 bg-primary sm:mx-auto sm:max-w-110 sm:rounded-2xl sm:px-10 sm:py-8 sm:shadow-sm", children: [
     /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "flex flex-col items-center gap-6 text-center", children: [
       /* @__PURE__ */ jsxRuntime.jsx(UntitledLogoMinimal, {}),
@@ -13829,8 +13829,8 @@ var screens = {
   "2xl": "1536px"
 };
 var useBreakpoint = (size) => {
-  const [matches, setMatches] = React2.useState(typeof window !== "undefined" ? window.matchMedia(`(min-width: ${screens[size]})`).matches : true);
-  React2.useEffect(() => {
+  const [matches, setMatches] = React3.useState(typeof window !== "undefined" ? window.matchMedia(`(min-width: ${screens[size]})`).matches : true);
+  React3.useEffect(() => {
     const breakpoint = window.matchMedia(`(min-width: ${screens[size]})`);
     setMatches(breakpoint.matches);
     const handleChange = (value) => setMatches(value.matches);
@@ -13845,6 +13845,7 @@ exports.AppStoreButton = AppStoreButton;
 exports.AvatarLabelGroup = AvatarLabelGroup;
 exports.BadgeGroup = BadgeGroup;
 exports.BannerCountdownBrand = BannerCountdownBrand;
+exports.Button = Button;
 exports.ButtonGroup = ButtonGroup;
 exports.ButtonGroupItem = ButtonGroupItem;
 exports.CTAAbstractImagesBrand = CTAAbstractImagesBrand;

@@ -1,7 +1,7 @@
 import * as react_jsx_runtime from 'react/jsx-runtime';
-import React$1, { ReactNode, FC, RefAttributes, PropsWithChildren, AnchorHTMLAttributes, Ref, ComponentPropsWithoutRef, ComponentType, HTMLAttributes, ImgHTMLAttributes, SVGProps, ComponentPropsWithRef } from 'react';
+import React$1, { ReactNode, FC, DetailedHTMLProps, ButtonHTMLAttributes, AnchorHTMLAttributes, RefAttributes, PropsWithChildren, Ref, ComponentPropsWithoutRef, ComponentType, HTMLAttributes, ImgHTMLAttributes, SVGProps, ComponentPropsWithRef } from 'react';
 import * as react_aria_components from 'react-aria-components';
-import { ToggleButtonGroupProps, ToggleButtonProps, CheckboxProps as CheckboxProps$1, Form, TextProps, TextFieldProps as TextFieldProps$1, InputProps as InputProps$1, RadioProps, RadioGroupProps as RadioGroupProps$1, SliderProps as SliderProps$1, ComboBoxProps as ComboBoxProps$1, ListBoxProps, ListBoxItemProps, SelectProps as SelectProps$1, TagProps as TagProps$1, TagGroupProps as TagGroupProps$1, TextAreaProps, SwitchProps, TooltipTriggerComponentProps, TooltipProps as TooltipProps$1, ButtonProps } from 'react-aria-components';
+import { ButtonProps as ButtonProps$1, LinkProps as LinkProps$1, ToggleButtonGroupProps, ToggleButtonProps, CheckboxProps as CheckboxProps$1, Form, TextProps, TextFieldProps as TextFieldProps$1, InputProps as InputProps$1, RadioProps, RadioGroupProps as RadioGroupProps$1, SliderProps as SliderProps$1, ComboBoxProps as ComboBoxProps$1, ListBoxProps, ListBoxItemProps, SelectProps as SelectProps$1, TagProps as TagProps$1, TagGroupProps as TagGroupProps$1, TextAreaProps, SwitchProps, TooltipTriggerComponentProps, TooltipProps as TooltipProps$1 } from 'react-aria-components';
 import { FieldValues, FieldPath, Control, UseControllerReturn, UseFormReturn } from 'react-hook-form';
 import { Options } from 'qr-code-styling';
 import { ReactCropProps } from 'react-image-crop';
@@ -160,6 +160,106 @@ interface BadgeGroupProps {
     className?: string;
 }
 declare const BadgeGroup: ({ children, addonText, size, color, theme, align, className, iconTrailing: IconTrailing, }: BadgeGroupProps) => react_jsx_runtime.JSX.Element;
+
+declare const styles$3: {
+    common: {
+        root: string;
+        icon: string;
+    };
+    sizes: {
+        xs: {
+            root: string;
+            linkRoot: string;
+        };
+        sm: {
+            root: string;
+            linkRoot: string;
+        };
+        md: {
+            root: string;
+            linkRoot: string;
+        };
+        lg: {
+            root: string;
+            linkRoot: string;
+        };
+        xl: {
+            root: string;
+            linkRoot: string;
+        };
+    };
+    colors: {
+        primary: {
+            root: string;
+        };
+        secondary: {
+            root: string;
+        };
+        tertiary: {
+            root: string;
+        };
+        "link-color": {
+            root: string;
+        };
+        "link-gray": {
+            root: string;
+        };
+        "primary-destructive": {
+            root: string;
+        };
+        "secondary-destructive": {
+            root: string;
+        };
+        "tertiary-destructive": {
+            root: string;
+        };
+        "link-destructive": {
+            root: string;
+        };
+    };
+};
+/**
+ * Common props shared between button and anchor variants
+ */
+interface CommonProps$1 {
+    /** Disables the button and shows a disabled state */
+    isDisabled?: boolean;
+    /** Shows a loading spinner and disables the button */
+    isLoading?: boolean;
+    /** The size variant of the button */
+    size?: keyof typeof styles$3.sizes;
+    /** The color variant of the button */
+    color?: keyof typeof styles$3.colors;
+    /** Icon component or element to show before the text */
+    iconLeading?: FC<{
+        className?: string;
+    }> | ReactNode;
+    /** Icon component or element to show after the text */
+    iconTrailing?: FC<{
+        className?: string;
+    }> | ReactNode;
+    /** Removes horizontal padding from the text content */
+    noTextPadding?: boolean;
+    /** When true, keeps the text visible during loading state */
+    showTextWhileLoading?: boolean;
+}
+/**
+ * Props for the button variant (non-link)
+ */
+interface ButtonProps extends CommonProps$1, DetailedHTMLProps<Omit<ButtonHTMLAttributes<HTMLButtonElement>, "color" | "slot">, HTMLButtonElement> {
+    /** Slot name for react-aria component */
+    slot?: ButtonProps$1["slot"];
+}
+/**
+ * Props for the link variant (anchor tag)
+ */
+interface LinkProps extends CommonProps$1, DetailedHTMLProps<Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "color">, HTMLAnchorElement> {
+    /** Options for the configured client side router. */
+    routerOptions?: LinkProps$1["routerOptions"];
+}
+/** Union type of button and link props */
+type Props = ButtonProps | LinkProps;
+declare const Button: ({ size, color, children, className, noTextPadding, iconLeading: IconLeading, iconTrailing: IconTrailing, isDisabled: disabled, isLoading: loading, showTextWhileLoading, ...otherProps }: Props) => react_jsx_runtime.JSX.Element;
 
 declare const styles$2: {
     common: {
@@ -562,7 +662,7 @@ interface TooltipProps extends TooltipTriggerComponentProps, Omit<TooltipProps$1
     delay?: number;
 }
 declare const Tooltip: ({ title, description, children, arrow, delay, closeDelay, trigger, isDisabled, isOpen, defaultOpen, offset, crossOffset, placement, onOpenChange, ...tooltipProps }: TooltipProps) => react_jsx_runtime.JSX.Element;
-interface TooltipTriggerProps extends ButtonProps {
+interface TooltipTriggerProps extends ButtonProps$1 {
 }
 declare const TooltipTrigger: ({ children, className, ...buttonProps }: TooltipTriggerProps) => react_jsx_runtime.JSX.Element;
 
@@ -861,4 +961,4 @@ interface UILibraryConfig {
     colorMode?: ColorMode;
 }
 
-export { AppGalleryButton, AppStoreButton, AvatarLabelGroup, BadgeGroup, type BadgeGroupProps, BannerCountdownBrand, ButtonGroup, ButtonGroupItem, CTAAbstractImagesBrand, Card, CardContent, CardHeader, type CardProps, CardTitle, CareersSimple01Brand, Checkbox, CheckboxBase, type CheckboxBaseProps, type CheckboxProps, type ColorMode, ContactCenteredMap, ContentLargeImage01, CreditCard, CreditCardIllustration, Dot, DropdownAccountBreadcrumb, DropdownMenuFeatureCard, FAQAccordion01Brand, FeaturedIcon, FeaturesAlternatingLayout01, FileTrigger, FolderIcon, FooterLarge01Brand, FormField, GalaxyStoreButton, GooglePlayButton, GooglePlayWhiteButton, GradientScan, GridCheck, HeaderCenteredBrand, HintText, HookForm, IPhoneMockup, ImageCropper, Img, Input, type InputProps, LoginCardCombined, MetricsCardGrayLight, NewsletterIPhoneMockup01, NotFoundIllustration01, PlayButtonIcon, PricingAbstractAngles, ProgressBarCircle, ProgressBarHalfCircle, QRCode, RadioButton, RadioButtonBase, type RadioButtonBaseProps, RadioGroup, type RadioGroupContextType, RatingBadge, RatingStars, SectionDivider, _Select as Select, type SelectProps, SignupCardCombined, Slider, SocialProofCardBrand, StarIcon, Step1CheckEmail, Step1ForgotPassword, Tag, TagAvatar, TagGroup, type TagItem, TagList, TeamSectionSimple01, TestimonialCardBrand, TextArea, TextAreaBase, type Theme$1 as Theme, type ThemeColors, ThemeProvider, type ThemeProviderProps, type ThemeProviderState, Toggle, ToggleBase, Tooltip, type TooltipProps, TooltipTrigger, type UILibraryConfig, UntitledLogo, Wreath, cn, cx, defaultTheme, isClassComponent, isForwardRefComponent, isFunctionComponent, isReactComponent, neutralTheme, sortCx, themeNames, themes, useBreakpoint, useClipboard, useTheme };
+export { AppGalleryButton, AppStoreButton, AvatarLabelGroup, BadgeGroup, type BadgeGroupProps, BannerCountdownBrand, Button, ButtonGroup, ButtonGroupItem, type ButtonProps, CTAAbstractImagesBrand, Card, CardContent, CardHeader, type CardProps, CardTitle, CareersSimple01Brand, Checkbox, CheckboxBase, type CheckboxBaseProps, type CheckboxProps, type ColorMode, ContactCenteredMap, ContentLargeImage01, CreditCard, CreditCardIllustration, Dot, DropdownAccountBreadcrumb, DropdownMenuFeatureCard, FAQAccordion01Brand, FeaturedIcon, FeaturesAlternatingLayout01, FileTrigger, FolderIcon, FooterLarge01Brand, FormField, GalaxyStoreButton, GooglePlayButton, GooglePlayWhiteButton, GradientScan, GridCheck, HeaderCenteredBrand, HintText, HookForm, IPhoneMockup, ImageCropper, Img, Input, type InputProps, LoginCardCombined, MetricsCardGrayLight, NewsletterIPhoneMockup01, NotFoundIllustration01, PlayButtonIcon, PricingAbstractAngles, ProgressBarCircle, ProgressBarHalfCircle, QRCode, RadioButton, RadioButtonBase, type RadioButtonBaseProps, RadioGroup, type RadioGroupContextType, RatingBadge, RatingStars, SectionDivider, _Select as Select, type SelectProps, SignupCardCombined, Slider, SocialProofCardBrand, StarIcon, Step1CheckEmail, Step1ForgotPassword, Tag, TagAvatar, TagGroup, type TagItem, TagList, TeamSectionSimple01, TestimonialCardBrand, TextArea, TextAreaBase, type Theme$1 as Theme, type ThemeColors, ThemeProvider, type ThemeProviderProps, type ThemeProviderState, Toggle, ToggleBase, Tooltip, type TooltipProps, TooltipTrigger, type UILibraryConfig, UntitledLogo, Wreath, cn, cx, defaultTheme, isClassComponent, isForwardRefComponent, isFunctionComponent, isReactComponent, neutralTheme, sortCx, themeNames, themes, useBreakpoint, useClipboard, useTheme };

@@ -9,6 +9,9 @@ export type {
 export { BadgeGroup } from "./badges/BadgeGroup";
 export type { BadgeGroupProps } from "./badges/BadgeGroup";
 
+export { Button } from "./buttons/Button";
+export type { ButtonProps } from "./buttons/Button";
+
 export { ButtonGroup, ButtonGroupItem } from "./button-group/ButtonGroup";
 export {
   AppGalleryButton,
