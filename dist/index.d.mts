@@ -878,6 +878,14 @@ declare const NotFoundIllustration01: () => react_jsx_runtime.JSX.Element;
 
 declare const SignupCardCombined: () => react_jsx_runtime.JSX.Element;
 
+/**
+ * Agency OS Theme
+ * A professional, modern theme for agency and contractor applications.
+ * Uses a refined teal/emerald primary color palette that conveys trust,
+ * expertise, and professionalism while remaining contemporary.
+ */
+declare const agencyOsTheme: Theme$1;
+
 declare const defaultTheme: Theme$1;
 
 declare const neutralTheme: Theme$1;
@@ -961,4 +969,4 @@ interface UILibraryConfig {
     colorMode?: ColorMode;
 }
 
-export { AppGalleryButton, AppStoreButton, AvatarLabelGroup, BadgeGroup, type BadgeGroupProps, BannerCountdownBrand, Button, ButtonGroup, ButtonGroupItem, type ButtonProps, CTAAbstractImagesBrand, Card, CardContent, CardHeader, type CardProps, CardTitle, CareersSimple01Brand, Checkbox, CheckboxBase, type CheckboxBaseProps, type CheckboxProps, type ColorMode, ContactCenteredMap, ContentLargeImage01, CreditCard, CreditCardIllustration, Dot, DropdownAccountBreadcrumb, DropdownMenuFeatureCard, FAQAccordion01Brand, FeaturedIcon, FeaturesAlternatingLayout01, FileTrigger, FolderIcon, FooterLarge01Brand, FormField, GalaxyStoreButton, GooglePlayButton, GooglePlayWhiteButton, GradientScan, GridCheck, HeaderCenteredBrand, HintText, HookForm, IPhoneMockup, ImageCropper, Img, Input, type InputProps, LoginCardCombined, MetricsCardGrayLight, NewsletterIPhoneMockup01, NotFoundIllustration01, PlayButtonIcon, PricingAbstractAngles, ProgressBarCircle, ProgressBarHalfCircle, QRCode, RadioButton, RadioButtonBase, type RadioButtonBaseProps, RadioGroup, type RadioGroupContextType, RatingBadge, RatingStars, SectionDivider, _Select as Select, type SelectProps, SignupCardCombined, Slider, SocialProofCardBrand, StarIcon, Step1CheckEmail, Step1ForgotPassword, Tag, TagAvatar, TagGroup, type TagItem, TagList, TeamSectionSimple01, TestimonialCardBrand, TextArea, TextAreaBase, type Theme$1 as Theme, type ThemeColors, ThemeProvider, type ThemeProviderProps, type ThemeProviderState, Toggle, ToggleBase, Tooltip, type TooltipProps, TooltipTrigger, type UILibraryConfig, UntitledLogo, Wreath, cn, cx, defaultTheme, isClassComponent, isForwardRefComponent, isFunctionComponent, isReactComponent, neutralTheme, sortCx, themeNames, themes, useBreakpoint, useClipboard, useTheme };
+export { AppGalleryButton, AppStoreButton, AvatarLabelGroup, BadgeGroup, type BadgeGroupProps, BannerCountdownBrand, Button, ButtonGroup, ButtonGroupItem, type ButtonProps, CTAAbstractImagesBrand, Card, CardContent, CardHeader, type CardProps, CardTitle, CareersSimple01Brand, Checkbox, CheckboxBase, type CheckboxBaseProps, type CheckboxProps, type ColorMode, ContactCenteredMap, ContentLargeImage01, CreditCard, CreditCardIllustration, Dot, DropdownAccountBreadcrumb, DropdownMenuFeatureCard, FAQAccordion01Brand, FeaturedIcon, FeaturesAlternatingLayout01, FileTrigger, FolderIcon, FooterLarge01Brand, FormField, GalaxyStoreButton, GooglePlayButton, GooglePlayWhiteButton, GradientScan, GridCheck, HeaderCenteredBrand, HintText, HookForm, IPhoneMockup, ImageCropper, Img, Input, type InputProps, LoginCardCombined, MetricsCardGrayLight, NewsletterIPhoneMockup01, NotFoundIllustration01, PlayButtonIcon, PricingAbstractAngles, ProgressBarCircle, ProgressBarHalfCircle, QRCode, RadioButton, RadioButtonBase, type RadioButtonBaseProps, RadioGroup, type RadioGroupContextType, RatingBadge, RatingStars, SectionDivider, _Select as Select, type SelectProps, SignupCardCombined, Slider, SocialProofCardBrand, StarIcon, Step1CheckEmail, Step1ForgotPassword, Tag, TagAvatar, TagGroup, type TagItem, TagList, TeamSectionSimple01, TestimonialCardBrand, TextArea, TextAreaBase, type Theme$1 as Theme, type ThemeColors, ThemeProvider, type ThemeProviderProps, type ThemeProviderState, Toggle, ToggleBase, Tooltip, type TooltipProps, TooltipTrigger, type UILibraryConfig, UntitledLogo, Wreath, agencyOsTheme, cn, cx, defaultTheme, isClassComponent, isForwardRefComponent, isFunctionComponent, isReactComponent, neutralTheme, sortCx, themeNames, themes, useBreakpoint, useClipboard, useTheme };
