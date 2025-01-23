@@ -24,7 +24,7 @@ import {
   SelectContext,
   type SelectItemType,
   sizes,
-} from "./SelectShared
+} from "./SelectShared";
 
 const searchSizes = {
   sm: {

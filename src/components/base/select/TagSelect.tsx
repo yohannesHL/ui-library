@@ -41,7 +41,7 @@ import {
 } from "react-aria-components";
 import type { ListData } from "react-stately";
 import { useListData } from "react-stately";
-import { SelectItem } from "./select-item";
+import { SelectItem } from "./SelectItem";
 
 interface TagSelectValueProps extends AriaGroupProps {
   size: "sm" | "md" | "lg";

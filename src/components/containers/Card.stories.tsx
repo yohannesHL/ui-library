@@ -24,7 +24,7 @@ export const Default: Story = {
       <CardContent>
         <div className="flex flex-col space-y-4">
           <p className="text-sm text-text-secondary">Deploy your new project in one-click.</p>
-          <Button variant="primary">Deploy</Button>
+          <Button color="primary">Deploy</Button>
         </div>
       </CardContent>
     </Card>
