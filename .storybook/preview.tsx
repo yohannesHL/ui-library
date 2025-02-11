@@ -3,6 +3,7 @@ import { ThemeProvider } from "../src/components/base/ThemeProvider";
 import "../src/index.css";
 
 const preview: Preview = {
+  tags: ["autodocs"],
   parameters: {
     controls: {
       matchers: {
@@ -21,7 +22,7 @@ const preview: Preview = {
   decorators: [
     (Story) => (
       <ThemeProvider name="default" defaultColorMode="light">
-        <div className="min-h-screen bg-bg-primary text-text-primary p-4 antialiased">
+        <div className="bg-bg-primary text-text-primary p-4 antialiased">
           <Story />
         </div>
       </ThemeProvider>
