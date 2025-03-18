@@ -32,7 +32,12 @@
     "build": "tsup && node -e \"require('fs').cpSync('src/styles', 'dist/styles', {recursive: true})\"",
     "dev": "tsup --watch",
     "typecheck": "tsc --noEmit",
+    "stories:generate": "node scripts/generate-stories.mjs",
+    "stories:check": "node scripts/generate-stories.mjs --check",
+    "test:story-generator": "node --test scripts/generate-stories.test.mjs",
+    "prestorybook": "npm run stories:generate",
     "storybook": "storybook dev -p 6006",
+    "prebuild-storybook": "npm run stories:generate",
     "build-storybook": "storybook build"
   },
   "peerDependencies": {

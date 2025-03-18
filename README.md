@@ -215,6 +215,66 @@ The library uses CSS custom properties for theming. Each theme defines:
 - `--border`, `--input`, `--ring`
 - `--radius`
 
+## Storybook story generation
+
+```bash
+npm run stories:generate              # Add missing stories; update changed prop contracts
+npm run stories:generate -- --dry-run # List planned changes without writing
+npm run stories:check                 # CI: exit 1 if generation is needed
+npm run test:story-generator          # Test preservation and change detection
+npm run storybook                     # Generates stories before starting Storybook
+```
+
+Generation also runs before `npm run build-storybook`. When adding components while
+Storybook is already running, rerun `npm run stories:generate`; Storybook picks up
+the new files.
+
+The generator uses the installed TypeScript compiler and `tsconfig.json` to find
+exported React components throughout `src/components`, including icons, internal
+building blocks, default exports, memo/forwardRef wrappers, classes, and compound
+components. Re-export aliases share one story. Each component gets a Docs page,
+a default example, and individual variants for its local literal-union and boolean
+props. These are individual prop variations, not every combination of all props.
+
+Generated files live in `src/stories/generated`. Their headers record the source
+component, its prop-contract hash, and a content checksum. There are no timestamps,
+random values, network calls, or AI-generated code in the generation process.
+
+- Repeated runs leave unchanged files byte-for-byte intact, including their modification times.
+- A new component adds only its own story file.
+- Changes to prop names, types, optionality, local inherited/nested types, union branches,
+  or destructured default values update only the affected generated stories.
+- Styling, render-body, and comment changes do not rewrite stories.
+- Handwritten stories, including the existing Button and Card stories, are never overwritten.
+- If a generated story was edited by hand, a required update stops with a clear conflict.
+  Move custom examples to a handwritten story and remove the generated copy to take ownership.
+- Component removal or renaming does not delete files automatically. Remove its old generated
+  story explicitly, then rerun the generator.
+
+### Examples that need context or sample data
+
+Provider-dependent controls use typed examples in `src/stories/fixtures.tsx`.
+`scripts/story-fixtures.mjs` maps source component keys to those examples, lists
+props supplied by a wrapper, and can override generated args with TypeScript
+expressions. Missing required values that cannot be inferred stop generation
+before any files are written; add a fixture for that component.
+
+For example, Select's fixture supplies its collection items and children, while
+the generated stories continue to control its size and disabled state. Updating
+a fixture's React implementation takes effect directly in Storybook.
+
+Changes to generator templates or fixture arg configuration deliberately do not
+rewrite existing stories automatically. To apply an intentional change to one
+component, use its exact key from the story's `@component` header:
+
+```bash
+npm run stories:generate -- --refresh 'src/components/base/select/Select.tsx#Select'
+```
+
+`--refresh` can be repeated for several components. It still protects handwritten
+stories and edited generated files. Commit generated stories alongside the
+component changes so reviewers can see the relevant differences.
+
 ## License
 
 MIT
