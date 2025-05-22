@@ -48,7 +48,7 @@
   "dependencies": {
     "@react-aria/utils": "^3.34.0",
     "@react-stately/utils": "^3.12.0",
-    "@tailwindcss/typography": "^0.5.19",
+    "@tailwindcss/typography": "^0.5.4",
     "@untitledui/icons": "^0.0.22",
     "clsx": "latest",
     "input-otp": "^1.4.2",
@@ -84,10 +84,10 @@
     "react-dom": "^19.2.5",
     "storybook": "^10.3.5",
     "tailwindcss": "^4.2.4",
-    "tsup": "^8.5.1",
+    "tsup": "^7.2.0",
     "typescript": "^6.0.3",
     "vite": "^8.0.10",
-    "vite-plugin-dts": "^4.5.4",
+    "vite-plugin-dts": "^5.1.2",
     "vitest": "^4.1.5"
   },
   "files": [
