@@ -40,7 +40,7 @@ export const RadioButtonBase = ({ className, isFocusVisible, isSelected, isDisab
 };
 RadioButtonBase.displayName = "RadioButtonBase";
 
-interface RadioButtonProps extends AriaRadioProps {
+export interface RadioButtonProps extends AriaRadioProps {
     size?: "sm" | "md";
     label?: ReactNode;
     hint?: ReactNode;
@@ -105,16 +105,41 @@ export const RadioButton = ({ label, hint, className, size = "sm", ...ariaRadioP
 };
 RadioButton.displayName = "RadioButton";
 
-interface RadioGroupProps extends RadioGroupContextType, AriaRadioGroupProps {
-    children: ReactNode;
-    className?: string;
+export interface RadioOption {
+    value: string;
+    label?: ReactNode;
+    hint?: ReactNode;
+    isDisabled?: boolean;
 }
 
-export const RadioGroup = ({ children, className, size = "sm", ...props }: RadioGroupProps) => {
+export interface RadioGroupProps extends RadioGroupContextType, Omit<AriaRadioGroupProps, "children"> {
+    className?: string;
+    /** Data-driven radio choices. Omit this to compose `RadioButton` children. */
+    options?: RadioOption[];
+    children?: ReactNode | ((option: RadioOption) => ReactNode);
+}
+
+export const RadioGroup = ({ children, options, className, size = "sm", ...props }: RadioGroupProps) => {
+    if (!options && typeof children === "function") {
+        throw new Error("RadioGroup render functions require the `options` prop.");
+    }
+
+    if (options && children != null && typeof children !== "function") {
+        throw new Error("RadioGroup accepts `options` with an optional renderer, or composed children.");
+    }
+
+    const radioChildren = options
+        ? typeof children === "function"
+            ? options.map((option) => children(option))
+            : options.map((option) => (
+                <RadioButton key={option.value} {...option} />
+            ))
+        : children as ReactNode;
+
     return (
         <RadioGroupContext.Provider value={{ size }}>
             <AriaRadioGroup {...props} className={cx("flex flex-col gap-4", className)}>
-                {children}
+                {radioChildren}
             </AriaRadioGroup>
         </RadioGroupContext.Provider>
     );

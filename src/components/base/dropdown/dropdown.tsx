@@ -1,6 +1,6 @@
 import { cx } from "@/utils/cx";
 import { Check, ChevronRight, DotsVertical } from "@untitledui/icons";
-import { type FC, type RefAttributes, useCallback } from "react";
+import { type FC, type ReactNode, type RefAttributes, useCallback } from "react";
 import type {
   ButtonProps as AriaButtonProps,
   MenuItemProps as AriaMenuItemProps,
@@ -178,12 +178,53 @@ const DropdownItem = ({
   );
 };
 
-interface DropdownMenuProps<T extends object> extends AriaMenuProps<T> {}
+export interface DropdownMenuItemData {
+  id: string;
+  label: string;
+  addon?: string;
+  icon?: FC<{ className?: string }>;
+  avatarUrl?: string;
+  isDisabled?: boolean;
+  selectionIndicator?: "checkmark" | "checkbox" | "radio" | "toggle" | "none";
+  unstyled?: boolean;
+}
 
-const DropdownMenu = <T extends object>(props: DropdownMenuProps<T>) => {
+export interface DropdownMenuProps
+  extends Omit<AriaMenuProps<DropdownMenuItemData>, "children" | "items"> {
+  /** Data-driven menu rows. Omit this to compose menu children. */
+  items?: DropdownMenuItemData[];
+  /** Optional renderer for data-driven rows. */
+  children?: ReactNode | ((item: DropdownMenuItemData) => ReactNode);
+}
+
+const DropdownMenu = ({ items, children, ...props }: DropdownMenuProps) => {
+  if (items && children != null && typeof children !== "function") {
+    throw new Error("Dropdown.Menu accepts `items` with an optional renderer, or composed children.");
+  }
+
+  const menuChildren =
+    children ??
+    (items
+      ? (item: DropdownMenuItemData) => (
+          <DropdownItem
+            id={item.id}
+            label={item.label}
+            addon={item.addon}
+            icon={item.icon}
+            avatarUrl={item.avatarUrl}
+            isDisabled={item.isDisabled}
+            selectionIndicator={item.selectionIndicator}
+            unstyled={item.unstyled}
+          >
+            {item.label}
+          </DropdownItem>
+        )
+      : undefined);
+
   return (
     <AriaMenu
       {...props}
+      items={items}
       className={(state) =>
         cx(
           "h-min overflow-y-auto py-1 outline-hidden select-none",
@@ -192,7 +233,9 @@ const DropdownMenu = <T extends object>(props: DropdownMenuProps<T>) => {
             : props.className,
         )
       }
-    />
+    >
+      {menuChildren}
+    </AriaMenu>
   );
 };
 

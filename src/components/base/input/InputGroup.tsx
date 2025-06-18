@@ -5,14 +5,16 @@ import { Label } from "@/components/base/input/label";
 import { cx, sortCx } from "@/utils/cx";
 import { type HTMLAttributes, type ReactNode } from "react";
 
-interface InputPrefixProps extends HTMLAttributes<HTMLDivElement> {
+export interface InputPrefixProps extends HTMLAttributes<HTMLDivElement> {
   /** The position of the prefix. */
   position?: "leading" | "trailing";
   /** Indicates that the prefix is disabled. */
   isDisabled?: boolean;
+  /** Prefix text for the prop-driven form. */
+  text?: ReactNode;
 }
 
-export const InputPrefix = ({ children, ...props }: InputPrefixProps) => (
+export const InputPrefix = ({ children, text, ...props }: InputPrefixProps) => (
   <span
     {...props}
     className={cx(
@@ -30,12 +32,12 @@ export const InputPrefix = ({ children, ...props }: InputPrefixProps) => (
       props.className,
     )}
   >
-    {children}
+    {text ?? children}
   </span>
 );
 
 // `${string}ClassName` is used to omit any className prop that ends with a `ClassName` suffix
-interface InputGroupProps extends TextFieldProps {
+export interface InputGroupProps extends TextFieldProps {
   /** A prefix text that is displayed in the same box as the input.*/
   prefix?: string;
   /** A leading addon that is displayed with visual separation from the input. */
@@ -44,8 +46,10 @@ interface InputGroupProps extends TextFieldProps {
   trailingAddon?: ReactNode;
   /** The class name to apply to the input group. */
   className?: string;
-  /** The children of the input group (i.e `<InputBase />`) */
-  children: ReactNode;
+  /** Input control for the prop-driven form. */
+  input?: ReactNode;
+  /** Custom composition, such as `<Input />` with a native select child. */
+  children?: ReactNode;
   /** Label text for the input */
   label?: string;
   /** Helper text displayed below the input */
@@ -62,9 +66,19 @@ export const InputGroup = ({
   label,
   hint,
   hideRequiredIndicator,
+  input,
   children,
   ...props
 }: InputGroupProps) => {
+  if (input !== undefined && children != null) {
+    throw new Error("InputGroup accepts `input` or composed children, not both.");
+  }
+
+  const inputContent = input ?? children;
+  if (inputContent == null) {
+    throw new Error("InputGroup requires an `input` prop or composed input children.");
+  }
+
   const hasLeading = !!leadingAddon;
   const hasTrailing = !!trailingAddon;
 
@@ -171,7 +185,7 @@ export const InputGroup = ({
               </span>
             )}
 
-            {children}
+            {inputContent}
 
             {trailingAddon && (
               <section

@@ -2,7 +2,7 @@ import { Button } from "@/components/base/buttons/Button";
 import { CloseButton } from "@/components/base/buttons/CloseButton";
 import { Form } from "@/components/base/form/Form";
 import { Input } from "@/components/base/input/Input";
-import { FeaturedIcon } from "@/components/foundations/featured-icon/FeaturedIcon";
+import { FeaturedIcon } from "@/components/base/icons/featured-icon/FeaturedIcon";
 import { Mail01 } from "@untitledui/icons";
 
 export const BannerTextFieldBrandFullWidth = () => {

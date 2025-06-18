@@ -8,6 +8,8 @@ import React, {
 } from "react";
 import { themeNames, themes } from "../../themes";
 import type { Theme } from "../../themes/types";
+import { styleNames, uiStyles } from "../../styles/presets";
+import type { UIStyle } from "../../styles/presets";
 
 export type ColorMode = "dark" | "light" | "system";
 
@@ -15,6 +17,10 @@ export type ThemeProviderProps = {
   children: React.ReactNode;
   /** Theme identifier - must match a key in themes registry (e.g., 'default', 'neutral') */
   name?: string;
+  /** Visual style identifier. Defaults to `default`. */
+  style?: string;
+  /** Additional application-defined visual styles. */
+  styles?: Record<string, UIStyle>;
   /** Color mode: 'light', 'dark', or 'system' */
   defaultColorMode?: ColorMode;
   /** Storage key for persisting color mode preference */
@@ -36,6 +42,14 @@ export type ThemeProviderState = {
   setColorMode: (mode: ColorMode) => void;
   /** Available theme names */
   availableThemes: string[];
+  /** Current visual style configuration */
+  style: UIStyle;
+  /** Current visual style id */
+  styleId: string;
+  /** Set visual style by id */
+  setStyle: (styleId: string) => void;
+  /** Available visual style names */
+  availableStyles: string[];
 };
 
 const initialState: ThemeProviderState = {
@@ -46,6 +60,10 @@ const initialState: ThemeProviderState = {
   resolvedColorMode: "light",
   setColorMode: () => null,
   availableThemes: themeNames,
+  style: uiStyles.default,
+  styleId: "default",
+  setStyle: () => null,
+  availableStyles: styleNames,
 };
 
 const ThemeProviderContext = createContext<ThemeProviderState>(initialState);
@@ -78,13 +96,39 @@ function applyThemeToDOM(theme: Theme, resolvedMode: "light" | "dark") {
   root.dataset.theme = theme.name;
 }
 
+function applyStyleToDOM(
+  styleId: string,
+  style: UIStyle,
+  styleCatalog: Record<string, UIStyle>,
+) {
+  const root = window.document.documentElement;
+  const styleVariables = new Set(
+    Object.values(styleCatalog).flatMap((preset) => Object.keys(preset.cssVars)),
+  );
+
+  styleVariables.forEach((key) => root.style.removeProperty(key));
+  Object.entries(style.cssVars).forEach(([key, value]) => {
+    root.style.setProperty(key, value);
+  });
+  root.dataset.uiStyle = styleId;
+}
+
 export function ThemeProvider({
   children,
   name = "default",
+  style: initialStyleId = "default",
+  styles: customStyles,
   defaultColorMode = "system",
   storageKey = "ui-color-mode",
 }: ThemeProviderProps) {
   const [themeId, setThemeId] = useState<string>(name);
+  const [styleId, setStyleId] = useState<string>(initialStyleId);
+  const styleCatalog = useMemo(
+    () => ({ ...uiStyles, ...customStyles }),
+    [customStyles],
+  );
+  const activeStyle = styleCatalog[styleId] ?? styleCatalog.default ?? uiStyles.default;
+  const availableStyles = useMemo(() => Object.keys(styleCatalog), [styleCatalog]);
   const [colorMode, setColorModeState] = useState<ColorMode>(() => {
     if (typeof window === "undefined") return defaultColorMode;
     return (localStorage.getItem(storageKey) as ColorMode) || defaultColorMode;
@@ -117,12 +161,22 @@ export function ThemeProvider({
     applyThemeToDOM(theme, resolvedColorMode);
   }, [theme, resolvedColorMode]);
 
+  useEffect(() => {
+    applyStyleToDOM(styleId, activeStyle, styleCatalog);
+  }, [styleId, activeStyle, styleCatalog]);
+
   // Update theme when id prop changes
   useEffect(() => {
     if (name !== themeId) {
       setThemeId(name);
     }
   }, [name]);
+
+  useEffect(() => {
+    if (initialStyleId !== styleId) {
+      setStyleId(initialStyleId);
+    }
+  }, [initialStyleId]);
 
   const setTheme = useCallback((newThemeId: string) => {
     if (themes[newThemeId]) {
@@ -133,6 +187,19 @@ export function ThemeProvider({
       );
     }
   }, []);
+
+  const setStyle = useCallback(
+    (newStyleId: string) => {
+      if (styleCatalog[newStyleId]) {
+        setStyleId(newStyleId);
+      } else {
+        console.warn(
+          `Style "${newStyleId}" not found. Available styles: ${Object.keys(styleCatalog).join(", ")}`,
+        );
+      }
+    },
+    [styleCatalog],
+  );
 
   const setColorMode = useCallback(
     (mode: ColorMode) => {
@@ -151,8 +218,23 @@ export function ThemeProvider({
       resolvedColorMode,
       setColorMode,
       availableThemes: themeNames,
+      style: activeStyle,
+      styleId,
+      setStyle,
+      availableStyles,
     }),
-    [theme, themeId, setTheme, colorMode, resolvedColorMode, setColorMode],
+    [
+      theme,
+      themeId,
+      setTheme,
+      colorMode,
+      resolvedColorMode,
+      setColorMode,
+      activeStyle,
+      styleId,
+      setStyle,
+      availableStyles,
+    ],
   );
 
   return (

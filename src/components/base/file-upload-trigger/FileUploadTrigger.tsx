@@ -1,8 +1,9 @@
 import type { DetailedReactHTMLElement, HTMLAttributes, ReactNode } from "react";
 import React, { cloneElement, useRef } from "react";
 import { filterDOMProps } from "@react-aria/utils";
+import { Button } from "../buttons/Button";
 
-interface FileTriggerProps {
+export interface FileTriggerProps {
     /**
      * Specifies what mime type of files are allowed.
      */
@@ -22,7 +23,9 @@ interface FileTriggerProps {
     /**
      * The children of the component.
      */
-    children: ReactNode;
+    children?: ReactNode;
+    /** Button label for the built-in trigger. Omit to provide a custom child trigger. */
+    label?: ReactNode;
     /**
      * Enables the selection of directories instead of individual files.
      */
@@ -33,13 +36,22 @@ interface FileTriggerProps {
  * A FileTrigger allows a user to access the file system with any pressable React Aria or React Spectrum component, or custom components built with usePress.
  */
 export const FileTrigger = (props: FileTriggerProps) => {
-    const { children, onSelect, acceptedFileTypes, allowsMultiple, defaultCamera, acceptDirectory, ...rest } = props;
+    const { children, label, onSelect, acceptedFileTypes, allowsMultiple, defaultCamera, acceptDirectory, ...rest } = props;
+
+    if (children != null && label !== undefined) {
+        throw new Error("FileTrigger accepts `label` or a custom child trigger, not both.");
+    }
+
+    const trigger = children ?? (label !== undefined ? <Button label={label} /> : undefined);
+    if (trigger === undefined || trigger === null) {
+        throw new Error("FileTrigger requires either `label` or one custom child trigger.");
+    }
 
     const inputRef = useRef<HTMLInputElement | null>(null);
     const domProps = filterDOMProps(rest);
 
     // Make sure that only one child is passed to the component.
-    const clonableElement = React.Children.only(children);
+    const clonableElement = React.Children.only(trigger);
 
     // Clone the child element and add an `onClick` handler to open the file dialog.
     const mainElement = cloneElement(clonableElement as DetailedReactHTMLElement<HTMLAttributes<HTMLElement>, HTMLElement>, {

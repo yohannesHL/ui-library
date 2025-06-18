@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "jsx": "react-jsx",
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": ["vite/client"],
+    "paths": {
+      "@yohanneshl/ui-library": ["../src/index.ts"],
+      "@yohanneshl/ui-library/styles/globals.css": ["../src/index.css"],
+      "@/*": ["../src/*"]
+    }
+  },
+  "include": ["src", "vite.config.ts"]
+}

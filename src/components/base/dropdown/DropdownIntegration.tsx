@@ -11,7 +11,7 @@ import {
   LovableIcon,
   PerplexityIcon,
   V0Icon,
-} from "@/components/foundations/integration-icons";
+} from "@/components/base/icons/integration-icons";
 import { ChevronDown, Copy01, TerminalSquare } from "@untitledui/icons";
 
 export const DropdownIntegration = () => {

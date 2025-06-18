@@ -30,3 +30,14 @@ export const Default: Story = {
     </Card>
   ),
 };
+
+export const PropDriven: Story = {
+  args: {
+    className: "w-[350px]",
+    eyebrow: "Prop driven",
+    title: "Create project",
+    description: "Deploy your new project in one click.",
+    content: <p className="text-sm">The card body is supplied as a direct prop.</p>,
+    footer: <Button color="primary">Deploy</Button>,
+  },
+};

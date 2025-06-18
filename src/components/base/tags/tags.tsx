@@ -1,9 +1,10 @@
-import { Dot } from "@/components/foundations/DotIcon";
+import { Dot } from "@/components/base/icons/DotIcon";
 import { cx } from "@/utils/cx";
 import { User01 } from "@untitledui/icons";
 import {
   type ImgHTMLAttributes,
   type PropsWithChildren,
+  type ReactNode,
   type RefAttributes,
   createContext,
   useContext,
@@ -71,19 +72,43 @@ const TagGroupContext = createContext<{
   size: "sm",
 });
 
-interface TagGroupProps
-  extends AriaTagGroupProps, RefAttributes<HTMLDivElement> {
+export interface TagGroupProps
+  extends Omit<AriaTagGroupProps, "children">, RefAttributes<HTMLDivElement> {
   label: string;
   size?: "sm" | "md" | "lg";
+  /** Data-driven tags. Omit this to compose a `TagList` and `Tag` children. */
+  items?: TagItem[];
+  children?: ReactNode | ((item: TagItem) => ReactNode);
 }
 
 export const TagGroup = ({
   label,
   selectionMode = "none",
   size = "sm",
+  items,
   children,
   ...otherProps
 }: TagGroupProps) => {
+  if (!items && typeof children === "function") {
+    throw new Error("TagGroup render functions require the `items` prop.");
+  }
+
+  if (items && children != null && typeof children !== "function") {
+    throw new Error("TagGroup accepts `items` with an optional renderer, or composed children.");
+  }
+
+  const tagList = items ? (
+    <AriaTagList items={items}>
+      {typeof children === "function"
+        ? children
+        : (item: TagItem) => (
+            <Tag key={item.id} {...item} />
+          )}
+    </AriaTagList>
+  ) : (
+    children as ReactNode
+  );
+
   return (
     <TagGroupContext.Provider value={{ selectionMode, size }}>
       <AriaTagGroup
@@ -92,7 +117,7 @@ export const TagGroup = ({
         disallowEmptySelection={selectionMode === "single"}
         {...otherProps}
       >
-        {children}
+        {tagList}
       </AriaTagGroup>
     </TagGroupContext.Provider>
   );
@@ -139,8 +164,11 @@ const styles = {
   },
 };
 
-interface TagProps
-  extends AriaTagProps, RefAttributes<object>, Omit<TagItem, "label" | "id"> {}
+export interface TagProps
+  extends AriaTagProps, RefAttributes<object>, Omit<TagItem, "id" | "label"> {
+  /** Tag content in the prop-driven form. */
+  label?: ReactNode;
+}
 
 export const Tag = ({
   id,
@@ -151,10 +179,12 @@ export const Tag = ({
   isDisabled,
   count,
   className,
+  label,
   children,
   onClose,
 }: PropsWithChildren<TagProps>) => {
   const context = useContext(TagGroupContext);
+  const content = label ?? children;
 
   const leadingContent = avatarSrc ? (
     <TagAvatar
@@ -170,7 +200,7 @@ export const Tag = ({
     <AriaTag
       id={id}
       isDisabled={isDisabled}
-      textValue={typeof children === "string" ? children : undefined}
+      textValue={typeof content === "string" ? content : undefined}
       className={(state) =>
         cx(
           "flex cursor-default items-center gap-0.75 rounded-md bg-primary text-secondary ring-1 ring-primary outline-focus-ring transition duration-50 ease-linear ring-inset focus-visible:outline-2 focus-visible:outline-offset-2",
@@ -213,7 +243,7 @@ export const Tag = ({
 
             {leadingContent}
 
-            {children}
+            {content}
 
             {typeof count === "number" && (
               <span

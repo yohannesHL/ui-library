@@ -42,7 +42,8 @@ type ButtonSize = keyof typeof styles.sizes;
 
 const ButtonGroupContext = createContext<{ size: ButtonSize }>({ size: "md" });
 
-interface ButtonGroupItemProps extends ToggleButtonProps, RefAttributes<HTMLButtonElement> {
+export interface ButtonGroupItemProps extends ToggleButtonProps, RefAttributes<HTMLButtonElement> {
+    label?: ReactNode;
     iconLeading?: FC<{ className?: string }> | ReactNode;
     iconTrailing?: FC<{ className?: string }> | ReactNode;
     onClick?: () => void;
@@ -53,6 +54,7 @@ export const ButtonGroupItem = ({
     iconLeading: IconLeading,
     iconTrailing: IconTrailing,
     children,
+    label,
     className,
     ...otherProps
 }: PropsWithChildren<ButtonGroupItemProps>) => {
@@ -63,8 +65,9 @@ export const ButtonGroupItem = ({
     }
 
     const { size } = context;
+    const content = label ?? children;
 
-    const isIcon = (IconLeading || IconTrailing) && !children;
+    const isIcon = (IconLeading || IconTrailing) && !content;
 
     return (
         <AriaToggleButton
@@ -76,7 +79,7 @@ export const ButtonGroupItem = ({
             {isReactComponent(IconLeading) && <IconLeading className={cx(styles.common.icon, styles.sizes[size].icon)} />}
             {isValidElement(IconLeading) && IconLeading}
 
-            {children}
+            {content}
 
             {isReactComponent(IconTrailing) && <IconTrailing className={cx(styles.common.icon, styles.sizes[size].icon)} />}
             {isValidElement(IconTrailing) && IconTrailing}
@@ -84,12 +87,46 @@ export const ButtonGroupItem = ({
     );
 };
 
-interface ButtonGroupProps extends Omit<ToggleButtonGroupProps, "orientation">, RefAttributes<HTMLDivElement> {
-    size?: ButtonSize;
-    className?: string;
+export interface ButtonGroupOption {
+    id: string;
+    label: ReactNode;
+    iconLeading?: FC<{ className?: string }> | ReactNode;
+    iconTrailing?: FC<{ className?: string }> | ReactNode;
+    isDisabled?: boolean;
 }
 
-export const ButtonGroup = ({ children, size = "md", className, ...otherProps }: ButtonGroupProps) => {
+export interface ButtonGroupProps extends Omit<ToggleButtonGroupProps, "orientation" | "children">, RefAttributes<HTMLDivElement> {
+    size?: ButtonSize;
+    className?: string;
+    /** Data-driven buttons. Omit this to compose `ButtonGroupItem` children. */
+    items?: ButtonGroupOption[];
+    children?: ReactNode | ((item: ButtonGroupOption) => ReactNode);
+}
+
+export const ButtonGroup = ({ children, items, size = "md", className, ...otherProps }: ButtonGroupProps) => {
+    if (!items && typeof children === "function") {
+        throw new Error("ButtonGroup render functions require the `items` prop.");
+    }
+
+    if (items && children != null && typeof children !== "function") {
+        throw new Error("ButtonGroup accepts `items` with an optional renderer, or composed children.");
+    }
+
+    const buttonChildren = items
+        ? typeof children === "function"
+            ? items.map((item) => children(item))
+            : items.map((item) => (
+                <ButtonGroupItem
+                    key={item.id}
+                    id={item.id}
+                    label={item.label}
+                    isDisabled={item.isDisabled}
+                    iconLeading={item.iconLeading}
+                    iconTrailing={item.iconTrailing}
+                />
+            ))
+        : children as ReactNode;
+
     return (
         <ButtonGroupContext.Provider value={{ size }}>
             <AriaToggleButtonGroup
@@ -97,7 +134,7 @@ export const ButtonGroup = ({ children, size = "md", className, ...otherProps }:
                 className={cx("relative z-0 inline-flex w-max -space-x-px rounded-lg shadow-xs", className)}
                 {...otherProps}
             >
-                {children}
+                {buttonChildren}
             </AriaToggleButtonGroup>
         </ButtonGroupContext.Provider>
     );

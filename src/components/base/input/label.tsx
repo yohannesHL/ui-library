@@ -5,8 +5,10 @@ import type { ReactNode, Ref } from "react";
 import type { LabelProps as AriaLabelProps } from "react-aria-components";
 import { Label as AriaLabel } from "react-aria-components";
 
-interface LabelProps extends AriaLabelProps {
-  children: ReactNode;
+export interface LabelProps extends AriaLabelProps {
+  /** Label content in the prop-driven form. */
+  text?: ReactNode;
+  children?: ReactNode;
   isInvalid?: boolean;
   isRequired?: boolean;
   tooltip?: string;
@@ -19,6 +21,8 @@ export const Label = ({
   isRequired,
   tooltip,
   tooltipDescription,
+  text,
+  children,
   className,
   ...props
 }: LabelProps) => {
@@ -35,7 +39,7 @@ export const Label = ({
         className,
       )}
     >
-      {props.children}
+      {text ?? children}
 
       <span
         className={cx(

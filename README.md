@@ -36,7 +36,7 @@ import '@yohanneshl/ui-library/styles/globals.css';
 
 function App() {
   return (
-    <ThemeProvider id="default" defaultColorMode="system">
+    <ThemeProvider name="default" style="default" defaultColorMode="system">
       <Button>Click me</Button>
     </ThemeProvider>
   );
@@ -47,13 +47,14 @@ function App() {
 
 ### ThemeProvider
 
-The `ThemeProvider` component manages brand themes and color modes (light/dark).
+The `ThemeProvider` component manages brand themes, visual styles, and color modes (light/dark).
 
 ```tsx
 import { ThemeProvider } from '@yohanneshl/ui-library';
 
 <ThemeProvider
-  id="neutral"           // Theme identifier: 'default' | 'neutral'
+  name="neutral"         // Theme identifier: 'default' | 'neutral' | 'agency-os'
+  style="flat"            // Style identifier: 'default' | 'flat'
   defaultColorMode="system"  // Color mode: 'light' | 'dark' | 'system'
   storageKey="my-app-color-mode"  // localStorage key for persistence
 >
@@ -61,12 +62,38 @@ import { ThemeProvider } from '@yohanneshl/ui-library';
 </ThemeProvider>
 ```
 
+Themes control color values and color mode. Styles control how component recipes
+use design tokens such as radius and elevation. They can be changed separately.
+The bundled `default` style preserves the current look; `flat` removes radius and
+shadow from components that use those shared Tailwind tokens. Apps can register
+additional token styles with the `styles` prop:
+
+```tsx
+const appStyles = {
+  tactile: {
+    displayName: "Tactile",
+    cssVars: {
+      "--radius-lg": "0.875rem",
+      "--shadow-xs": "var(--shadow-xs-skeuomorphic)",
+    },
+  },
+};
+
+<ThemeProvider name="neutral" style="tactile" styles={appStyles}>
+  {children}
+</ThemeProvider>
+```
+
+`useTheme()` exposes `style`, `styleId`, `setStyle`, and `availableStyles` alongside
+the existing theme state.
+
 ### Available Themes
 
 | Theme ID  | Description |
 |-----------|-------------|
 | `default` | Blue-based primary colors |
 | `neutral` | Grayscale neutral palette |
+| `agency-os` | Teal and warm neutral palette |
 
 ### useTheme Hook
 
@@ -116,7 +143,7 @@ Components are organized into categories:
 
 - `Input` - Text input field
 - `Checkbox` - Checkbox input
-- `Switch` - Toggle switch
+- `Toggle` - Toggle switch
 - `Select` - Dropdown select
 
 ### Feedback Components
@@ -127,7 +154,7 @@ Components are organized into categories:
 ### Data Display Components
 
 - `Avatar` - User avatar with fallback
-- `Tabs` - Tabbed content panels
+- `Badge` - Status indicator labels
 
 ### Container Components
 
@@ -140,12 +167,11 @@ Components are organized into categories:
 ```tsx
 import { Button } from '@yohanneshl/ui-library';
 
-<Button variant="primary" size="md">Primary</Button>
-<Button variant="secondary">Secondary</Button>
-<Button variant="destructive">Delete</Button>
-<Button variant="outline">Outline</Button>
-<Button variant="ghost">Ghost</Button>
-<Button variant="link">Link</Button>
+<Button color="primary" size="md">Primary</Button>
+<Button color="secondary">Secondary</Button>
+<Button color="primary-destructive">Delete</Button>
+<Button color="tertiary">Tertiary</Button>
+<Button color="link-color">Link</Button>
 ```
 
 ### Input
@@ -156,26 +182,69 @@ import { Input } from '@yohanneshl/ui-library';
 <Input
   label="Email"
   placeholder="you@example.com"
-  description="We'll never share your email"
+  hint="We'll never share your email"
 />
 ```
 
-### Card
+### Select
+
+`Select` accepts either data-driven `options` or composed `Select.Option` children.
+With `options`, the standard option rows are rendered automatically; a render
+function remains available for custom data-driven rows.
 
 ```tsx
-import { Card, CardHeader, CardTitle, CardContent } from '@yohanneshl/ui-library';
+const teams = [
+  { id: "design", label: "Design" },
+  { id: "engineering", label: "Engineering" },
+];
+
+<Select label="Team" options={teams} selectedKey={team} onSelectionChange={setTeam} />
+
+<Select label="Team" selectedKey={team} onSelectionChange={setTeam}>
+  <Select.Option id="design" label="Design">Design</Select.Option>
+  <Select.Option id="engineering" label="Engineering">Engineering</Select.Option>
+</Select>
+```
+
+Set `options` to an empty array to render an empty collection. `options` and static
+option children are mutually exclusive. The previous `items` prop remains as a
+deprecated alias.
+
+For large collections, prefer `options`: it avoids traversing JSX children and is
+easier to virtualize. Both forms still build and render an option collection, so
+virtualization is the next step when rendering every option becomes expensive.
+
+### Card
+
+Use direct props for a standard card layout, or use the slot components for full
+control. `children` can add custom body content to a prop-driven card.
+
+```tsx
+import { Button, Card } from '@yohanneshl/ui-library';
+
+<Card
+  eyebrow="Workspace"
+  title="Project settings"
+  description="Manage project access and defaults."
+  content={<p>Current plan: Pro</p>}
+  actions={<Button color="tertiary">More</Button>}
+  footer={<Button color="primary">Save changes</Button>}
+/>
 
 <Card>
-  <CardHeader>
-    <CardTitle>Card Title</CardTitle>
-  </CardHeader>
-  <CardContent>
+  <Card.Header>
+    <Card.Title>Card Title</Card.Title>
+  </Card.Header>
+  <Card.Content>
     Card content goes here
-  </CardContent>
+  </Card.Content>
 </Card>
 ```
 
 ### Dialog
+
+The standard dialog can be described with props. Use `children` for a custom
+body, or use the compound slots to control the trigger, heading, body, and actions.
 
 ```tsx
 import { Dialog, Button } from '@yohanneshl/ui-library';
@@ -184,20 +253,64 @@ import { Dialog, Button } from '@yohanneshl/ui-library';
   trigger={<Button>Open Dialog</Button>}
   title="Confirm Action"
   description="Are you sure you want to continue?"
+  content="This action cannot be undone."
+  actions={[
+    { label: 'Cancel', color: 'secondary' },
+    { label: 'Confirm', color: 'primary' },
+  ]}
 >
-  <Button>Confirm</Button>
+  <p>Optional custom dialog content.</p>
+</Dialog>
+
+<Dialog>
+  <Dialog.Trigger><Button>Open Dialog</Button></Dialog.Trigger>
+  <Dialog.Title>Confirm Action</Dialog.Title>
+  <Dialog.Description>Are you sure you want to continue?</Dialog.Description>
+  <Dialog.Content>This action cannot be undone.</Dialog.Content>
+  <Dialog.Actions>
+    <Button slot="close" color="secondary">Cancel</Button>
+    <Button slot="close" color="primary">Confirm</Button>
+  </Dialog.Actions>
 </Dialog>
 ```
 
-### Tabs
+### Collection components
 
 ```tsx
-import { Tabs } from '@yohanneshl/ui-library';
+import { ButtonGroup, RadioGroup, TagGroup, TagList, Tag } from '@yohanneshl/ui-library';
 
-<Tabs
-  tabs={[
-    { id: 'tab1', label: 'Tab 1', content: <div>Content 1</div> },
-    { id: 'tab2', label: 'Tab 2', content: <div>Content 2</div> },
+<ButtonGroup aria-label="Text alignment" items={[
+  { id: 'left', label: 'Left' },
+  { id: 'center', label: 'Center' },
+  { id: 'right', label: 'Right' },
+]} />
+
+<RadioGroup aria-label="Plan" options={[
+  { value: 'standard', label: 'Standard' },
+  { value: 'pro', label: 'Pro', hint: 'For teams' },
+]} />
+
+<TagGroup label="Topics" items={[
+  { id: 'design', label: 'Design' },
+  { id: 'engineering', label: 'Engineering' },
+]} />
+
+<TagGroup label="Topics">
+  <TagList><Tag id="design">Design</Tag></TagList>
+</TagGroup>
+```
+
+### HookForm
+
+Pass field descriptors when the form layout is data-driven. Use children and
+`FormField` when the form needs a custom structure.
+
+```tsx
+<HookForm
+  form={form}
+  fields={[
+    { name: 'email', render: ({ field }) => <Input label="Email" {...field} /> },
+    { name: 'name', render: ({ field }) => <Input label="Name" {...field} /> },
   ]}
 />
 ```
@@ -242,6 +355,7 @@ random values, network calls, or AI-generated code in the generation process.
 
 - Repeated runs leave unchanged files byte-for-byte intact, including their modification times.
 - A new component adds only its own story file.
+- Moving a component updates its generated source marker, title, and import path.
 - Changes to prop names, types, optionality, local inherited/nested types, union branches,
   or destructured default values update only the affected generated stories.
 - Styling, render-body, and comment changes do not rewrite stories.
@@ -258,6 +372,12 @@ Provider-dependent controls use typed examples in `src/stories/fixtures.tsx`.
 props supplied by a wrapper, and can override generated args with TypeScript
 expressions. Missing required values that cannot be inferred stop generation
 before any files are written; add a fixture for that component.
+
+## Runnable examples
+
+The `examples/` app imports the public package API and demonstrates style/theme
+switching plus both Select composition modes. Run it with `npm install --prefix
+examples` followed by `npm run dev --prefix examples`.
 
 For example, Select's fixture supplies its collection items and children, while
 the generated stories continue to control its size and disabled state. Updating

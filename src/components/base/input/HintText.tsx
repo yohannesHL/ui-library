@@ -3,19 +3,22 @@ import type { TextProps as AriaTextProps } from "react-aria-components";
 import { Text as AriaText } from "react-aria-components";
 import { cx } from "@/utils/cx";
 
-interface HintTextProps extends AriaTextProps {
+export interface HintTextProps extends AriaTextProps {
     /** Indicates that the hint text is an error message. */
     isInvalid?: boolean;
     ref?: Ref<HTMLElement>;
     size?: "sm" | "md";
-    children: ReactNode;
+    /** Hint message in the prop-driven form. */
+    text?: ReactNode;
+    children?: ReactNode;
 }
 
-export const HintText = ({ isInvalid, className, size = "md", ...props }: HintTextProps) => {
+export const HintText = ({ isInvalid, className, size = "md", text, children, ...props }: HintTextProps) => {
     return (
         <AriaText
             {...props}
             slot={isInvalid ? "errorMessage" : "description"}
+            children={text ?? children}
             className={cx(
                 "text-sm text-tertiary",
 

@@ -1,6 +1,7 @@
 import { HintText } from "@/components/base/input/HintText";
 import { Label } from "@/components/base/input/label";
 import { Popover } from "@/components/base/select/popover";
+import { SelectItem } from "@/components/base/select/SelectItem";
 import {
   type CommonProps,
   SelectContext,
@@ -39,7 +40,7 @@ import {
   ComboBoxStateContext,
 } from "react-aria-components";
 
-interface ComboBoxProps
+export interface ComboBoxProps
   extends
     Omit<AriaComboBoxProps<SelectItemType>, "children" | "items">,
     RefAttributes<HTMLDivElement>,
@@ -50,7 +51,7 @@ interface ComboBoxProps
   shortcutClassName?: string;
   /** Leading icon component displayed before the input. */
   icon?: FC | ReactNode;
-  children: AriaListBoxProps<SelectItemType>["children"];
+  children?: AriaListBoxProps<SelectItemType>["children"];
 }
 
 interface ComboBoxValueProps extends AriaGroupProps {
@@ -172,6 +173,14 @@ export const ComboBox = ({
   hideRequiredIndicator,
   ...otherProps
 }: ComboBoxProps) => {
+  if (items && children != null && typeof children !== "function") {
+    throw new Error("ComboBox accepts `items` with an optional renderer, or composed children.");
+  }
+
+  const listItems =
+    children ??
+    (items ? (item: SelectItemType) => <SelectItem {...item} /> : undefined);
+
   const placeholderRef = useRef<HTMLDivElement>(null);
   const [popoverWidth, setPopoverWidth] = useState("");
 
@@ -224,7 +233,7 @@ export const ComboBox = ({
               className={otherProps.popoverClassName}
             >
               <AriaListBox items={items} className="size-full outline-hidden">
-                {children}
+                {listItems}
               </AriaListBox>
             </Popover>
 

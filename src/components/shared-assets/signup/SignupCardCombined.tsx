@@ -3,7 +3,7 @@ import { SocialButton } from "@/components/base/buttons/SocialButton";
 import { Form } from "@/components/base/form/Form";
 import { HintText } from "@/components/base/input/HintText";
 import { Input, InputBase, TextField } from "@/components/base/input/Input";
-import { UntitledLogoMinimal } from "@/components/foundations/logo/UntitleduiLogoMinimal";
+import { UntitledLogoMinimal } from "@/components/base/icons/logo/UntitleduiLogoMinimal";
 import { cx } from "@/utils/cx";
 import { CheckCircle } from "@untitledui/icons";
 import { useState } from "react";

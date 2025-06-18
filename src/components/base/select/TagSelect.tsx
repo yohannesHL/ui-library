@@ -70,7 +70,7 @@ const TagSelectContext = createContext<{
   onInputChange: () => {},
 });
 
-interface TagSelectProps
+export interface TagSelectProps
   extends
     Omit<AriaComboBoxProps<SelectItemType>, "children" | "items">,
     RefAttributes<HTMLDivElement> {
@@ -85,7 +85,7 @@ interface TagSelectProps
   shortcutClassName?: string;
   selectedItems: ListData<SelectItemType>;
   icon?: IconComponentType | null;
-  children: AriaListBoxProps<SelectItemType>["children"];
+  children?: AriaListBoxProps<SelectItemType>["children"];
   onItemCleared?: (key: Key) => void;
   onItemInserted?: (key: Key) => void;
   valueFormatter?: (item: SelectItemType) => string;
@@ -107,6 +107,14 @@ export const TagSelectBase = ({
   className,
   ...props
 }: TagSelectProps) => {
+  if (items && children != null && typeof children !== "function") {
+    throw new Error("TagSelect accepts `items` with an optional renderer, or composed children.");
+  }
+
+  const listItems =
+    children ??
+    (items ? (item: SelectItemType) => <SelectItem {...item} /> : undefined);
+
   const { contains } = useFilter({ sensitivity: "base" });
   const selectedKeys = selectedItems.items.map((item) => item.id);
 
@@ -234,7 +242,7 @@ export const TagSelectBase = ({
                 selectionMode="multiple"
                 className="size-full outline-hidden"
               >
-                {children}
+                {listItems}
               </AriaListBox>
             </Popover>
 

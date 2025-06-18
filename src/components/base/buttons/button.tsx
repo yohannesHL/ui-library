@@ -132,6 +132,8 @@ export const styles = sortCx({
  * Common props shared between button and anchor variants
  */
 export interface CommonProps {
+    /** Button text when a children composition is not needed. */
+    label?: ReactNode;
     /** Disables the button and shows a disabled state */
     isDisabled?: boolean;
     /** Shows a loading spinner and disables the button */
@@ -173,6 +175,7 @@ export const Button = ({
     size = "sm",
     color = "primary",
     children,
+    label,
     className,
     noTextPadding,
     iconLeading: IconLeading,
@@ -182,10 +185,11 @@ export const Button = ({
     showTextWhileLoading,
     ...otherProps
 }: Props) => {
+    const content = label ?? children;
     const href = "href" in otherProps ? otherProps.href : undefined;
     const Component = href ? AriaLink : AriaButton;
 
-    const isIcon = (IconLeading || IconTrailing) && !children;
+    const isIcon = (IconLeading || IconTrailing) && !content;
     const isLinkType = ["link-gray", "link-color", "link-destructive"].includes(color);
 
     noTextPadding = isLinkType || noTextPadding;
@@ -251,9 +255,9 @@ export const Button = ({
                 </svg>
             )}
 
-            {children && (
+            {content != null && (
                 <span data-text className={cx("transition-inherit-all", !noTextPadding && "px-0.5")}>
-                    {children}
+                    {content}
                 </span>
             )}
 

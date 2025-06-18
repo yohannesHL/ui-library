@@ -1,5 +1,5 @@
 import { Avatar } from "@/components/base/avatar/Avatar";
-import { Dribbble, LinkedIn, X } from "@/components/foundations/social-icons";
+import { Dribbble, LinkedIn, X } from "@/components/base/icons/social-icons";
 
 const teamMembers = [
   {

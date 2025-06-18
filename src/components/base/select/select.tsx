@@ -4,8 +4,8 @@ import { Label } from "@/components/base/input/label";
 import { cx } from "@/utils/cx";
 import { isReactComponent } from "@/utils/is-react-component";
 import { ChevronDown } from "@untitledui/icons";
-import type { FC, ReactNode, Ref, RefAttributes } from "react";
-import { isValidElement } from "react";
+import type { FC, ReactElement, ReactNode, Ref, RefAttributes } from "react";
+import { Children, Fragment, isValidElement } from "react";
 import type { SelectProps as AriaSelectProps } from "react-aria-components";
 import {
   Button as AriaButton,
@@ -15,7 +15,7 @@ import {
 } from "react-aria-components";
 import { ComboBox } from "./Combobox";
 import { Popover } from "./popover";
-import { SelectItem } from "./SelectItem";
+import { SelectItem, type SelectItemProps } from "./SelectItem";
 import {
   type CommonProps,
   SelectContext,
@@ -35,10 +35,57 @@ export interface SelectProps
     Omit<AriaSelectProps<SelectItemType>, "children" | "items">,
     RefAttributes<HTMLDivElement>,
     CommonProps {
+  /** Data-driven options. Each option's `id` is its collection key. */
+  options?: SelectItemType[];
+  /** @deprecated Use `options`. */
   items?: SelectItemType[];
   popoverClassName?: string;
   icon?: FC | ReactNode;
-  children: ReactNode | ((item: SelectItemType) => ReactNode);
+  /**
+   * A renderer for `options`, or `<Select.Option>` children when `options` is omitted.
+   * With `options` and no renderer, each option is rendered automatically.
+   */
+  children?: ReactNode | ((item: SelectItemType) => ReactNode);
+}
+
+type SelectOptionElement = ReactElement<SelectItemProps>;
+
+function collectOptions(
+  children: ReactNode,
+  options: Array<{ item: SelectItemType; props: SelectItemProps }>,
+) {
+  Children.forEach(children, (child) => {
+    if (child == null || typeof child === "boolean") return;
+
+    if (isValidElement(child) && child.type === Fragment) {
+      const fragment = child as ReactElement<{ children?: ReactNode }>;
+      collectOptions(fragment.props.children, options);
+      return;
+    }
+
+    if (!isValidElement(child) || child.type !== SelectItem) {
+      throw new Error(
+        "Select children must be Select.Option elements. Use `options` for data-driven options.",
+      );
+    }
+
+    const option = child as SelectOptionElement;
+    const props = option.props;
+    const label =
+      props.label ?? (typeof props.children === "string" ? props.children : undefined);
+
+    options.push({
+      props,
+      item: {
+        id: props.id,
+        label,
+        avatarUrl: props.avatarUrl,
+        isDisabled: props.isDisabled,
+        supportingText: props.supportingText,
+        icon: props.icon,
+      },
+    });
+  });
 }
 
 interface SelectValueProps {
@@ -150,6 +197,7 @@ const Select = ({
   icon,
   size = "md",
   children,
+  options,
   items,
   label,
   hint,
@@ -158,6 +206,42 @@ const Select = ({
   className,
   ...rest
 }: SelectProps) => {
+  if (options !== undefined && items !== undefined) {
+    throw new Error("Select accepts `options` or the deprecated `items` prop, not both.");
+  }
+
+  const dataOptions = options ?? items;
+  const hasDataOptions = dataOptions !== undefined;
+  const optionElements: Array<{ item: SelectItemType; props: SelectItemProps }> = [];
+  const itemRenderer = typeof children === "function" ? children : undefined;
+
+  if (!hasDataOptions && itemRenderer) {
+    throw new Error("Select render-function children require the `options` prop.");
+  }
+
+  if (hasDataOptions && children != null && !itemRenderer) {
+    throw new Error(
+      "Select accepts either `options` with an optional render function, or Select.Option children.",
+    );
+  }
+
+  if (!hasDataOptions) {
+    collectOptions(typeof children === "function" ? undefined : children, optionElements);
+  }
+
+  const collectionItems = dataOptions ?? optionElements.map(({ item }) => item);
+  const optionPropsById = new Map(
+    optionElements.map(({ item, props }) => [item.id, props] as const),
+  );
+  const renderItem = itemRenderer
+    ? itemRenderer
+    : hasDataOptions
+      ? (item: SelectItemType) => <SelectItem {...item} />
+      : (item: SelectItemType) => {
+          const optionProps = optionPropsById.get(item.id);
+          return optionProps ? <SelectItem {...optionProps} /> : null;
+        };
+
   return (
     <SelectContext.Provider value={{ size }}>
       <AriaSelect
@@ -183,8 +267,8 @@ const Select = ({
             <SelectValue {...state} {...{ size, placeholder }} icon={icon} />
 
             <Popover size={size} className={rest.popoverClassName}>
-              <AriaListBox items={items} className="size-full outline-hidden">
-                {children}
+              <AriaListBox items={collectionItems} className="size-full outline-hidden">
+                {renderItem}
               </AriaListBox>
             </Popover>
 
@@ -206,8 +290,10 @@ const Select = ({
 const _Select = Select as typeof Select & {
   ComboBox: typeof ComboBox;
   Item: typeof SelectItem;
+  Option: typeof SelectItem;
 };
 _Select.ComboBox = ComboBox;
 _Select.Item = SelectItem;
+_Select.Option = SelectItem;
 
 export { _Select as Select };

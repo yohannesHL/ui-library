@@ -3,7 +3,7 @@ import { SocialButton } from "@/components/base/buttons/SocialButton";
 import { Checkbox } from "@/components/base/checkbox/Checkbox";
 import { Form } from "@/components/base/form/Form";
 import { Input } from "@/components/base/input/Input";
-import { UntitledLogoMinimal } from "@/components/foundations/logo/UntitleduiLogoMinimal";
+import { UntitledLogoMinimal } from "@/components/base/icons/logo/UntitleduiLogoMinimal";
 
 export const LoginCardCombined = () => {
   return (

@@ -4,7 +4,7 @@ import { cx } from "@/utils/cx";
 import { ChevronDown } from "@untitledui/icons";
 import { type SelectHTMLAttributes, useId } from "react";
 
-interface NativeSelectProps extends Omit<
+export interface NativeSelectProps extends Omit<
   SelectHTMLAttributes<HTMLSelectElement>,
   "size"
 > {
@@ -12,7 +12,8 @@ interface NativeSelectProps extends Omit<
   hint?: string;
   selectClassName?: string;
   size?: "sm" | "md" | "lg";
-  options: { label: string; value: string; disabled?: boolean }[];
+  /** Data-driven options. Omit this to compose native `<option>` children. */
+  options?: { label: string; value: string; disabled?: boolean }[];
 }
 
 const styles = {
@@ -34,11 +35,16 @@ export const NativeSelect = ({
   label,
   hint,
   options,
+  children,
   className,
   selectClassName,
   size = "md",
   ...props
 }: NativeSelectProps) => {
+  if (options !== undefined && children != null) {
+    throw new Error("NativeSelect accepts `options` or native `<option>` children, not both.");
+  }
+
   const id = useId();
   const selectId = `select-native-${id}`;
   const hintId = `select-native-hint-${id}`;
@@ -75,11 +81,13 @@ export const NativeSelect = ({
             selectClassName,
           )}
         >
-          {options.map((opt) => (
-            <option key={opt.value} value={opt.value}>
-              {opt.label}
-            </option>
-          ))}
+          {options !== undefined
+            ? options.map((opt) => (
+                <option key={opt.value} value={opt.value} disabled={opt.disabled}>
+                  {opt.label}
+                </option>
+              ))
+            : children}
         </select>
 
         <ChevronDown

@@ -2,6 +2,7 @@ node_modules/
 *.tsbuildinfo
 .DS_Store
 dist-ssr
+examples/dist/
 *.local
 .env
 .nitro

@@ -1,4 +1,4 @@
-import { Dot } from "@/components/foundations/DotIcon";
+import { Dot } from "@/components/base/icons/DotIcon";
 import { cx } from "@/utils/cx";
 import { X as CloseX } from "@untitledui/icons";
 import type { MouseEventHandler, ReactNode } from "react";
@@ -148,12 +148,15 @@ export interface BadgeProps<T extends BadgeTypes> {
   type?: T;
   size?: Sizes;
   color?: BadgeColor<T>;
-  children: ReactNode;
+  /** Badge text when using the prop-driven form. */
+  label?: ReactNode;
+  children?: ReactNode;
   className?: string;
 }
 
 export const Badge = <T extends BadgeTypes>(props: BadgeProps<T>) => {
-  const { type = "pill-color", size = "md", color = "gray", children } = props;
+  const { type = "pill-color", size = "md", color = "gray", label, children } = props;
+  const content = label ?? children;
   const colors = withPillTypes[type];
 
   const pillSizes = {
@@ -182,17 +185,18 @@ export const Badge = <T extends BadgeTypes>(props: BadgeProps<T>) => {
         props.className,
       )}
     >
-      {children}
+      {content}
     </span>
   );
 };
 
-interface BadgeWithDotProps<T extends BadgeTypes> {
+export interface BadgeWithDotProps<T extends BadgeTypes> {
   type?: T;
   size?: Sizes;
   color?: BadgeTypeToColorMap<typeof withBadgeTypes>[T];
   className?: string;
-  children: ReactNode;
+  label?: ReactNode;
+  children?: ReactNode;
 }
 
 export const BadgeWithDot = <T extends BadgeTypes>(
@@ -203,8 +207,10 @@ export const BadgeWithDot = <T extends BadgeTypes>(
     color = "gray",
     type = "pill-color",
     className,
+    label,
     children,
   } = props;
+  const content = label ?? children;
 
   const colors = withBadgeTypes[type];
 
@@ -236,18 +242,19 @@ export const BadgeWithDot = <T extends BadgeTypes>(
       )}
     >
       <Dot className={colors.styles[color].addon} size="sm" />
-      {children}
+      {content}
     </span>
   );
 };
 
-interface BadgeWithIconProps<T extends BadgeTypes> {
+export interface BadgeWithIconProps<T extends BadgeTypes> {
   type?: T;
   size?: Sizes;
   color?: BadgeTypeToColorMap<typeof withBadgeTypes>[T];
   iconLeading?: IconComponentType;
   iconTrailing?: IconComponentType;
-  children: ReactNode;
+  label?: ReactNode;
+  children?: ReactNode;
   className?: string;
 }
 
@@ -260,9 +267,11 @@ export const BadgeWithIcon = <T extends BadgeTypes>(
     type = "pill-color",
     iconLeading: IconLeading,
     iconTrailing: IconTrailing,
+    label,
     children,
     className,
   } = props;
+  const content = label ?? children;
 
   const colors = withBadgeTypes[type];
 
@@ -317,7 +326,7 @@ export const BadgeWithIcon = <T extends BadgeTypes>(
           className={cx(colors.styles[color].addon, "size-3 stroke-3")}
         />
       )}
-      {children}
+      {content}
       {IconTrailing && (
         <IconTrailing
           className={cx(colors.styles[color].addon, "size-3 stroke-3")}
@@ -327,12 +336,13 @@ export const BadgeWithIcon = <T extends BadgeTypes>(
   );
 };
 
-interface BadgeWithFlagProps<T extends BadgeTypes> {
+export interface BadgeWithFlagProps<T extends BadgeTypes> {
   type?: T;
   size?: Sizes;
   flag?: FlagTypes;
   color?: BadgeTypeToColorMap<typeof withPillTypes>[T];
-  children: ReactNode;
+  label?: ReactNode;
+  children?: ReactNode;
 }
 
 export const BadgeWithFlag = <T extends BadgeTypes>(
@@ -343,8 +353,10 @@ export const BadgeWithFlag = <T extends BadgeTypes>(
     color = "gray",
     flag = "AU",
     type = "pill-color",
+    label,
     children,
   } = props;
+  const content = label ?? children;
 
   const colors = withPillTypes[type];
 
@@ -378,17 +390,18 @@ export const BadgeWithFlag = <T extends BadgeTypes>(
         className="size-4 max-w-none rounded-full"
         alt={`${flag} flag`}
       />
-      {children}
+      {content}
     </span>
   );
 };
 
-interface BadgeWithImageProps<T extends BadgeTypes> {
+export interface BadgeWithImageProps<T extends BadgeTypes> {
   type?: T;
   size?: Sizes;
   imgSrc: string;
   color?: BadgeTypeToColorMap<typeof withPillTypes>[T];
-  children: ReactNode;
+  label?: ReactNode;
+  children?: ReactNode;
 }
 
 export const BadgeWithImage = <T extends BadgeTypes>(
@@ -399,8 +412,10 @@ export const BadgeWithImage = <T extends BadgeTypes>(
     color = "gray",
     type = "pill-color",
     imgSrc,
+    label,
     children,
   } = props;
+  const content = label ?? children;
 
   const colors = withPillTypes[type];
 
@@ -434,17 +449,18 @@ export const BadgeWithImage = <T extends BadgeTypes>(
         className="size-4 max-w-none rounded-full"
         alt="Badge image"
       />
-      {children}
+      {content}
     </span>
   );
 };
 
-interface BadgeWithButtonProps<T extends BadgeTypes> {
+export interface BadgeWithButtonProps<T extends BadgeTypes> {
   type?: T;
   size?: Sizes;
   icon?: IconComponentType;
   color?: BadgeTypeToColorMap<typeof withPillTypes>[T];
-  children: ReactNode;
+  label?: ReactNode;
+  children?: ReactNode;
   /**
    * The label for the button.
    */
@@ -464,8 +480,10 @@ export const BadgeWithButton = <T extends BadgeTypes>(
     type = "pill-color",
     icon: Icon = CloseX,
     buttonLabel,
+    label,
     children,
   } = props;
+  const content = label ?? children;
 
   const colors = withPillTypes[type];
 
@@ -494,7 +512,7 @@ export const BadgeWithButton = <T extends BadgeTypes>(
         colors.styles[color].root,
       )}
     >
-      {children}
+      {content}
       <button
         type="button"
         aria-label={buttonLabel}
@@ -511,7 +529,7 @@ export const BadgeWithButton = <T extends BadgeTypes>(
   );
 };
 
-interface BadgeIconProps<T extends BadgeTypes> {
+export interface BadgeIconProps<T extends BadgeTypes> {
   type?: T;
   size?: Sizes;
   icon: IconComponentType;

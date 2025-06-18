@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@source "./components";
+@source "../examples";
 @import "./styles/theme.css";
 
 @plugin "tailwindcss-animate";

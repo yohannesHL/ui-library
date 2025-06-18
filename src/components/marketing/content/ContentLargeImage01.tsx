@@ -1,6 +1,6 @@
 import { Badge } from "@/components/base/badges/Badges";
 import { Button } from "@/components/base/buttons/Button";
-import { Facebook, LinkedIn, X } from "@/components/foundations/social-icons";
+import { Facebook, LinkedIn, X } from "@/components/base/icons/social-icons";
 import { useClipboard } from "@/hooks/use-clipboard";
 import { Check, Copy01, Link01 } from "@untitledui/icons";
 

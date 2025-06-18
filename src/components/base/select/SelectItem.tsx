@@ -36,7 +36,7 @@ const sizes = {
   },
 };
 
-interface SelectItemProps
+export interface SelectItemProps
   extends Omit<AriaListBoxItemProps<SelectItemType>, "id">, SelectItemType {
   /** The selection indicator to be displayed on the item. */
   selectionIndicator?: "checkmark" | "checkbox" | "none";

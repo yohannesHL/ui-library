@@ -3,6 +3,8 @@ export * from "./components";
 
 // Themes
 export * from "./themes";
+export { styleNames, uiStyles } from "./styles/presets";
+export type { UIStyle } from "./styles/presets";
 
 // Utils
 export { cn } from "./utils/cn";

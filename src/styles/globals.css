@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@source "../components";
+@source "../index.mjs";
 @import "./theme.css";
 @import "./typography.css";
 

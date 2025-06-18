@@ -131,6 +131,8 @@ const colorClasses: Record<
 });
 
 export interface BadgeGroupProps {
+  /** Main badge text in the prop-driven form. */
+  label?: ReactNode;
   children?: string | ReactNode;
   addonText: string;
   size?: Size;
@@ -146,6 +148,7 @@ export interface BadgeGroupProps {
 
 export const BadgeGroup = ({
   children,
+  label,
   addonText,
   size = "md",
   color = "brand",
@@ -154,8 +157,9 @@ export const BadgeGroup = ({
   className,
   iconTrailing: IconTrailing = ArrowRight,
 }: BadgeGroupProps) => {
+  const content = label ?? children;
   const colors = colorClasses[theme][color];
-  const sizes = getSizeClasses(theme, !!children, !!IconTrailing)[align][size];
+  const sizes = getSizeClasses(theme, !!content, !!IconTrailing)[align][size];
 
   const rootClasses = cx(
     "inline-flex w-max cursor-pointer items-center transition duration-100 ease-linear",
@@ -182,7 +186,7 @@ export const BadgeGroup = ({
       <div className={rootClasses}>
         {theme === "modern" && <span className={dotClasses} />}
 
-        {children}
+        {content}
 
         <span className={addonClasses}>
           {addonText}
@@ -204,7 +208,7 @@ export const BadgeGroup = ({
         {addonText}
       </span>
 
-      {children}
+      {content}
 
       {/* Trailing icon */}
       {isReactComponent(IconTrailing) && (

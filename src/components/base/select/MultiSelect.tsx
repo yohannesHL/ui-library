@@ -1,7 +1,7 @@
 import { Button } from "@/components/base/buttons/Button";
 import { HintText } from "@/components/base/input/HintText";
 import { Label } from "@/components/base/input/label";
-import { FeaturedIcon } from "@/components/foundations/featured-icon/FeaturedIcon";
+import { FeaturedIcon } from "@/components/base/icons/featured-icon/FeaturedIcon";
 import { cx } from "@/utils/cx";
 import { ChevronDown, SearchLg } from "@untitledui/icons";
 import type { ReactNode, RefAttributes } from "react";
@@ -134,11 +134,11 @@ const MultiSelectEmptyState = ({
   </div>
 );
 
-interface MultiSelectProps extends RefAttributes<HTMLDivElement>, CommonProps {
+export interface MultiSelectProps extends RefAttributes<HTMLDivElement>, CommonProps {
   /** The items to display in the listbox. */
   items?: SelectItemType[];
   /** The children to render for each item. */
-  children: ReactNode | ((item: SelectItemType) => ReactNode);
+  children?: ReactNode | ((item: SelectItemType) => ReactNode);
   /** The currently selected keys (controlled). */
   selectedKeys?: Selection;
   /** The initial selected keys (uncontrolled). */
@@ -205,6 +205,18 @@ const MultiSelectRoot = ({
   selectedCountFormatter,
   supportingText,
 }: MultiSelectProps) => {
+  if (items && children != null && typeof children !== "function") {
+    throw new Error("MultiSelect accepts `items` with an optional renderer, or composed children.");
+  }
+
+  const listItems =
+    children ??
+    (items
+      ? (item: SelectItemType) => (
+          <SelectItem {...item} selectionIndicator="checkbox" />
+        )
+      : undefined);
+
   const { contains } = useFilter({ sensitivity: "base" });
   const [searchValue, setSearchValue] = useState("");
 
@@ -375,7 +387,7 @@ const MultiSelectRoot = ({
                     popoverMaxHeights[size],
                   )}
                 >
-                  {children}
+                  {listItems}
                 </AriaListBox>
               </AriaAutocomplete>
 

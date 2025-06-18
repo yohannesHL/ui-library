@@ -30,7 +30,7 @@ const options: SelectItemType[] = [{ id: 'alex', label: 'Alex Morgan' }, { id: '
 const image = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400"><rect width="640" height="400" fill="#e9e4f5"/><circle cx="320" cy="200" r="90" fill="#7f56d9"/></svg>');
 
 export function SelectExample(props: Omit<ComponentProps<typeof Select>, 'children'>) {
-  return <Select label="Team member" {...props} items={options}>{(item) => <Select.Item id={item.id} label={item.label} />}</Select>;
+  return <Select label="Team member" {...props} options={options} />;
 }
 export function ComboBoxExample(props: Omit<ComponentProps<typeof ComboBox>, 'children'>) {
   return <ComboBox label="Team member" {...props} items={options}>{(item) => <SelectItem id={item.id} label={item.label} />}</ComboBox>;
@@ -104,7 +104,7 @@ export function TooltipTriggerExample(props: ComponentProps<typeof TooltipTrigge
 export function FileTriggerExample(props: Omit<ComponentProps<typeof FileTrigger>, 'children'>) {
   return <FileTrigger {...props}><Button>Choose a file</Button></FileTrigger>;
 }
-export function HookFormExample(props: Omit<ComponentProps<typeof HookForm>, 'form' | 'children'>) {
+export function HookFormExample(props: Omit<ComponentProps<typeof HookForm>, 'form' | 'children' | 'fields'>) {
   const form = useForm({ defaultValues: { email: '' } });
   return <HookForm {...props} form={form}><FormField name="email" control={form.control}>{({ field }) => <Input label="Email" {...field} />}</FormField></HookForm>;
 }

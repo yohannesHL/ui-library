@@ -8,7 +8,7 @@ import {
   MastercardIcon,
   UnionPayIcon,
   VisaIcon,
-} from "@/components/foundations/payment-icons";
+} from "@/components/base/icons/payment-icons";
 import { cx } from "@/utils/cx";
 import { useControlledState } from "@react-stately/utils";
 
