@@ -24,6 +24,8 @@ export const uiStyles: Record<string, UIStyle> = {
       "--radius-xl": "0px",
       "--radius-2xl": "0px",
       "--radius-3xl": "0px",
+      "--radius-control-inner": "0px",
+      "--radius-group": "0px",
       "--shadow-xs": "none",
       "--shadow-sm": "none",
       "--shadow-md": "none",

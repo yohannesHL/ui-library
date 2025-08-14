@@ -36,7 +36,7 @@ import '@yohanneshl/ui-library/styles/globals.css';
 
 function App() {
   return (
-    <ThemeProvider name="default" style="default" defaultColorMode="system">
+    <ThemeProvider name="default" style="default" density="regular" defaultColorMode="system">
       <Button>Click me</Button>
     </ThemeProvider>
   );
@@ -47,14 +47,15 @@ function App() {
 
 ### ThemeProvider
 
-The `ThemeProvider` component manages brand themes, visual styles, and color modes (light/dark).
+The `ThemeProvider` manages color themes, visual styles, spacing density, and color mode (light/dark).
 
 ```tsx
 import { ThemeProvider } from '@yohanneshl/ui-library';
 
 <ThemeProvider
-  name="neutral"         // Theme identifier: 'default' | 'neutral' | 'agency-os'
+  name="neutral"         // Theme identifier: 'default' | 'neutral'
   style="flat"            // Style identifier: 'default' | 'flat'
+  density="compact"       // Density: 'minimal' | 'compact' | 'regular' | 'comfortable'
   defaultColorMode="system"  // Color mode: 'light' | 'dark' | 'system'
   storageKey="my-app-color-mode"  // localStorage key for persistence
 >
@@ -62,10 +63,11 @@ import { ThemeProvider } from '@yohanneshl/ui-library';
 </ThemeProvider>
 ```
 
-Themes control color values and color mode. Styles control how component recipes
-use design tokens such as radius and elevation. They can be changed separately.
-The bundled `default` style preserves the current look; `flat` removes radius and
-shadow from components that use those shared Tailwind tokens. Apps can register
+Themes control color values and color mode. Styles control visual treatment such
+as radius and elevation. Density controls the shared spacing scale; text sizes
+remain fixed for readability. These settings can be changed separately. The
+bundled `default` style preserves the current look; `flat` removes radius and
+shadow from components that use shared design tokens. Apps can register
 additional token styles with the `styles` prop:
 
 ```tsx
@@ -84,8 +86,20 @@ const appStyles = {
 </ThemeProvider>
 ```
 
-`useTheme()` exposes `style`, `styleId`, `setStyle`, and `availableStyles` alongside
-the existing theme state.
+Apps can register additional densities with the `densities` prop:
+
+```tsx
+const appDensities = {
+  spacious: { displayName: "Spacious", spacing: "0.3125rem" },
+};
+
+<ThemeProvider density="spacious" densities={appDensities}>
+  {children}
+</ThemeProvider>
+```
+
+`useTheme()` exposes `style`, `styleId`, `setStyle`, and `availableStyles`, plus
+`density`, `densityId`, `setDensity`, and `availableDensities`.
 
 ### Available Themes
 
@@ -93,7 +107,15 @@ the existing theme state.
 |-----------|-------------|
 | `default` | Blue-based primary colors |
 | `neutral` | Grayscale neutral palette |
-| `agency-os` | Teal and warm neutral palette |
+
+### Available Densities
+
+| Density ID | Base spacing | Use |
+|------------|--------------|-----|
+| `minimal` | 3px | Smallest component and layout spacing |
+| `compact` | 3.5px | Dense screens and data-heavy views |
+| `regular` | 4px | Default balance |
+| `comfortable` | 4.5px | Roomier controls and layouts |
 
 ### useTheme Hook
 
@@ -111,6 +133,9 @@ function ThemeSwitcher() {
     resolvedColorMode, // Actual applied mode ('light' or 'dark')
     setColorMode,    // Change mode: setColorMode('dark')
     availableThemes, // Array of available theme names
+    densityId,      // Current spacing density ('minimal' | 'compact' | 'regular' | 'comfortable')
+    setDensity,     // Change spacing density: setDensity('comfortable')
+    availableDensities,
   } = useTheme();
 
   return (
@@ -131,34 +156,18 @@ function ThemeSwitcher() {
 
 ## Components
 
-Components are organized into categories:
+Components are organized by role:
 
-### Base Components
+- `action/`, `input/`, and `navigation/` contain interactive controls grouped by
+  what they do.
+- `display/`, `feedback/`, `layout/`, and `utilities/` contain visual content,
+  status components, page structure, and supporting behavior.
+- `icons/` contains reusable icon assets.
+- `patterns/` contains composed sections and complete flows. Marketing sections
+  live under `patterns/marketing/`; authentication and page flows live beside it.
 
-- `Button` - Primary action button with variants
-- `Badge` - Status indicator labels
-- `ThemeProvider` - Theme context provider
-
-### Form Components
-
-- `Input` - Text input field
-- `Checkbox` - Checkbox input
-- `Toggle` - Toggle switch
-- `Select` - Dropdown select
-
-### Feedback Components
-
-- `Dialog` - Modal dialog
-- `Tooltip` - Hover tooltip
-
-### Data Display Components
-
-- `Avatar` - User avatar with fallback
-- `Badge` - Status indicator labels
-
-### Container Components
-
-- `Card` - Content card container
+`src/components/index.ts` is the public component export barrel. Supporting
+parts and implementation files remain internal unless that barrel exports them.
 
 ## Component Examples
 
@@ -388,7 +397,7 @@ rewrite existing stories automatically. To apply an intentional change to one
 component, use its exact key from the story's `@component` header:
 
 ```bash
-npm run stories:generate -- --refresh 'src/components/base/select/Select.tsx#Select'
+npm run stories:generate -- --refresh 'src/components/input/select/Select.tsx#Select'
 ```
 
 `--refresh` can be repeated for several components. It still protects handwritten
