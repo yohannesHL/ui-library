@@ -2,6 +2,7 @@ import * as fs from "fs";
 import * as path from "path";
 import prompts from "prompts";
 import { themes, themeNames } from "../themes";
+import { uiDensities, densityNames } from "../styles/densities";
 
 async function main() {
   console.log("\n🎨 UI Library Initializer\n");
@@ -17,6 +18,17 @@ async function main() {
         description: `Use the ${themes[name].displayName} theme`,
       })),
       initial: 0,
+    },
+    {
+      type: "select",
+      name: "density",
+      message: "Select a base density:",
+      choices: densityNames.map((name) => ({
+        title: uiDensities[name].displayName,
+        value: name,
+        description: `${uiDensities[name].displayName} component spacing`,
+      })),
+      initial: densityNames.indexOf("regular"),
     },
     {
       type: "select",
@@ -50,6 +62,7 @@ async function main() {
 
 const config: UILibraryConfig = {
   theme: "${response.theme}",
+  density: "${response.density}",
   colorMode: "${response.colorMode}",
 };
 

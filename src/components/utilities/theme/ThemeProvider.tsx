@@ -154,13 +154,19 @@ export function ThemeProvider({
     () => ({ ...uiStyles, ...customStyles }),
     [customStyles],
   );
-  const activeStyle = styleCatalog[styleId] ?? styleCatalog.default ?? uiStyles.default;
-  const availableStyles = useMemo(() => Object.keys(styleCatalog), [styleCatalog]);
+  const activeStyle =
+    styleCatalog[styleId] ?? styleCatalog.default ?? uiStyles.default;
+  const availableStyles = useMemo(
+    () => Object.keys(styleCatalog),
+    [styleCatalog],
+  );
   const densityCatalog = useMemo(
     () => ({ ...uiDensities, ...customDensities }),
     [customDensities],
   );
-  const activeDensity = densityCatalog[densityId] ?? densityCatalog.regular ?? uiDensities.regular;
+  const activeDensityId = densityCatalog[densityId] ? densityId : "regular";
+  const activeDensity =
+    densityCatalog[activeDensityId] ?? uiDensities.regular;
   const availableDensities = useMemo(
     () => Object.keys(densityCatalog),
     [densityCatalog],
@@ -199,11 +205,8 @@ export function ThemeProvider({
 
   useEffect(() => {
     applyStyleToDOM(styleId, activeStyle, styleCatalog);
-  }, [styleId, activeStyle, styleCatalog]);
-
-  useEffect(() => {
-    applyDensityToDOM(densityId, activeDensity);
-  }, [densityId, activeDensity]);
+    applyDensityToDOM(activeDensityId, activeDensity);
+  }, [styleId, activeStyle, styleCatalog, activeDensityId, activeDensity]);
 
   // Update theme when id prop changes
   useEffect(() => {
@@ -219,10 +222,13 @@ export function ThemeProvider({
   }, [initialStyleId]);
 
   useEffect(() => {
-    if (initialDensityId !== densityId) {
-      setDensityId(initialDensityId);
+    const nextDensityId = densityCatalog[initialDensityId]
+      ? initialDensityId
+      : "regular";
+    if (nextDensityId !== densityId) {
+      setDensityId(nextDensityId);
     }
-  }, [initialDensityId]);
+  }, [initialDensityId, densityCatalog]);
 
   const setTheme = useCallback((newThemeId: string) => {
     if (themes[newThemeId]) {
@@ -282,7 +288,7 @@ export function ThemeProvider({
       setStyle,
       availableStyles,
       density: activeDensity,
-      densityId,
+      densityId: activeDensityId,
       setDensity,
       availableDensities,
     }),
@@ -298,7 +304,7 @@ export function ThemeProvider({
       setStyle,
       availableStyles,
       activeDensity,
-      densityId,
+      activeDensityId,
       setDensity,
       availableDensities,
     ],

@@ -28,116 +28,6 @@ var fs = __toESM(require("fs"));
 var path = __toESM(require("path"));
 var import_prompts = __toESM(require("prompts"));
 
-// src/themes/agency-os.ts
-var agencyOsTheme = {
-  name: "agency-os",
-  displayName: "Agency OS",
-  colors: {
-    light: {
-      // Teal primary - professional yet distinctive
-      primary: "hsl(168 76% 36%)",
-      primaryForeground: "hsl(0 0% 100%)",
-      // Warm gray secondary for balance
-      secondary: "hsl(220 14% 96%)",
-      secondaryForeground: "hsl(220 20% 18%)",
-      // Clean white background with subtle warm undertone
-      background: "hsl(0 0% 100%)",
-      foreground: "hsl(220 20% 12%)",
-      // Muted grays with slight warmth
-      muted: "hsl(220 14% 96%)",
-      mutedForeground: "hsl(220 10% 46%)",
-      // Accent matches primary but lighter
-      accent: "hsl(168 50% 94%)",
-      accentForeground: "hsl(168 76% 28%)",
-      // Warm destructive red
-      destructive: "hsl(0 72% 51%)",
-      destructiveForeground: "hsl(0 0% 100%)",
-      // Subtle borders
-      border: "hsl(220 13% 90%)",
-      input: "hsl(220 13% 90%)",
-      ring: "hsl(168 76% 36%)",
-      radius: "0.625rem"
-    },
-    dark: {
-      // Brighter teal for dark mode visibility
-      primary: "hsl(168 70% 45%)",
-      primaryForeground: "hsl(220 20% 6%)",
-      // Muted dark secondary
-      secondary: "hsl(220 18% 18%)",
-      secondaryForeground: "hsl(220 14% 96%)",
-      // Rich dark background
-      background: "hsl(220 20% 6%)",
-      foreground: "hsl(220 14% 96%)",
-      // Dark muted colors
-      muted: "hsl(220 18% 14%)",
-      mutedForeground: "hsl(220 10% 56%)",
-      // Subtle accent in dark mode
-      accent: "hsl(168 30% 14%)",
-      accentForeground: "hsl(168 70% 55%)",
-      // Softer destructive for dark mode
-      destructive: "hsl(0 62% 45%)",
-      destructiveForeground: "hsl(0 0% 100%)",
-      // Subtle dark borders
-      border: "hsl(220 18% 18%)",
-      input: "hsl(220 18% 18%)",
-      ring: "hsl(168 70% 45%)",
-      radius: "0.625rem"
-    }
-  },
-  cssVars: {
-    light: {
-      "--background": "0 0% 100%",
-      "--foreground": "220 20% 12%",
-      "--primary": "168 76% 36%",
-      "--primary-foreground": "0 0% 100%",
-      "--secondary": "220 14% 96%",
-      "--secondary-foreground": "220 20% 18%",
-      "--muted": "220 14% 96%",
-      "--muted-foreground": "220 10% 46%",
-      "--accent": "168 50% 94%",
-      "--accent-foreground": "168 76% 28%",
-      "--destructive": "0 72% 51%",
-      "--destructive-foreground": "0 0% 100%",
-      "--border": "220 13% 90%",
-      "--input": "220 13% 90%",
-      "--ring": "168 76% 36%",
-      "--radius": "0.625rem",
-      // Additional semantic colors for proposals
-      "--success": "152 76% 36%",
-      "--success-foreground": "0 0% 100%",
-      "--warning": "38 92% 50%",
-      "--warning-foreground": "38 92% 15%",
-      "--info": "200 98% 39%",
-      "--info-foreground": "0 0% 100%"
-    },
-    dark: {
-      "--background": "220 20% 6%",
-      "--foreground": "220 14% 96%",
-      "--primary": "168 70% 45%",
-      "--primary-foreground": "220 20% 6%",
-      "--secondary": "220 18% 18%",
-      "--secondary-foreground": "220 14% 96%",
-      "--muted": "220 18% 14%",
-      "--muted-foreground": "220 10% 56%",
-      "--accent": "168 30% 14%",
-      "--accent-foreground": "168 70% 55%",
-      "--destructive": "0 62% 45%",
-      "--destructive-foreground": "0 0% 100%",
-      "--border": "220 18% 18%",
-      "--input": "220 18% 18%",
-      "--ring": "168 70% 45%",
-      "--radius": "0.625rem",
-      // Additional semantic colors for proposals
-      "--success": "152 60% 40%",
-      "--success-foreground": "0 0% 100%",
-      "--warning": "38 80% 50%",
-      "--warning-foreground": "38 80% 10%",
-      "--info": "200 80% 50%",
-      "--info-foreground": "0 0% 100%"
-    }
-  }
-};
-
 // src/themes/default.ts
 var defaultTheme = {
   name: "default",
@@ -158,8 +48,7 @@ var defaultTheme = {
       destructiveForeground: "hsl(210 40% 98%)",
       border: "hsl(214.3 31.8% 91.4%)",
       input: "hsl(214.3 31.8% 91.4%)",
-      ring: "hsl(221.2 83.2% 53.3%)",
-      radius: "0.5rem"
+      ring: "hsl(221.2 83.2% 53.3%)"
     },
     dark: {
       primary: "hsl(217.2 91.2% 59.8%)",
@@ -176,8 +65,7 @@ var defaultTheme = {
       destructiveForeground: "hsl(210 40% 98%)",
       border: "hsl(217.2 32.6% 17.5%)",
       input: "hsl(217.2 32.6% 17.5%)",
-      ring: "hsl(224.3 76.3% 48%)",
-      radius: "0.5rem"
+      ring: "hsl(224.3 76.3% 48%)"
     }
   },
   cssVars: {
@@ -196,8 +84,7 @@ var defaultTheme = {
       "--destructive-foreground": "210 40% 98%",
       "--border": "214.3 31.8% 91.4%",
       "--input": "214.3 31.8% 91.4%",
-      "--ring": "221.2 83.2% 53.3%",
-      "--radius": "0.5rem"
+      "--ring": "221.2 83.2% 53.3%"
     },
     dark: {
       "--background": "222.2 84% 4.9%",
@@ -214,8 +101,7 @@ var defaultTheme = {
       "--destructive-foreground": "210 40% 98%",
       "--border": "217.2 32.6% 17.5%",
       "--input": "217.2 32.6% 17.5%",
-      "--ring": "224.3 76.3% 48%",
-      "--radius": "0.5rem"
+      "--ring": "224.3 76.3% 48%"
     }
   }
 };
@@ -240,8 +126,7 @@ var neutralTheme = {
       destructiveForeground: "hsl(0 0% 98%)",
       border: "hsl(0 0% 89.8%)",
       input: "hsl(0 0% 89.8%)",
-      ring: "hsl(0 0% 9%)",
-      radius: "0.5rem"
+      ring: "hsl(0 0% 9%)"
     },
     dark: {
       primary: "hsl(0 0% 98%)",
@@ -258,8 +143,7 @@ var neutralTheme = {
       destructiveForeground: "hsl(0 0% 98%)",
       border: "hsl(0 0% 14.9%)",
       input: "hsl(0 0% 14.9%)",
-      ring: "hsl(0 0% 83.1%)",
-      radius: "0.5rem"
+      ring: "hsl(0 0% 83.1%)"
     }
   },
   cssVars: {
@@ -278,8 +162,7 @@ var neutralTheme = {
       "--destructive-foreground": "0 0% 98%",
       "--border": "0 0% 89.8%",
       "--input": "0 0% 89.8%",
-      "--ring": "0 0% 9%",
-      "--radius": "0.5rem"
+      "--ring": "0 0% 9%"
     },
     dark: {
       "--background": "0 0% 3.9%",
@@ -296,19 +179,38 @@ var neutralTheme = {
       "--destructive-foreground": "0 0% 98%",
       "--border": "0 0% 14.9%",
       "--input": "0 0% 14.9%",
-      "--ring": "0 0% 83.1%",
-      "--radius": "0.5rem"
+      "--ring": "0 0% 83.1%"
     }
   }
 };
 
 // src/themes/index.ts
 var themes = {
-  "agency-os": agencyOsTheme,
   default: defaultTheme,
   neutral: neutralTheme
 };
 var themeNames = Object.keys(themes);
+
+// src/styles/densities.ts
+var uiDensities = {
+  minimal: {
+    displayName: "Minimal",
+    spacing: "0.1875rem"
+  },
+  compact: {
+    displayName: "Compact",
+    spacing: "0.21875rem"
+  },
+  regular: {
+    displayName: "Regular",
+    spacing: "0.25rem"
+  },
+  comfortable: {
+    displayName: "Comfortable",
+    spacing: "0.28125rem"
+  }
+};
+var densityNames = Object.keys(uiDensities);
 
 // src/cli/init.ts
 async function main() {
@@ -324,6 +226,17 @@ async function main() {
         description: `Use the ${themes[name].displayName} theme`
       })),
       initial: 0
+    },
+    {
+      type: "select",
+      name: "density",
+      message: "Select a base density:",
+      choices: densityNames.map((name) => ({
+        title: uiDensities[name].displayName,
+        value: name,
+        description: `${uiDensities[name].displayName} component spacing`
+      })),
+      initial: densityNames.indexOf("regular")
     },
     {
       type: "select",
@@ -354,6 +267,7 @@ async function main() {
 
 const config: UILibraryConfig = {
   theme: "${response.theme}",
+  density: "${response.density}",
   colorMode: "${response.colorMode}",
 };
 

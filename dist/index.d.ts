@@ -1,12 +1,185 @@
 import * as react_jsx_runtime from 'react/jsx-runtime';
-import React$1, { ReactNode, FC, DetailedHTMLProps, ButtonHTMLAttributes, AnchorHTMLAttributes, RefAttributes, PropsWithChildren, Ref, ComponentPropsWithoutRef, ComponentType, HTMLAttributes, ImgHTMLAttributes, SVGProps, ComponentPropsWithRef } from 'react';
+import * as React$1 from 'react';
+import React__default, { DetailedHTMLProps, ButtonHTMLAttributes, ReactNode, FC, AnchorHTMLAttributes, RefAttributes, PropsWithChildren, ImgHTMLAttributes, SVGProps, HTMLAttributes, Ref, ComponentPropsWithoutRef, ComponentType, SelectHTMLAttributes, MouseEventHandler, ComponentPropsWithRef } from 'react';
 import * as react_aria_components from 'react-aria-components';
-import { ButtonProps as ButtonProps$1, LinkProps as LinkProps$1, ToggleButtonGroupProps, ToggleButtonProps, CheckboxProps as CheckboxProps$1, Form, TextProps, TextFieldProps as TextFieldProps$1, InputProps as InputProps$1, RadioProps, RadioGroupProps as RadioGroupProps$1, SliderProps as SliderProps$1, ComboBoxProps as ComboBoxProps$1, ListBoxProps, ListBoxItemProps, SelectProps as SelectProps$1, TagProps as TagProps$1, TagGroupProps as TagGroupProps$1, TextAreaProps, SwitchProps, TooltipTriggerComponentProps, TooltipProps as TooltipProps$1 } from 'react-aria-components';
-import { FieldValues, FieldPath, Control, UseControllerReturn, UseFormReturn } from 'react-hook-form';
+import { ButtonProps as ButtonProps$1, LinkProps as LinkProps$1, ToggleButtonProps, ToggleButtonGroupProps, TagGroupProps as TagGroupProps$1, TagProps as TagProps$1, CheckboxProps as CheckboxProps$1, Form, TextProps, TextFieldProps as TextFieldProps$2, InputProps as InputProps$1, LabelProps as LabelProps$1, RadioProps, RadioGroupProps as RadioGroupProps$1, SliderProps as SliderProps$1, ComboBoxProps as ComboBoxProps$1, ListBoxProps, ListBoxItemProps, SelectProps as SelectProps$1, Selection, Key, TextAreaProps, SwitchProps, DialogTriggerProps, MenuProps, MenuTrigger, SeparatorProps, MenuItemProps, PopoverProps as PopoverProps$1, TooltipTriggerComponentProps, TooltipProps as TooltipProps$1 } from 'react-aria-components';
+import { FieldValues, FieldPath, UseControllerReturn, UseFormReturn, Control } from 'react-hook-form';
+import { ListData } from 'react-stately';
 import { Options } from 'qr-code-styling';
 import { ReactCropProps } from 'react-image-crop';
 import { ClassValue } from 'clsx';
 import * as tailwind_merge from 'tailwind-merge';
+
+declare const styles$3: {
+    common: {
+        root: string;
+        icon: string;
+    };
+    sizes: {
+        xs: {
+            root: string;
+            linkRoot: string;
+        };
+        sm: {
+            root: string;
+            linkRoot: string;
+        };
+        md: {
+            root: string;
+            linkRoot: string;
+        };
+        lg: {
+            root: string;
+            linkRoot: string;
+        };
+        xl: {
+            root: string;
+            linkRoot: string;
+        };
+    };
+    colors: {
+        primary: {
+            root: string;
+        };
+        secondary: {
+            root: string;
+        };
+        tertiary: {
+            root: string;
+        };
+        "link-color": {
+            root: string;
+        };
+        "link-gray": {
+            root: string;
+        };
+        "primary-destructive": {
+            root: string;
+        };
+        "secondary-destructive": {
+            root: string;
+        };
+        "tertiary-destructive": {
+            root: string;
+        };
+        "link-destructive": {
+            root: string;
+        };
+    };
+};
+/**
+ * Common props shared between button and anchor variants
+ */
+interface CommonProps$1 {
+    /** Button text when a children composition is not needed. */
+    label?: ReactNode;
+    /** Disables the button and shows a disabled state */
+    isDisabled?: boolean;
+    /** Shows a loading spinner and disables the button */
+    isLoading?: boolean;
+    /** The size variant of the button */
+    size?: keyof typeof styles$3.sizes;
+    /** The color variant of the button */
+    color?: keyof typeof styles$3.colors;
+    /** Icon component or element to show before the text */
+    iconLeading?: FC<{
+        className?: string;
+    }> | ReactNode;
+    /** Icon component or element to show after the text */
+    iconTrailing?: FC<{
+        className?: string;
+    }> | ReactNode;
+    /** Removes horizontal padding from the text content */
+    noTextPadding?: boolean;
+    /** When true, keeps the text visible during loading state */
+    showTextWhileLoading?: boolean;
+}
+/**
+ * Props for the button variant (non-link)
+ */
+interface ButtonProps extends CommonProps$1, DetailedHTMLProps<Omit<ButtonHTMLAttributes<HTMLButtonElement>, "color" | "slot">, HTMLButtonElement> {
+    /** Slot name for react-aria component */
+    slot?: ButtonProps$1["slot"];
+}
+/**
+ * Props for the link variant (anchor tag)
+ */
+interface LinkProps extends CommonProps$1, DetailedHTMLProps<Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "color">, HTMLAnchorElement> {
+    /** Options for the configured client side router. */
+    routerOptions?: LinkProps$1["routerOptions"];
+}
+/** Union type of button and link props */
+type Props$m = ButtonProps | LinkProps;
+declare const Button: ({ size, color, children, label, className, noTextPadding, iconLeading: IconLeading, iconTrailing: IconTrailing, isDisabled: disabled, isLoading: loading, showTextWhileLoading, ...otherProps }: Props$m) => react_jsx_runtime.JSX.Element;
+
+declare const styles$2: {
+    common: {
+        root: string;
+        icon: string;
+    };
+    sizes: {
+        sm: {
+            root: string;
+            icon: string;
+        };
+        md: {
+            root: string;
+            icon: string;
+        };
+        lg: {
+            root: string;
+            icon: string;
+        };
+    };
+};
+type ButtonSize = keyof typeof styles$2.sizes;
+interface ButtonGroupItemProps extends ToggleButtonProps, RefAttributes<HTMLButtonElement> {
+    label?: ReactNode;
+    iconLeading?: FC<{
+        className?: string;
+    }> | ReactNode;
+    iconTrailing?: FC<{
+        className?: string;
+    }> | ReactNode;
+    onClick?: () => void;
+    className?: string;
+}
+declare const ButtonGroupItem: ({ iconLeading: IconLeading, iconTrailing: IconTrailing, children, label, className, ...otherProps }: PropsWithChildren<ButtonGroupItemProps>) => react_jsx_runtime.JSX.Element;
+interface ButtonGroupOption {
+    id: string;
+    label: ReactNode;
+    iconLeading?: FC<{
+        className?: string;
+    }> | ReactNode;
+    iconTrailing?: FC<{
+        className?: string;
+    }> | ReactNode;
+    isDisabled?: boolean;
+}
+interface ButtonGroupProps extends Omit<ToggleButtonGroupProps, "orientation" | "children">, RefAttributes<HTMLDivElement> {
+    size?: ButtonSize;
+    className?: string;
+    /** Data-driven buttons. Omit this to compose `ButtonGroupItem` children. */
+    items?: ButtonGroupOption[];
+    children?: ReactNode | ((item: ButtonGroupOption) => ReactNode);
+}
+declare const ButtonGroup: ({ children, items, size, className, ...otherProps }: ButtonGroupProps) => react_jsx_runtime.JSX.Element;
+
+declare const GooglePlayButton: ({ size, ...props }: AnchorHTMLAttributes<HTMLAnchorElement> & {
+    size?: "md" | "lg";
+}) => react_jsx_runtime.JSX.Element;
+declare const GooglePlayWhiteButton: ({ size, ...props }: AnchorHTMLAttributes<HTMLAnchorElement> & {
+    size?: "md" | "lg";
+}) => react_jsx_runtime.JSX.Element;
+declare const AppStoreButton: ({ size, ...props }: AnchorHTMLAttributes<HTMLAnchorElement> & {
+    size?: "md" | "lg";
+}) => react_jsx_runtime.JSX.Element;
+declare const GalaxyStoreButton: ({ size, ...props }: AnchorHTMLAttributes<HTMLAnchorElement> & {
+    size?: "md" | "lg";
+}) => react_jsx_runtime.JSX.Element;
+declare const AppGalleryButton: ({ size, ...props }: AnchorHTMLAttributes<HTMLAnchorElement> & {
+    size?: "md" | "lg";
+}) => react_jsx_runtime.JSX.Element;
 
 interface AvatarProps {
     size?: "xs" | "sm" | "md" | "lg" | "xl" | "2xl";
@@ -80,240 +253,84 @@ interface AvatarLabelGroupProps extends AvatarProps {
 }
 declare const AvatarLabelGroup: ({ title, subtitle, className, rounded, avatarClassName, ...props }: AvatarLabelGroupProps) => react_jsx_runtime.JSX.Element;
 
-interface ThemeColors {
-    primary: string;
-    primaryForeground: string;
-    secondary: string;
-    secondaryForeground: string;
-    background: string;
-    foreground: string;
-    muted: string;
-    mutedForeground: string;
-    accent: string;
-    accentForeground: string;
-    destructive: string;
-    destructiveForeground: string;
-    border: string;
-    input: string;
-    ring: string;
-    radius: string;
-}
-interface Theme$1 {
-    name: string;
-    displayName: string;
-    colors: {
-        light: ThemeColors;
-        dark: ThemeColors;
-    };
-    cssVars: {
-        light: Record<string, string>;
-        dark: Record<string, string>;
-    };
-}
-
-type ColorMode$1 = "dark" | "light" | "system";
-type ThemeProviderProps = {
-    children: React$1.ReactNode;
-    /** Theme identifier - must match a key in themes registry (e.g., 'default', 'neutral') */
-    name?: string;
-    /** Color mode: 'light', 'dark', or 'system' */
-    defaultColorMode?: ColorMode$1;
-    /** Storage key for persisting color mode preference */
-    storageKey?: string;
-};
-type ThemeProviderState = {
-    /** Current theme configuration */
-    theme: Theme$1;
-    /** Current theme id */
-    themeId: string;
-    /** Set theme by id */
-    setTheme: (themeId: string) => void;
-    /** Current color mode setting */
-    colorMode: ColorMode$1;
-    /** Resolved color mode (never 'system', always 'light' or 'dark') */
-    resolvedColorMode: "light" | "dark";
-    /** Set color mode */
-    setColorMode: (mode: ColorMode$1) => void;
-    /** Available theme names */
-    availableThemes: string[];
-};
-declare function ThemeProvider({ children, name, defaultColorMode, storageKey, }: ThemeProviderProps): react_jsx_runtime.JSX.Element;
-declare function useTheme(): ThemeProviderState;
-
-type Size = "md" | "lg";
-type Color = "brand" | "warning" | "error" | "gray" | "success";
-type Theme = "light" | "modern";
-type Align = "leading" | "trailing";
-interface BadgeGroupProps {
-    children?: string | ReactNode;
-    addonText: string;
-    size?: Size;
-    color: Color;
-    theme?: Theme;
-    /**
-     * Alignment of the badge addon element.
-     */
-    align?: Align;
-    iconTrailing?: FC<{
-        className?: string;
-    }> | ReactNode;
-    className?: string;
-}
-declare const BadgeGroup: ({ children, addonText, size, color, theme, align, className, iconTrailing: IconTrailing, }: BadgeGroupProps) => react_jsx_runtime.JSX.Element;
-
-declare const styles$3: {
-    common: {
-        root: string;
-        icon: string;
-    };
-    sizes: {
-        xs: {
-            root: string;
-            linkRoot: string;
-        };
-        sm: {
-            root: string;
-            linkRoot: string;
-        };
-        md: {
-            root: string;
-            linkRoot: string;
-        };
-        lg: {
-            root: string;
-            linkRoot: string;
-        };
-        xl: {
-            root: string;
-            linkRoot: string;
-        };
-    };
-    colors: {
-        primary: {
-            root: string;
-        };
-        secondary: {
-            root: string;
-        };
-        tertiary: {
-            root: string;
-        };
-        "link-color": {
-            root: string;
-        };
-        "link-gray": {
-            root: string;
-        };
-        "primary-destructive": {
-            root: string;
-        };
-        "secondary-destructive": {
-            root: string;
-        };
-        "tertiary-destructive": {
-            root: string;
-        };
-        "link-destructive": {
-            root: string;
-        };
-    };
-};
-/**
- * Common props shared between button and anchor variants
- */
-interface CommonProps$1 {
-    /** Disables the button and shows a disabled state */
+declare const TagAvatar: ({ src, alt, contrastBorder, className, }: ImgHTMLAttributes<HTMLImageElement> & {
+    contrastBorder?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+interface TagItem {
+    id: string;
+    label: string;
+    count?: number;
+    avatarSrc?: string;
+    avatarContrastBorder?: boolean;
+    dot?: boolean;
+    dotClassName?: string;
     isDisabled?: boolean;
-    /** Shows a loading spinner and disables the button */
-    isLoading?: boolean;
-    /** The size variant of the button */
-    size?: keyof typeof styles$3.sizes;
-    /** The color variant of the button */
-    color?: keyof typeof styles$3.colors;
-    /** Icon component or element to show before the text */
-    iconLeading?: FC<{
-        className?: string;
-    }> | ReactNode;
-    /** Icon component or element to show after the text */
-    iconTrailing?: FC<{
-        className?: string;
-    }> | ReactNode;
-    /** Removes horizontal padding from the text content */
-    noTextPadding?: boolean;
-    /** When true, keeps the text visible during loading state */
-    showTextWhileLoading?: boolean;
+    onClose?: (id: string) => void;
 }
-/**
- * Props for the button variant (non-link)
- */
-interface ButtonProps extends CommonProps$1, DetailedHTMLProps<Omit<ButtonHTMLAttributes<HTMLButtonElement>, "color" | "slot">, HTMLButtonElement> {
-    /** Slot name for react-aria component */
-    slot?: ButtonProps$1["slot"];
+interface TagGroupProps extends Omit<TagGroupProps$1, "children">, RefAttributes<HTMLDivElement> {
+    label: string;
+    size?: "sm" | "md" | "lg";
+    /** Data-driven tags. Omit this to compose a `TagList` and `Tag` children. */
+    items?: TagItem[];
+    children?: ReactNode | ((item: TagItem) => ReactNode);
 }
-/**
- * Props for the link variant (anchor tag)
- */
-interface LinkProps extends CommonProps$1, DetailedHTMLProps<Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "color">, HTMLAnchorElement> {
-    /** Options for the configured client side router. */
-    routerOptions?: LinkProps$1["routerOptions"];
+declare const TagGroup: ({ label, selectionMode, size, items, children, ...otherProps }: TagGroupProps) => react_jsx_runtime.JSX.Element;
+declare const TagList: <T extends object>(props: react_aria_components.TagListProps<T> & React.RefAttributes<HTMLDivElement>) => React.ReactElement<unknown, string | React.JSXElementConstructor<any>> | null;
+interface TagProps extends TagProps$1, RefAttributes<object>, Omit<TagItem, "id" | "label"> {
+    /** Tag content in the prop-driven form. */
+    label?: ReactNode;
 }
-/** Union type of button and link props */
-type Props = ButtonProps | LinkProps;
-declare const Button: ({ size, color, children, className, noTextPadding, iconLeading: IconLeading, iconTrailing: IconTrailing, isDisabled: disabled, isLoading: loading, showTextWhileLoading, ...otherProps }: Props) => react_jsx_runtime.JSX.Element;
+declare const Tag: ({ id, avatarSrc, avatarContrastBorder, dot, dotClassName, isDisabled, count, className, label, children, onClose, }: PropsWithChildren<TagProps>) => react_jsx_runtime.JSX.Element;
 
-declare const styles$2: {
-    common: {
-        root: string;
-        icon: string;
-    };
-    sizes: {
-        sm: {
-            root: string;
-            icon: string;
-        };
-        md: {
-            root: string;
-            icon: string;
-        };
-        lg: {
-            root: string;
-            icon: string;
-        };
-    };
-};
-type ButtonSize = keyof typeof styles$2.sizes;
-interface ButtonGroupItemProps extends ToggleButtonProps, RefAttributes<HTMLButtonElement> {
-    iconLeading?: FC<{
-        className?: string;
-    }> | ReactNode;
-    iconTrailing?: FC<{
-        className?: string;
-    }> | ReactNode;
-    onClick?: () => void;
-    className?: string;
+interface IPhoneMockupProps extends SVGProps<SVGSVGElement> {
+    /**
+     * The image to display on the phone.
+     */
+    image: string;
+    /**
+     * The dark mode image to display in dark mode.
+     * If not provided, the light mode image will be used in dark mode.
+     */
+    imageDark?: string;
+    /**
+     * The theme of the phone.
+     * @default "light"
+     */
+    theme?: "light" | "dark";
 }
-declare const ButtonGroupItem: ({ iconLeading: IconLeading, iconTrailing: IconTrailing, children, className, ...otherProps }: PropsWithChildren<ButtonGroupItemProps>) => react_jsx_runtime.JSX.Element;
-interface ButtonGroupProps extends Omit<ToggleButtonGroupProps, "orientation">, RefAttributes<HTMLDivElement> {
-    size?: ButtonSize;
-    className?: string;
-}
-declare const ButtonGroup: ({ children, size, className, ...otherProps }: ButtonGroupProps) => react_jsx_runtime.JSX.Element;
+declare const IPhoneMockup: ({ image, imageDark, theme, className, ...svgProps }: IPhoneMockupProps) => react_jsx_runtime.JSX.Element;
 
-declare const GooglePlayButton: ({ size, ...props }: AnchorHTMLAttributes<HTMLAnchorElement> & {
-    size?: "md" | "lg";
+declare const GridCheck: (props: Omit<SVGProps<SVGSVGElement>, "size"> & {
+    size?: "sm" | "md";
 }) => react_jsx_runtime.JSX.Element;
-declare const GooglePlayWhiteButton: ({ size, ...props }: AnchorHTMLAttributes<HTMLAnchorElement> & {
-    size?: "md" | "lg";
-}) => react_jsx_runtime.JSX.Element;
-declare const AppStoreButton: ({ size, ...props }: AnchorHTMLAttributes<HTMLAnchorElement> & {
-    size?: "md" | "lg";
-}) => react_jsx_runtime.JSX.Element;
-declare const GalaxyStoreButton: ({ size, ...props }: AnchorHTMLAttributes<HTMLAnchorElement> & {
-    size?: "md" | "lg";
-}) => react_jsx_runtime.JSX.Element;
-declare const AppGalleryButton: ({ size, ...props }: AnchorHTMLAttributes<HTMLAnchorElement> & {
-    size?: "md" | "lg";
-}) => react_jsx_runtime.JSX.Element;
+
+declare const _NORMAL_TYPES: readonly ["transparent", "transparent-gradient", "brand-dark", "brand-light", "gray-dark", "gray-light"];
+declare const STRIP_TYPES: readonly ["transparent-strip", "gray-strip", "gradient-strip", "salmon-strip"];
+declare const VERTICAL_STRIP_TYPES: readonly ["gray-strip-vertical", "gradient-strip-vertical", "salmon-strip-vertical"];
+type CreditCardType = (typeof _NORMAL_TYPES)[number] | (typeof STRIP_TYPES)[number] | (typeof VERTICAL_STRIP_TYPES)[number];
+interface CreditCardProps {
+    company?: string;
+    cardNumber?: string;
+    cardHolder?: string;
+    cardExpiration?: string;
+    type?: CreditCardType;
+    className?: string;
+    width?: number;
+}
+declare const CreditCard: ({ company, cardNumber, cardHolder, cardExpiration, type, className, width, }: CreditCardProps) => react_jsx_runtime.JSX.Element;
+
+interface IllustrationProps extends HTMLAttributes<HTMLDivElement> {
+    size?: "sm" | "md" | "lg";
+    svgClassName?: string;
+    childrenClassName?: string;
+}
+
+declare const CreditCardIllustration: ({ size, ...otherProps }: IllustrationProps) => react_jsx_runtime.JSX.Element;
+
+/**
+ * Rounded play icon with blurred background and a filled triangle in the middle.
+ */
+declare const PlayButtonIcon: (props: HTMLAttributes<HTMLDivElement>) => react_jsx_runtime.JSX.Element;
 
 interface CheckboxBaseProps {
     size?: "sm" | "md";
@@ -338,8 +355,6 @@ declare const Checkbox: {
     displayName: string;
 };
 
-declare const DropdownAccountBreadcrumb: () => react_jsx_runtime.JSX.Element;
-
 interface FileTriggerProps {
     /**
      * Specifies what mime type of files are allowed.
@@ -360,7 +375,9 @@ interface FileTriggerProps {
     /**
      * The children of the component.
      */
-    children: ReactNode;
+    children?: ReactNode;
+    /** Button label for the built-in trigger. Omit to provide a custom child trigger. */
+    label?: ReactNode;
     /**
      * Enables the selection of directories instead of individual files.
      */
@@ -371,21 +388,28 @@ interface FileTriggerProps {
  */
 declare const FileTrigger: (props: FileTriggerProps) => react_jsx_runtime.JSX.Element;
 
-interface FormProps<TFieldValues extends FieldValues = FieldValues> extends ComponentPropsWithoutRef<typeof Form> {
+interface HookFormFieldConfig<TFieldValues extends FieldValues = FieldValues> {
+    name: FieldPath<TFieldValues>;
+    render: (control: UseControllerReturn<TFieldValues, FieldPath<TFieldValues>>) => ReactNode;
+}
+interface HookFormProps<TFieldValues extends FieldValues = FieldValues> extends Omit<ComponentPropsWithoutRef<typeof Form>, "children"> {
     form: UseFormReturn<TFieldValues>;
-    children: ReactNode;
+    /** Repeated fields for a prop-driven form. Omit this to compose form children. */
+    fields?: HookFormFieldConfig<TFieldValues>[];
+    children?: ReactNode;
 }
 interface FormFieldProps<TFieldValues extends FieldValues = FieldValues, TName extends FieldPath<TFieldValues> = FieldPath<TFieldValues>> {
     name: TName;
     control: Control<TFieldValues>;
-    children: ReactNode | ((control: UseControllerReturn<TFieldValues, TName>) => ReactNode);
+    children?: ReactNode | ((control: UseControllerReturn<TFieldValues, TName>) => ReactNode);
+    render?: (control: UseControllerReturn<TFieldValues, TName>) => ReactNode;
 }
 declare const HookForm: {
-    <TFieldValues extends FieldValues = FieldValues>({ form, ...props }: FormProps<TFieldValues>): react_jsx_runtime.JSX.Element;
+    <TFieldValues extends FieldValues = FieldValues>({ form, fields, children, ...props }: HookFormProps<TFieldValues>): react_jsx_runtime.JSX.Element;
     displayName: string;
 };
 declare const FormField: {
-    <TFieldValues extends FieldValues = FieldValues, TName extends FieldPath<TFieldValues> = FieldPath<TFieldValues>>({ children, ...props }: FormFieldProps<TFieldValues, TName>): react_jsx_runtime.JSX.Element;
+    <TFieldValues extends FieldValues = FieldValues, TName extends FieldPath<TFieldValues> = FieldPath<TFieldValues>>({ children, render, ...props }: FormFieldProps<TFieldValues, TName>): react_jsx_runtime.JSX.Element;
     displayName: string;
 };
 
@@ -394,10 +418,12 @@ interface HintTextProps extends TextProps {
     isInvalid?: boolean;
     ref?: Ref<HTMLElement>;
     size?: "sm" | "md";
-    children: ReactNode;
+    /** Hint message in the prop-driven form. */
+    text?: ReactNode;
+    children?: ReactNode;
 }
 declare const HintText: {
-    ({ isInvalid, className, size, ...props }: HintTextProps): react_jsx_runtime.JSX.Element;
+    ({ isInvalid, className, size, text, children, ...props }: HintTextProps): react_jsx_runtime.JSX.Element;
     displayName: string;
 };
 
@@ -432,7 +458,11 @@ interface InputBaseProps extends Omit<InputProps$1, "size"> {
     /** Icon component to display on the left side of the input. */
     icon?: ComponentType<HTMLAttributes<HTMLOrSVGElement>>;
 }
-interface InputProps extends TextFieldProps$1, Pick<InputBaseProps, "ref" | "placeholder" | "icon" | "shortcut" | "tooltip" | "groupRef" | "size" | "wrapperClassName" | "inputClassName" | "iconClassName" | "tooltipClassName"> {
+interface TextFieldContextProps extends Partial<Pick<InputBaseProps, "size" | "wrapperClassName" | "inputClassName" | "iconClassName" | "tooltipClassName">> {
+}
+interface TextFieldProps$1 extends TextFieldProps$2, TextFieldContextProps {
+}
+interface InputProps extends TextFieldProps$2, Pick<InputBaseProps, "ref" | "placeholder" | "icon" | "shortcut" | "tooltip" | "groupRef" | "size" | "wrapperClassName" | "inputClassName" | "iconClassName" | "tooltipClassName"> {
     /** Label text for the input */
     label?: string;
     /** Helper text displayed below the input */
@@ -445,16 +475,55 @@ declare const Input: {
     displayName: string;
 };
 
-interface ProgressBarProps {
-    value: number;
-    min?: number;
-    max?: number;
-    size: "xxs" | "xs" | "sm" | "md" | "lg";
-    label?: string;
-    valueFormatter?: (value: number, valueInPercentage: number) => string | number;
+interface InputPrefixProps extends HTMLAttributes<HTMLDivElement> {
+    /** The position of the prefix. */
+    position?: "leading" | "trailing";
+    /** Indicates that the prefix is disabled. */
+    isDisabled?: boolean;
+    /** Prefix text for the prop-driven form. */
+    text?: ReactNode;
 }
-declare const ProgressBarCircle: ({ value, min, max, size, label, valueFormatter }: ProgressBarProps) => react_jsx_runtime.JSX.Element;
-declare const ProgressBarHalfCircle: ({ value, min, max, size, label, valueFormatter }: ProgressBarProps) => react_jsx_runtime.JSX.Element;
+declare const InputPrefix: ({ children, text, ...props }: InputPrefixProps) => react_jsx_runtime.JSX.Element;
+interface InputGroupProps extends TextFieldProps$1 {
+    /** A prefix text that is displayed in the same box as the input.*/
+    prefix?: string;
+    /** A leading addon that is displayed with visual separation from the input. */
+    leadingAddon?: ReactNode;
+    /** A trailing addon that is displayed with visual separation from the input. */
+    trailingAddon?: ReactNode;
+    /** The class name to apply to the input group. */
+    className?: string;
+    /** Input control for the prop-driven form. */
+    input?: ReactNode;
+    /** Custom composition, such as `<Input />` with a native select child. */
+    children?: ReactNode;
+    /** Label text for the input */
+    label?: string;
+    /** Helper text displayed below the input */
+    hint?: ReactNode;
+    /** Whether to hide the required indicator from the label. */
+    hideRequiredIndicator?: boolean;
+}
+declare const InputGroup: {
+    ({ size, prefix, leadingAddon, trailingAddon, label, hint, hideRequiredIndicator, input, children, ...props }: InputGroupProps): react_jsx_runtime.JSX.Element;
+    Prefix: ({ children, text, ...props }: InputPrefixProps) => react_jsx_runtime.JSX.Element;
+    displayName: string;
+};
+
+interface LabelProps extends LabelProps$1 {
+    /** Label content in the prop-driven form. */
+    text?: ReactNode;
+    children?: ReactNode;
+    isInvalid?: boolean;
+    isRequired?: boolean;
+    tooltip?: string;
+    tooltipDescription?: string;
+    ref?: Ref<HTMLLabelElement>;
+}
+declare const Label: {
+    ({ isInvalid, isRequired, tooltip, tooltipDescription, text, children, className, ...props }: LabelProps): react_jsx_runtime.JSX.Element;
+    displayName: string;
+};
 
 interface RadioGroupContextType {
     size?: "sm" | "md";
@@ -480,11 +549,19 @@ declare const RadioButton: {
     ({ label, hint, className, size, ...ariaRadioProps }: RadioButtonProps): react_jsx_runtime.JSX.Element;
     displayName: string;
 };
-interface RadioGroupProps extends RadioGroupContextType, RadioGroupProps$1 {
-    children: ReactNode;
-    className?: string;
+interface RadioOption {
+    value: string;
+    label?: ReactNode;
+    hint?: ReactNode;
+    isDisabled?: boolean;
 }
-declare const RadioGroup: ({ children, className, size, ...props }: RadioGroupProps) => react_jsx_runtime.JSX.Element;
+interface RadioGroupProps extends RadioGroupContextType, Omit<RadioGroupProps$1, "children"> {
+    className?: string;
+    /** Data-driven radio choices. Omit this to compose `RadioButton` children. */
+    options?: RadioOption[];
+    children?: ReactNode | ((option: RadioOption) => ReactNode);
+}
+declare const RadioGroup: ({ children, options, className, size, ...props }: RadioGroupProps) => react_jsx_runtime.JSX.Element;
 
 declare const styles$1: {
     default: string;
@@ -536,7 +613,7 @@ interface ComboBoxProps extends Omit<ComboBoxProps$1<SelectItemType>, "children"
     shortcutClassName?: string;
     /** Leading icon component displayed before the input. */
     icon?: FC | ReactNode;
-    children: ListBoxProps<SelectItemType>["children"];
+    children?: ListBoxProps<SelectItemType>["children"];
 }
 declare const ComboBox: ({ placeholder, shortcut, size, children, items, shortcutClassName, icon, hideRequiredIndicator, ...otherProps }: ComboBoxProps) => react_jsx_runtime.JSX.Element;
 
@@ -549,40 +626,163 @@ interface SelectItemProps extends Omit<ListBoxItemProps<SelectItemType>, "id">, 
 declare const SelectItem: ({ label, id, value, avatarUrl, supportingText, isDisabled, icon: Icon, className, children, selectionIndicator, selectionIndicatorAlign, ...props }: SelectItemProps) => react_jsx_runtime.JSX.Element;
 
 interface SelectProps extends Omit<SelectProps$1<SelectItemType>, "children" | "items">, RefAttributes<HTMLDivElement>, CommonProps {
+    /** Data-driven options. Each option's `id` is its collection key. */
+    options?: SelectItemType[];
+    /** @deprecated Use `options`. */
     items?: SelectItemType[];
     popoverClassName?: string;
     icon?: FC | ReactNode;
-    children: ReactNode | ((item: SelectItemType) => ReactNode);
+    /**
+     * A renderer for `options`, or `<Select.Option>` children when `options` is omitted.
+     * With `options` and no renderer, each option is rendered automatically.
+     */
+    children?: ReactNode | ((item: SelectItemType) => ReactNode);
 }
-declare const Select: ({ placeholder, icon, size, children, items, label, hint, tooltip, hideRequiredIndicator, className, ...rest }: SelectProps) => react_jsx_runtime.JSX.Element;
+declare const Select: ({ placeholder, icon, size, children, options, items, label, hint, tooltip, hideRequiredIndicator, className, ...rest }: SelectProps) => react_jsx_runtime.JSX.Element;
 declare const _Select: typeof Select & {
     ComboBox: typeof ComboBox;
     Item: typeof SelectItem;
+    Option: typeof SelectItem;
 };
 
-declare const TagAvatar: ({ src, alt, contrastBorder, className, }: ImgHTMLAttributes<HTMLImageElement> & {
-    contrastBorder?: boolean;
-}) => react_jsx_runtime.JSX.Element;
-interface TagItem {
-    id: string;
-    label: string;
-    count?: number;
-    avatarSrc?: string;
-    avatarContrastBorder?: boolean;
-    dot?: boolean;
-    dotClassName?: string;
-    isDisabled?: boolean;
-    onClose?: (id: string) => void;
-}
-interface TagGroupProps extends TagGroupProps$1, RefAttributes<HTMLDivElement> {
-    label: string;
+interface MultiSelectFooterProps {
+    /**
+     * The size of the footer buttons.
+     * @default "sm"
+     */
     size?: "sm" | "md" | "lg";
+    /** Handler that is called when the reset button is clicked. */
+    onReset?: () => void;
+    /** Handler that is called when the select all button is clicked. */
+    onSelectAll?: () => void;
+    /** Additional class name. */
+    className?: string;
 }
-declare const TagGroup: ({ label, selectionMode, size, children, ...otherProps }: TagGroupProps) => react_jsx_runtime.JSX.Element;
-declare const TagList: <T extends object>(props: react_aria_components.TagListProps<T> & React.RefAttributes<HTMLDivElement>) => React.ReactElement<unknown, string | React.JSXElementConstructor<any>> | null;
-interface TagProps extends TagProps$1, RefAttributes<object>, Omit<TagItem, "label" | "id"> {
+declare const MultiSelectFooter: ({ size, onReset, onSelectAll, className, }: MultiSelectFooterProps) => react_jsx_runtime.JSX.Element;
+interface MultiSelectEmptyStateProps {
+    /**
+     * The title to display.
+     * @default "No results found"
+     */
+    title?: string;
+    /**
+     * The description to display.
+     * @default "Please try a different search term."
+     */
+    description?: string;
+    /** Handler that is called when the clear search button is clicked. */
+    onClearSearch?: () => void;
+    /** Additional class name. */
+    className?: string;
 }
-declare const Tag: ({ id, avatarSrc, avatarContrastBorder, dot, dotClassName, isDisabled, count, className, children, onClose, }: PropsWithChildren<TagProps>) => react_jsx_runtime.JSX.Element;
+declare const MultiSelectEmptyState: ({ title, description, onClearSearch, className, }: MultiSelectEmptyStateProps) => react_jsx_runtime.JSX.Element;
+interface MultiSelectProps extends RefAttributes<HTMLDivElement>, CommonProps {
+    /** The items to display in the listbox. */
+    items?: SelectItemType[];
+    /** The children to render for each item. */
+    children?: ReactNode | ((item: SelectItemType) => ReactNode);
+    /** The currently selected keys (controlled). */
+    selectedKeys?: Selection;
+    /** The initial selected keys (uncontrolled). */
+    defaultSelectedKeys?: Selection;
+    /** Handler that is called when the selection changes. */
+    onSelectionChange?: (keys: Selection) => void;
+    /** Whether the select is disabled. */
+    isDisabled?: boolean;
+    /** Whether the select is required. */
+    isRequired?: boolean;
+    /** Whether the select is in an invalid state. */
+    isInvalid?: boolean;
+    /** Additional class name for the popover. */
+    popoverClassName?: string;
+    /** Additional class name for the root element. */
+    className?: string;
+    /** Handler that is called when the reset button is clicked. */
+    onReset?: () => void;
+    /** Handler that is called when the select all button is clicked. */
+    onSelectAll?: () => void;
+    /**
+     * Whether to show the footer with reset and select all buttons.
+     * @default true
+     */
+    showFooter?: boolean;
+    /**
+     * Whether to show the search input in the popover.
+     * @default true
+     */
+    showSearch?: boolean;
+    /** The title to display when no items match the search. */
+    emptyStateTitle?: string;
+    /** The description to display when no items match the search. */
+    emptyStateDescription?: string;
+    /** Custom formatter for the selected count text in the trigger. */
+    selectedCountFormatter?: (count: number) => ReactNode;
+    /** Supporting text displayed next to the selected count in the trigger. */
+    supportingText?: ReactNode;
+}
+declare const MultiSelectRoot: ({ items, children, size, selectedKeys, defaultSelectedKeys, onSelectionChange, isDisabled, isRequired, isInvalid, placeholder, label, hint, tooltip, hideRequiredIndicator, popoverClassName, className, onReset, onSelectAll, showFooter, showSearch, emptyStateTitle, emptyStateDescription, selectedCountFormatter, supportingText, }: MultiSelectProps) => react_jsx_runtime.JSX.Element;
+declare const MultiSelect: typeof MultiSelectRoot & {
+    Item: typeof SelectItem;
+    Footer: typeof MultiSelectFooter;
+    EmptyState: typeof MultiSelectEmptyState;
+};
+
+interface NativeSelectProps extends Omit<SelectHTMLAttributes<HTMLSelectElement>, "size"> {
+    label?: string;
+    hint?: string;
+    selectClassName?: string;
+    size?: "sm" | "md" | "lg";
+    /** Data-driven options. Omit this to compose native `<option>` children. */
+    options?: {
+        label: string;
+        value: string;
+        disabled?: boolean;
+    }[];
+}
+declare const NativeSelect: ({ label, hint, options, children, className, selectClassName, size, ...props }: NativeSelectProps) => react_jsx_runtime.JSX.Element;
+
+type IconComponentType = React.FunctionComponent<{
+    className?: string;
+    strokeWidth?: string | number;
+}>;
+type Sizes = "sm" | "md" | "lg";
+type BadgeColors = "gray" | "brand" | "error" | "warning" | "success" | "slate" | "sky" | "blue" | "indigo" | "purple" | "pink" | "orange";
+type FlagTypes = "AD" | "AE" | "AF" | "AG" | "AI" | "AL" | "AM" | "AO" | "AR" | "AS" | "AT" | "AU" | "AW" | "AX" | "AZ" | "BA" | "BB" | "BD" | "BE" | "BF" | "BG" | "BH" | "BI" | "BJ" | "BL" | "BM" | "BN" | "BO" | "BQ-1" | "BQ-2" | "BQ" | "BR" | "BS" | "BT" | "BW" | "BY" | "BZ" | "CA" | "CC" | "CD-1" | "CD" | "CF" | "CH" | "CK" | "CL" | "CM" | "CN" | "CO" | "CR" | "CU" | "CW" | "CX" | "CY" | "CZ" | "DE" | "DJ" | "DK" | "DM" | "DO" | "DS" | "DZ" | "earth" | "EC" | "EE" | "EG" | "EH" | "ER" | "ES" | "ET" | "FI" | "FJ" | "FK" | "FM" | "FO" | "FR" | "GA" | "GB-2" | "GB" | "GD" | "GE" | "GG" | "GH" | "GI" | "GL" | "GM" | "GN" | "GQ" | "GR" | "GT" | "GU" | "GW" | "GY" | "HK" | "HN" | "HR" | "HT" | "HU" | "ID" | "IE" | "IL" | "IM" | "IN" | "IO" | "IQ" | "IR" | "IS" | "IT" | "JE" | "JM" | "JO" | "JP" | "KE" | "KG" | "KH" | "KI" | "KM" | "KN" | "KP" | "KR" | "KW" | "KY" | "KZ" | "LA" | "LB" | "LC" | "LI" | "LK" | "LR" | "LS" | "LT" | "LU" | "LV" | "LY" | "MA" | "MC" | "MD" | "ME" | "MG" | "MH" | "MK" | "ML" | "MM" | "MN" | "MO" | "MP" | "MQ" | "MR" | "MS" | "MT" | "MU" | "MV" | "MW" | "MX" | "MY" | "MZ" | "NA" | "NE" | "NF" | "NG" | "NI" | "NL" | "NO" | "NP" | "NR" | "NU" | "NZ" | "OM" | "PA" | "PE" | "PF" | "PG" | "PH" | "PK" | "PL" | "PM" | "PN" | "PR" | "PT" | "PW" | "PY" | "QA" | "RE" | "RO" | "RS" | "RU" | "RW" | "SA" | "SB" | "SC" | "SD" | "SE" | "SG" | "SH" | "SI" | "SJ" | "SK" | "SL" | "SM" | "SN" | "SO" | "SR" | "SS" | "ST" | "SV" | "SX" | "SY" | "SZ" | "TC" | "TD" | "TF" | "TG" | "TH" | "TJ" | "TK" | "TL" | "TM" | "TN" | "TO" | "TR" | "TT" | "TV" | "TZ" | "UA" | "UG" | "UM" | "US" | "UY" | "UZ" | "VA" | "VC" | "VE" | "VG" | "VI" | "VN" | "VU" | "WF" | "WS" | "YE" | "YT" | "ZA" | "ZM" | "ZW";
+type ExtractColorKeys<T> = T extends {
+    styles: infer C;
+} ? keyof C : never;
+type ExtractBadgeKeys<T> = keyof T;
+type BadgeTypeToColorMap<T> = {
+    [K in ExtractBadgeKeys<T>]: ExtractColorKeys<T[K]>;
+};
+declare const badgeTypes: {
+    readonly pillColor: "pill-color";
+    readonly badgeColor: "color";
+    readonly badgeModern: "modern";
+};
+type BadgeTypes = (typeof badgeTypes)[keyof typeof badgeTypes];
+
+interface TagSelectProps extends Omit<ComboBoxProps$1<SelectItemType>, "children" | "items">, RefAttributes<HTMLDivElement> {
+    hint?: string;
+    label?: string;
+    tooltip?: string;
+    size?: "sm" | "md" | "lg";
+    placeholder?: string;
+    shortcut?: boolean;
+    items?: SelectItemType[];
+    popoverClassName?: string;
+    shortcutClassName?: string;
+    selectedItems: ListData<SelectItemType>;
+    icon?: IconComponentType | null;
+    children?: ListBoxProps<SelectItemType>["children"];
+    onItemCleared?: (key: Key) => void;
+    onItemInserted?: (key: Key) => void;
+    valueFormatter?: (item: SelectItemType) => string;
+}
+declare const TagSelectBase: ({ items, children, size, selectedItems, onItemCleared, onItemInserted, valueFormatter, shortcut, placeholder, icon, name: _name, className, ...props }: TagSelectProps) => react_jsx_runtime.JSX.Element;
+declare const TagSelect: typeof TagSelectBase & {
+    Item: typeof SelectItem;
+};
 
 interface TextAreaBaseProps extends TextAreaProps {
     ref?: Ref<HTMLTextAreaElement>;
@@ -592,7 +792,7 @@ declare const TextAreaBase: {
     ({ className, size, ...props }: TextAreaBaseProps): react_jsx_runtime.JSX.Element;
     displayName: string;
 };
-interface TextFieldProps extends TextFieldProps$1 {
+interface TextFieldProps extends TextFieldProps$2 {
     /** Label text for the textarea */
     label?: string;
     /** Helper text displayed below the textarea */
@@ -639,6 +839,448 @@ interface ToggleProps extends SwitchProps {
 }
 declare const Toggle: ({ label, hint, className, size, slim, ...ariaSwitchProps }: ToggleProps) => react_jsx_runtime.JSX.Element;
 
+interface CardProps extends Omit<React__default.HTMLAttributes<HTMLDivElement>, "title" | "content"> {
+    /** Optional structured card content. Children remain available for full control. */
+    eyebrow?: ReactNode;
+    title?: ReactNode;
+    description?: ReactNode;
+    /** Main content rendered in the card body. */
+    content?: ReactNode;
+    /** Header actions such as a menu or a button. */
+    actions?: ReactNode;
+    /** Optional content rendered below the card body. */
+    footer?: ReactNode;
+    /** Media rendered above the header. */
+    media?: ReactNode;
+    headerClassName?: string;
+    contentClassName?: string;
+    footerClassName?: string;
+}
+declare function CardHeader({ className, ...props }: React__default.HTMLAttributes<HTMLDivElement>): react_jsx_runtime.JSX.Element;
+declare namespace CardHeader {
+    var displayName: string;
+}
+declare function CardTitle({ className, ...props }: React__default.HTMLAttributes<HTMLHeadingElement>): react_jsx_runtime.JSX.Element;
+declare namespace CardTitle {
+    var displayName: string;
+}
+declare function CardContent({ className, ...props }: React__default.HTMLAttributes<HTMLDivElement>): react_jsx_runtime.JSX.Element;
+declare namespace CardContent {
+    var displayName: string;
+}
+declare function CardFooter({ className, ...props }: React__default.HTMLAttributes<HTMLDivElement>): react_jsx_runtime.JSX.Element;
+declare namespace CardFooter {
+    var displayName: string;
+}
+declare function Card({ className, eyebrow, title, description, content, actions, footer, media, headerClassName, contentClassName, footerClassName, children, ...props }: CardProps): react_jsx_runtime.JSX.Element;
+declare namespace Card {
+    var displayName: string;
+}
+declare namespace Card {
+    const Header: typeof CardHeader;
+    const Title: typeof CardTitle;
+    const Content: typeof CardContent;
+    const Footer: typeof CardFooter;
+}
+
+interface DialogAction {
+    label: ReactNode;
+    onPress?: () => void;
+    color?: ButtonProps["color"];
+    isDisabled?: boolean;
+    /** Keep the dialog open after this action runs. Defaults to false. */
+    closeOnPress?: boolean;
+}
+interface DialogProps extends Pick<DialogTriggerProps, "isOpen" | "defaultOpen" | "onOpenChange"> {
+    /** The element that opens the dialog. Defaults to a standard Open button. */
+    trigger?: ReactNode;
+    title?: ReactNode;
+    description?: ReactNode;
+    /** Accessible name for children-only dialogs without a title. */
+    "aria-label"?: string;
+    /** Structured content for the dialog body. */
+    content?: ReactNode;
+    /** Structured footer actions. */
+    actions?: DialogAction[];
+    /** Use children directly, or the `Dialog.*` composition slots. */
+    children?: ReactNode;
+    isDismissable?: boolean;
+    className?: string;
+    overlayClassName?: string;
+    contentClassName?: string;
+    footerClassName?: string;
+}
+interface DialogSlotProps {
+    children?: ReactNode;
+}
+declare function DialogRoot({ trigger, title, description, "aria-label": ariaLabel, content, actions, children, isDismissable, className, overlayClassName, contentClassName, footerClassName, ...triggerProps }: DialogProps): react_jsx_runtime.JSX.Element;
+declare const Dialog: typeof DialogRoot & {
+    Trigger: ({ children }: DialogSlotProps) => react_jsx_runtime.JSX.Element;
+    Title: ({ children }: DialogSlotProps) => react_jsx_runtime.JSX.Element;
+    Description: ({ children }: DialogSlotProps) => react_jsx_runtime.JSX.Element;
+    Content: ({ children }: DialogSlotProps) => react_jsx_runtime.JSX.Element;
+    Actions: ({ children }: DialogSlotProps) => react_jsx_runtime.JSX.Element;
+};
+
+declare const SectionDivider: (props: HTMLAttributes<HTMLDivElement>) => react_jsx_runtime.JSX.Element;
+
+declare const Wreath: (props: HTMLAttributes<HTMLOrSVGElement>) => react_jsx_runtime.JSX.Element;
+interface RatingBadgeProps extends HTMLAttributes<HTMLDivElement> {
+    title?: string;
+    subtitle?: string;
+    rating?: number;
+    theme?: "light" | "dark";
+}
+declare const RatingBadge: ({ title, subtitle, rating, theme, className, ...props }: RatingBadgeProps) => react_jsx_runtime.JSX.Element;
+
+interface RatingStarProps extends SVGProps<SVGSVGElement> {
+    /**
+     * The progress of the star icon. It should be a number between 0 and 100.
+     *
+     * @default 100
+     */
+    progress?: number;
+}
+declare const RatingStar: ({ progress, ...props }: RatingStarProps) => react_jsx_runtime.JSX.Element;
+/** @deprecated Use RatingStar. */
+declare const StarIcon: ({ progress, ...props }: RatingStarProps) => react_jsx_runtime.JSX.Element;
+interface RatingStarsProps extends HTMLAttributes<HTMLDivElement> {
+    /**
+     * The rating to display.
+     *
+     * @default 5
+     */
+    rating?: number;
+    /**
+     * The number of stars to display.
+     */
+    stars?: number;
+    /**
+     * The class name of the star icon.
+     */
+    starClassName?: string;
+}
+declare const RatingStars: ({ rating, stars, starClassName, ...props }: RatingStarsProps) => react_jsx_runtime.JSX.Element;
+
+type Size = "md" | "lg";
+type Color = "brand" | "warning" | "error" | "gray" | "success";
+type Theme$1 = "light" | "modern";
+type Align = "leading" | "trailing";
+interface BadgeGroupProps {
+    /** Main badge text in the prop-driven form. */
+    label?: ReactNode;
+    children?: string | ReactNode;
+    addonText: string;
+    size?: Size;
+    color: Color;
+    theme?: Theme$1;
+    /**
+     * Alignment of the badge addon element.
+     */
+    align?: Align;
+    iconTrailing?: FC<{
+        className?: string;
+    }> | ReactNode;
+    className?: string;
+}
+declare const BadgeGroup: ({ children, label, addonText, size, color, theme, align, className, iconTrailing: IconTrailing, }: BadgeGroupProps) => react_jsx_runtime.JSX.Element;
+
+declare const withPillTypes: {
+    "pill-color": {
+        common: string;
+        styles: Record<BadgeColors, {
+            root: string;
+            addon: string;
+            addonButton: string;
+        }>;
+    };
+    color: {
+        common: string;
+        styles: Record<BadgeColors, {
+            root: string;
+            addon: string;
+            addonButton: string;
+        }>;
+    };
+    modern: {
+        common: string;
+        styles: {
+            gray: {
+                root: string;
+                addon: string;
+                addonButton: string;
+            };
+        };
+    };
+};
+declare const withBadgeTypes: {
+    "pill-color": {
+        common: string;
+        styles: Record<BadgeColors, {
+            root: string;
+            addon: string;
+            addonButton: string;
+        }>;
+    };
+    color: {
+        common: string;
+        styles: Record<BadgeColors, {
+            root: string;
+            addon: string;
+            addonButton: string;
+        }>;
+    };
+    modern: {
+        common: string;
+        styles: Record<BadgeColors, {
+            root: string;
+            addon: string;
+        }>;
+    };
+};
+type BadgeColor<T extends BadgeTypes> = BadgeTypeToColorMap<typeof withPillTypes>[T];
+interface BadgeProps<T extends BadgeTypes> {
+    type?: T;
+    size?: Sizes;
+    color?: BadgeColor<T>;
+    /** Badge text when using the prop-driven form. */
+    label?: ReactNode;
+    children?: ReactNode;
+    className?: string;
+}
+declare const Badge: <T extends BadgeTypes>(props: BadgeProps<T>) => react_jsx_runtime.JSX.Element;
+interface BadgeWithDotProps<T extends BadgeTypes> {
+    type?: T;
+    size?: Sizes;
+    color?: BadgeTypeToColorMap<typeof withBadgeTypes>[T];
+    className?: string;
+    label?: ReactNode;
+    children?: ReactNode;
+}
+declare const BadgeWithDot: <T extends BadgeTypes>(props: BadgeWithDotProps<T>) => react_jsx_runtime.JSX.Element;
+interface BadgeWithIconProps<T extends BadgeTypes> {
+    type?: T;
+    size?: Sizes;
+    color?: BadgeTypeToColorMap<typeof withBadgeTypes>[T];
+    iconLeading?: IconComponentType;
+    iconTrailing?: IconComponentType;
+    label?: ReactNode;
+    children?: ReactNode;
+    className?: string;
+}
+declare const BadgeWithIcon: <T extends BadgeTypes>(props: BadgeWithIconProps<T>) => react_jsx_runtime.JSX.Element;
+interface BadgeWithFlagProps<T extends BadgeTypes> {
+    type?: T;
+    size?: Sizes;
+    flag?: FlagTypes;
+    color?: BadgeTypeToColorMap<typeof withPillTypes>[T];
+    label?: ReactNode;
+    children?: ReactNode;
+}
+declare const BadgeWithFlag: <T extends BadgeTypes>(props: BadgeWithFlagProps<T>) => react_jsx_runtime.JSX.Element;
+interface BadgeWithImageProps<T extends BadgeTypes> {
+    type?: T;
+    size?: Sizes;
+    imgSrc: string;
+    color?: BadgeTypeToColorMap<typeof withPillTypes>[T];
+    label?: ReactNode;
+    children?: ReactNode;
+}
+declare const BadgeWithImage: <T extends BadgeTypes>(props: BadgeWithImageProps<T>) => react_jsx_runtime.JSX.Element;
+interface BadgeWithButtonProps<T extends BadgeTypes> {
+    type?: T;
+    size?: Sizes;
+    icon?: IconComponentType;
+    color?: BadgeTypeToColorMap<typeof withPillTypes>[T];
+    label?: ReactNode;
+    children?: ReactNode;
+    /**
+     * The label for the button.
+     */
+    buttonLabel?: string;
+    /**
+     * The click event handler for the button.
+     */
+    onButtonClick?: MouseEventHandler<HTMLButtonElement>;
+}
+declare const BadgeWithButton: <T extends BadgeTypes>(props: BadgeWithButtonProps<T>) => react_jsx_runtime.JSX.Element;
+interface BadgeIconProps<T extends BadgeTypes> {
+    type?: T;
+    size?: Sizes;
+    icon: IconComponentType;
+    color?: BadgeTypeToColorMap<typeof withPillTypes>[T];
+    children?: ReactNode;
+}
+declare const BadgeIcon: <T extends BadgeTypes>(props: BadgeIconProps<T>) => react_jsx_runtime.JSX.Element;
+
+interface ProgressBarProps {
+    value: number;
+    min?: number;
+    max?: number;
+    size: "xxs" | "xs" | "sm" | "md" | "lg";
+    label?: string;
+    valueFormatter?: (value: number, valueInPercentage: number) => string | number;
+}
+declare const ProgressBarCircle: ({ value, min, max, size, label, valueFormatter }: ProgressBarProps) => react_jsx_runtime.JSX.Element;
+declare const ProgressBarHalfCircle: ({ value, min, max, size, label, valueFormatter }: ProgressBarProps) => react_jsx_runtime.JSX.Element;
+
+declare const DropdownAccountBreadcrumb: () => react_jsx_runtime.JSX.Element;
+
+interface DropdownItemProps extends MenuItemProps {
+    /** The label of the item to be displayed. */
+    label?: string;
+    /** An addon to be displayed on the right side of the item. */
+    addon?: string;
+    /** If true, the item will not have any styles. */
+    unstyled?: boolean;
+    /** An icon to be displayed on the left side of the item. */
+    icon?: FC<{
+        className?: string;
+    }>;
+    /** Avatar URL to be displayed on the left side of the item. */
+    avatarUrl?: string;
+    /** The selection indicator to be displayed on the item. */
+    selectionIndicator?: "checkmark" | "checkbox" | "radio" | "toggle" | "none";
+}
+interface DropdownMenuItemData {
+    id: string;
+    label: string;
+    addon?: string;
+    icon?: FC<{
+        className?: string;
+    }>;
+    avatarUrl?: string;
+    isDisabled?: boolean;
+    selectionIndicator?: "checkmark" | "checkbox" | "radio" | "toggle" | "none";
+    unstyled?: boolean;
+}
+interface DropdownMenuProps extends Omit<MenuProps<DropdownMenuItemData>, "children" | "items"> {
+    /** Data-driven menu rows. Omit this to compose menu children. */
+    items?: DropdownMenuItemData[];
+    /** Optional renderer for data-driven rows. */
+    children?: ReactNode | ((item: DropdownMenuItemData) => ReactNode);
+}
+interface DropdownPopoverProps extends PopoverProps$1 {
+}
+declare const Dropdown: {
+    Root: typeof MenuTrigger;
+    Popover: (props: DropdownPopoverProps) => react_jsx_runtime.JSX.Element;
+    Menu: ({ items, children, ...props }: DropdownMenuProps) => react_jsx_runtime.JSX.Element;
+    Section: <T extends object>(props: react_aria_components.MenuSectionProps<T> & React.RefAttributes<HTMLElement>) => React$1.ReactElement<unknown, string | React.JSXElementConstructor<any>> | null;
+    SectionHeader: (props: react_aria_components.HeaderProps & React.RefAttributes<HTMLElement>) => React.ReactElement<unknown, string | React.JSXElementConstructor<any>> | null;
+    Item: ({ label, children, addon, icon: Icon, avatarUrl, unstyled, selectionIndicator, ...props }: DropdownItemProps) => react_jsx_runtime.JSX.Element;
+    Separator: (props: SeparatorProps) => react_jsx_runtime.JSX.Element;
+    DotsButton: (props: ButtonProps$1 & RefAttributes<HTMLButtonElement>) => react_jsx_runtime.JSX.Element;
+};
+
+interface ThemeColors {
+    primary: string;
+    primaryForeground: string;
+    secondary: string;
+    secondaryForeground: string;
+    background: string;
+    foreground: string;
+    muted: string;
+    mutedForeground: string;
+    accent: string;
+    accentForeground: string;
+    destructive: string;
+    destructiveForeground: string;
+    border: string;
+    input: string;
+    ring: string;
+}
+interface Theme {
+    name: string;
+    displayName: string;
+    colors: {
+        light: ThemeColors;
+        dark: ThemeColors;
+    };
+    cssVars: {
+        light: Record<string, string>;
+        dark: Record<string, string>;
+    };
+}
+
+/**
+ * A visual style changes how components use design tokens. Themes remain
+ * responsible for the color palette and color mode.
+ */
+interface UIStyle {
+    displayName: string;
+    /** CSS custom properties applied to the document root while this style is active. */
+    cssVars: Record<string, string>;
+}
+declare const uiStyles: Record<string, UIStyle>;
+declare const styleNames: string[];
+
+/**
+ * A density changes the shared spacing scale used by component recipes.
+ * Typography sizes stay fixed so density changes affect layout rather than
+ * making text harder to read.
+ */
+interface UIDensity {
+    displayName: string;
+    /** Base spacing value used by Tailwind spacing utilities and library CSS. */
+    spacing: string;
+}
+declare const uiDensities: Record<string, UIDensity>;
+declare const densityNames: string[];
+
+type ColorMode$1 = "dark" | "light" | "system";
+type ThemeProviderProps = {
+    children: React__default.ReactNode;
+    /** Theme identifier - must match a key in themes registry (e.g., 'default', 'neutral') */
+    name?: string;
+    /** Visual style identifier. Defaults to `default`. */
+    style?: string;
+    /** Additional application-defined visual styles. */
+    styles?: Record<string, UIStyle>;
+    /** Base spacing density. Defaults to `regular`. */
+    density?: string;
+    /** Additional application-defined spacing densities. */
+    densities?: Record<string, UIDensity>;
+    /** Color mode: 'light', 'dark', or 'system' */
+    defaultColorMode?: ColorMode$1;
+    /** Storage key for persisting color mode preference */
+    storageKey?: string;
+};
+type ThemeProviderState = {
+    /** Current theme configuration */
+    theme: Theme;
+    /** Current theme id */
+    themeId: string;
+    /** Set theme by id */
+    setTheme: (themeId: string) => void;
+    /** Current color mode setting */
+    colorMode: ColorMode$1;
+    /** Resolved color mode (never 'system', always 'light' or 'dark') */
+    resolvedColorMode: "light" | "dark";
+    /** Set color mode */
+    setColorMode: (mode: ColorMode$1) => void;
+    /** Available theme names */
+    availableThemes: string[];
+    /** Current visual style configuration */
+    style: UIStyle;
+    /** Current visual style id */
+    styleId: string;
+    /** Set visual style by id */
+    setStyle: (styleId: string) => void;
+    /** Available visual style names */
+    availableStyles: string[];
+    /** Current base density configuration */
+    density: UIDensity;
+    /** Current base density id */
+    densityId: string;
+    /** Set base density by id */
+    setDensity: (densityId: string) => void;
+    /** Available base density names */
+    availableDensities: string[];
+};
+declare function ThemeProvider({ children, name, style: initialStyleId, styles: customStyles, density: initialDensityId, densities: customDensities, defaultColorMode, storageKey, }: ThemeProviderProps): react_jsx_runtime.JSX.Element;
+declare function useTheme(): ThemeProviderState;
+
 interface TooltipProps extends TooltipTriggerComponentProps, Omit<TooltipProps$1, "children"> {
     /**
      * The title of the tooltip.
@@ -666,29 +1308,38 @@ interface TooltipTriggerProps extends ButtonProps$1 {
 }
 declare const TooltipTrigger: ({ children, className, ...buttonProps }: TooltipTriggerProps) => react_jsx_runtime.JSX.Element;
 
-/**
- * Rounded play icon with blurred background and a filled triangle in the middle.
- */
-declare const PlayButtonIcon: (props: HTMLAttributes<HTMLDivElement>) => react_jsx_runtime.JSX.Element;
+interface PopoverProps extends PopoverProps$1, RefAttributes<HTMLElement> {
+    size: "sm" | "md" | "lg";
+}
+declare const Popover: (props: PopoverProps) => react_jsx_runtime.JSX.Element;
 
-interface CardProps extends React$1.HTMLAttributes<HTMLDivElement> {
+declare const GradientScan: ({ className, ...props }: HTMLAttributes<HTMLDivElement>) => react_jsx_runtime.JSX.Element;
+interface QRCodeProps {
+    /**
+     * The value to encode in the QR code.
+     */
+    value: string;
+    /**
+     * Additional options to customize the QR code.
+     */
+    options?: Options;
+    /**
+     * The size of the QR code.
+     *
+     * @default "md"
+     */
+    size?: "md" | "lg";
+    /**
+     * The class name to apply to the QR code.
+     */
+    className?: string;
 }
-declare function Card({ className, ...props }: CardProps): react_jsx_runtime.JSX.Element;
-declare namespace Card {
-    var displayName: string;
+declare const QRCode: ({ size, value, options, className }: QRCodeProps) => react_jsx_runtime.JSX.Element;
+
+declare const ImageCropper: (props: ReactCropProps) => react_jsx_runtime.JSX.Element;
+interface ImgProps extends ComponentPropsWithRef<"img"> {
 }
-declare function CardHeader({ className, ...props }: React$1.HTMLAttributes<HTMLDivElement>): react_jsx_runtime.JSX.Element;
-declare namespace CardHeader {
-    var displayName: string;
-}
-declare function CardTitle({ className, ...props }: React$1.HTMLAttributes<HTMLHeadingElement>): react_jsx_runtime.JSX.Element;
-declare namespace CardTitle {
-    var displayName: string;
-}
-declare function CardContent({ className, ...props }: React$1.HTMLAttributes<HTMLDivElement>): react_jsx_runtime.JSX.Element;
-declare namespace CardContent {
-    var displayName: string;
-}
+declare const Img: (props: ImgProps) => react_jsx_runtime.JSX.Element;
 
 declare const Dot: ({ size, ...props }: HTMLAttributes<HTMLOrSVGElement> & {
     size?: "sm" | "md";
@@ -701,6 +1352,8 @@ interface FeaturedIconProps {
     icon?: FC<{
         className?: string;
     }> | ReactNode;
+    /** Additional ornament in the prop-driven form. */
+    decoration?: ReactNode;
     size?: "sm" | "md" | "lg" | "xl";
     color: "brand" | "gray" | "success" | "warning" | "error";
     theme?: "light" | "gradient" | "dark" | "outline" | "modern" | "modern-neue";
@@ -725,41 +1378,301 @@ declare const FolderIcon: ({ type, ...props }: FolderProps) => react_jsx_runtime
 
 declare const UntitledLogo: (props: HTMLAttributes<HTMLOrSVGElement>) => react_jsx_runtime.JSX.Element;
 
-declare const Wreath: (props: HTMLAttributes<HTMLOrSVGElement>) => react_jsx_runtime.JSX.Element;
-interface RatingBadgeProps extends HTMLAttributes<HTMLDivElement> {
-    title?: string;
-    subtitle?: string;
-    rating?: number;
-    theme?: "light" | "dark";
-}
-declare const RatingBadge: ({ title, subtitle, rating, theme, className, ...props }: RatingBadgeProps) => react_jsx_runtime.JSX.Element;
+declare const UntitledLogoMinimal: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
 
-interface StarIconProps extends SVGProps<SVGSVGElement> {
-    /**
-     * The progress of the star icon. It should be a number between 0 and 100.
-     *
-     * @default 100
-     */
-    progress?: number;
+declare const BoltIcon: ({ grayscale, ...props }: SVGProps<SVGSVGElement> & {
+    grayscale?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+
+declare const ChatGPTIcon: ({ grayscale, ...props }: SVGProps<SVGSVGElement> & {
+    grayscale?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+
+declare const ClaudeIcon: ({ grayscale, ...props }: SVGProps<SVGSVGElement> & {
+    grayscale?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+
+declare const CursorIcon: ({ grayscale, ...props }: SVGProps<SVGSVGElement> & {
+    grayscale?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+
+declare const FigmaIcon: ({ grayscale, ...props }: SVGProps<SVGSVGElement> & {
+    grayscale?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+
+declare const GeminiIcon: ({ grayscale, ...props }: SVGProps<SVGSVGElement> & {
+    grayscale?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+
+declare const GitHubIcon: ({ grayscale, ...props }: SVGProps<SVGSVGElement> & {
+    grayscale?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+
+declare const GrokIcon: ({ grayscale, ...props }: SVGProps<SVGSVGElement> & {
+    grayscale?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+
+declare const LovableIcon: ({ grayscale, ...props }: SVGProps<SVGSVGElement> & {
+    grayscale?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+
+declare const NextjsIcon: ({ grayscale, ...props }: SVGProps<SVGSVGElement> & {
+    grayscale?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+
+declare const PerplexityIcon: ({ grayscale, ...props }: SVGProps<SVGSVGElement> & {
+    grayscale?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+
+declare const ReactIcon: ({ grayscale, ...props }: SVGProps<SVGSVGElement> & {
+    grayscale?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+
+declare const ReplitIcon: ({ grayscale, ...props }: SVGProps<SVGSVGElement> & {
+    grayscale?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+
+declare const TailwindCSSIcon: ({ grayscale, ...props }: SVGProps<SVGSVGElement> & {
+    grayscale?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+
+declare const V0Icon: ({ grayscale, ...props }: SVGProps<SVGSVGElement> & {
+    grayscale?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+
+declare const ViteIcon: ({ grayscale, ...props }: SVGProps<SVGSVGElement> & {
+    grayscale?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+
+declare const AffirmIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const AfterpayIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const AlipayIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const AmazonIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const AmexIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const ApplePayIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const AydenIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const BancontactIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const BinancePayIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const BitcoinCashIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const BitcoinIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const BitpayIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const BraintreeIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const CashAppPayIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const CitadeleIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const CoinbaseIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const DinersClubIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const DiscoverIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const EloIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const EtheriumIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const ForbrugsforeningenIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const GiropayIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const GooglePayIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const IdealIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const InteracIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const JCBIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const KlarnaIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const LightcoinIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const MaestroIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const MastercardIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const PayoneerIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const PayPalIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const PaysafeIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const QiwiIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const RazorpayIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const RevolutIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const RuPayIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const SamsungPayIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const SEPAIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const ShopeePayIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const ShopPayIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const SkrillIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const SofortIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const StripeIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const UnionPayIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const UPIIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const VenmoIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const VerifoneIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const VisaIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const WebmoneyIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const WeChatIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const WeChatPayIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const WiseIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const YandexIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const ZelleIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+declare const ZipPayIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+
+interface Props$l extends SVGProps<SVGSVGElement> {
+    size?: number;
 }
-declare const StarIcon: ({ progress, ...props }: StarIconProps) => react_jsx_runtime.JSX.Element;
-interface RatingStarsProps extends HTMLAttributes<HTMLDivElement> {
-    /**
-     * The rating to display.
-     *
-     * @default 5
-     */
-    rating?: number;
-    /**
-     * The number of stars to display.
-     */
-    stars?: number;
-    /**
-     * The class name of the star icon.
-     */
-    starClassName?: string;
+declare const AngelList: ({ size, ...props }: Props$l) => react_jsx_runtime.JSX.Element;
+
+interface Props$k extends SVGProps<SVGSVGElement> {
+    size?: number;
 }
-declare const RatingStars: ({ rating, stars, starClassName, ...props }: RatingStarsProps) => react_jsx_runtime.JSX.Element;
+declare const Apple: ({ size, ...props }: Props$k) => react_jsx_runtime.JSX.Element;
+
+interface Props$j extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const Clubhouse: ({ size, ...props }: Props$j) => react_jsx_runtime.JSX.Element;
+
+interface Props$i extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const Discord: ({ size, ...props }: Props$i) => react_jsx_runtime.JSX.Element;
+
+interface Props$h extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const Dribbble: ({ size, ...props }: Props$h) => react_jsx_runtime.JSX.Element;
+
+interface Props$g extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const Facebook: ({ size, ...props }: Props$g) => react_jsx_runtime.JSX.Element;
+
+interface Props$f extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const Figma: ({ size, ...props }: Props$f) => react_jsx_runtime.JSX.Element;
+
+interface Props$e extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const GitHub: ({ size, ...props }: Props$e) => react_jsx_runtime.JSX.Element;
+
+interface Props$d extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const Google: ({ size, ...props }: Props$d) => react_jsx_runtime.JSX.Element;
+
+interface Props$c extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const Instagram: ({ size, ...props }: Props$c) => react_jsx_runtime.JSX.Element;
+
+interface Props$b extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const Layers: ({ size, ...props }: Props$b) => react_jsx_runtime.JSX.Element;
+
+interface Props$a extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const LinkedIn: ({ size, ...props }: Props$a) => react_jsx_runtime.JSX.Element;
+
+interface Props$9 extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const Pinterest: ({ size, ...props }: Props$9) => react_jsx_runtime.JSX.Element;
+
+interface Props$8 extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const Reddit: ({ size, ...props }: Props$8) => react_jsx_runtime.JSX.Element;
+
+interface Props$7 extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const Signal: ({ size, ...props }: Props$7) => react_jsx_runtime.JSX.Element;
+
+interface Props$6 extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const Snapchat: ({ size, ...props }: Props$6) => react_jsx_runtime.JSX.Element;
+
+interface Props$5 extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const Telegram: ({ size, ...props }: Props$5) => react_jsx_runtime.JSX.Element;
+
+interface Props$4 extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const TikTok: ({ size, ...props }: Props$4) => react_jsx_runtime.JSX.Element;
+
+interface Props$3 extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const Tumblr: ({ size, ...props }: Props$3) => react_jsx_runtime.JSX.Element;
+
+interface Props$2 extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const Twitter: ({ size, ...props }: Props$2) => react_jsx_runtime.JSX.Element;
+
+interface Props$1 extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const X: ({ size, ...props }: Props$1) => react_jsx_runtime.JSX.Element;
+
+interface Props extends SVGProps<SVGSVGElement> {
+    size?: number;
+}
+declare const YouTube: ({ size, ...props }: Props) => react_jsx_runtime.JSX.Element;
+
+declare const Step1CheckEmail: () => react_jsx_runtime.JSX.Element;
+
+declare const Step1ForgotPassword: () => react_jsx_runtime.JSX.Element;
+
+declare const LoginCardCombined: () => react_jsx_runtime.JSX.Element;
+
+declare const SignupCardCombined: () => react_jsx_runtime.JSX.Element;
 
 declare const CareersSimple01Brand: () => react_jsx_runtime.JSX.Element;
 
@@ -791,106 +1704,15 @@ declare const TeamSectionSimple01: () => react_jsx_runtime.JSX.Element;
 
 declare const TestimonialCardBrand: () => react_jsx_runtime.JSX.Element;
 
-interface IPhoneMockupProps extends SVGProps<SVGSVGElement> {
-    /**
-     * The image to display on the phone.
-     */
-    image: string;
-    /**
-     * The dark mode image to display in dark mode.
-     * If not provided, the light mode image will be used in dark mode.
-     */
-    imageDark?: string;
-    /**
-     * The theme of the phone.
-     * @default "light"
-     */
-    theme?: "light" | "dark";
-}
-declare const IPhoneMockup: ({ image, imageDark, theme, className, ...svgProps }: IPhoneMockupProps) => react_jsx_runtime.JSX.Element;
-
-declare const GradientScan: ({ className, ...props }: HTMLAttributes<HTMLDivElement>) => react_jsx_runtime.JSX.Element;
-interface QRCodeProps {
-    /**
-     * The value to encode in the QR code.
-     */
-    value: string;
-    /**
-     * Additional options to customize the QR code.
-     */
-    options?: Options;
-    /**
-     * The size of the QR code.
-     *
-     * @default "md"
-     */
-    size?: "md" | "lg";
-    /**
-     * The class name to apply to the QR code.
-     */
-    className?: string;
-}
-declare const QRCode: ({ size, value, options, className }: QRCodeProps) => react_jsx_runtime.JSX.Element;
-
-declare const SectionDivider: (props: HTMLAttributes<HTMLDivElement>) => react_jsx_runtime.JSX.Element;
-
-declare const GridCheck: (props: Omit<SVGProps<SVGSVGElement>, "size"> & {
-    size?: "sm" | "md";
-}) => react_jsx_runtime.JSX.Element;
-
 declare const BannerCountdownBrand: () => react_jsx_runtime.JSX.Element;
-
-declare const _NORMAL_TYPES: readonly ["transparent", "transparent-gradient", "brand-dark", "brand-light", "gray-dark", "gray-light"];
-declare const STRIP_TYPES: readonly ["transparent-strip", "gray-strip", "gradient-strip", "salmon-strip"];
-declare const VERTICAL_STRIP_TYPES: readonly ["gray-strip-vertical", "gradient-strip-vertical", "salmon-strip-vertical"];
-type CreditCardType = (typeof _NORMAL_TYPES)[number] | (typeof STRIP_TYPES)[number] | (typeof VERTICAL_STRIP_TYPES)[number];
-interface CreditCardProps {
-    company?: string;
-    cardNumber?: string;
-    cardHolder?: string;
-    cardExpiration?: string;
-    type?: CreditCardType;
-    className?: string;
-    width?: number;
-}
-declare const CreditCard: ({ company, cardNumber, cardHolder, cardExpiration, type, className, width, }: CreditCardProps) => react_jsx_runtime.JSX.Element;
-
-declare const Step1CheckEmail: () => react_jsx_runtime.JSX.Element;
-
-declare const Step1ForgotPassword: () => react_jsx_runtime.JSX.Element;
-
-interface IllustrationProps extends HTMLAttributes<HTMLDivElement> {
-    size?: "sm" | "md" | "lg";
-    svgClassName?: string;
-    childrenClassName?: string;
-}
-
-declare const CreditCardIllustration: ({ size, ...otherProps }: IllustrationProps) => react_jsx_runtime.JSX.Element;
-
-declare const ImageCropper: (props: ReactCropProps) => react_jsx_runtime.JSX.Element;
-interface ImgProps extends ComponentPropsWithRef<"img"> {
-}
-declare const Img: (props: ImgProps) => react_jsx_runtime.JSX.Element;
-
-declare const LoginCardCombined: () => react_jsx_runtime.JSX.Element;
 
 declare const NotFoundIllustration01: () => react_jsx_runtime.JSX.Element;
 
-declare const SignupCardCombined: () => react_jsx_runtime.JSX.Element;
+declare const defaultTheme: Theme;
 
-/**
- * Agency OS Theme
- * A professional, modern theme for agency and contractor applications.
- * Uses a refined teal/emerald primary color palette that conveys trust,
- * expertise, and professionalism while remaining contemporary.
- */
-declare const agencyOsTheme: Theme$1;
+declare const neutralTheme: Theme;
 
-declare const defaultTheme: Theme$1;
-
-declare const neutralTheme: Theme$1;
-
-declare const themes: Record<string, Theme$1>;
+declare const themes: Record<string, Theme>;
 declare const themeNames: string[];
 
 declare function cn(...inputs: ClassValue[]): string;
@@ -907,19 +1729,19 @@ declare const cx: (...classLists: tailwind_merge.ClassNameValue[]) => string;
  */
 declare function sortCx<T extends Record<string, string | number | Record<string, string | number | Record<string, string | number>>>>(classes: T): T;
 
-type ReactComponent = React$1.FC<any> | React$1.ComponentClass<any, any>;
+type ReactComponent = React__default.FC<any> | React__default.ComponentClass<any, any>;
 /**
  * Checks if a given value is a function component.
  */
-declare const isFunctionComponent: (component: any) => component is React$1.FC<any>;
+declare const isFunctionComponent: (component: any) => component is React__default.FC<any>;
 /**
  * Checks if a given value is a class component.
  */
-declare const isClassComponent: (component: any) => component is React$1.ComponentClass<any, any>;
+declare const isClassComponent: (component: any) => component is React__default.ComponentClass<any, any>;
 /**
  * Checks if a given value is a forward ref component.
  */
-declare const isForwardRefComponent: (component: any) => component is React$1.ForwardRefExoticComponent<any>;
+declare const isForwardRefComponent: (component: any) => component is React__default.ForwardRefExoticComponent<any>;
 /**
  * Checks if a given value is a valid React component.
  */
@@ -967,6 +1789,7 @@ type ColorMode = "light" | "dark" | "system";
 interface UILibraryConfig {
     theme: string;
     colorMode?: ColorMode;
+    density?: string;
 }
 
-export { AppGalleryButton, AppStoreButton, AvatarLabelGroup, BadgeGroup, type BadgeGroupProps, BannerCountdownBrand, Button, ButtonGroup, ButtonGroupItem, type ButtonProps, CTAAbstractImagesBrand, Card, CardContent, CardHeader, type CardProps, CardTitle, CareersSimple01Brand, Checkbox, CheckboxBase, type CheckboxBaseProps, type CheckboxProps, type ColorMode, ContactCenteredMap, ContentLargeImage01, CreditCard, CreditCardIllustration, Dot, DropdownAccountBreadcrumb, DropdownMenuFeatureCard, FAQAccordion01Brand, FeaturedIcon, FeaturesAlternatingLayout01, FileTrigger, FolderIcon, FooterLarge01Brand, FormField, GalaxyStoreButton, GooglePlayButton, GooglePlayWhiteButton, GradientScan, GridCheck, HeaderCenteredBrand, HintText, HookForm, IPhoneMockup, ImageCropper, Img, Input, type InputProps, LoginCardCombined, MetricsCardGrayLight, NewsletterIPhoneMockup01, NotFoundIllustration01, PlayButtonIcon, PricingAbstractAngles, ProgressBarCircle, ProgressBarHalfCircle, QRCode, RadioButton, RadioButtonBase, type RadioButtonBaseProps, RadioGroup, type RadioGroupContextType, RatingBadge, RatingStars, SectionDivider, _Select as Select, type SelectProps, SignupCardCombined, Slider, SocialProofCardBrand, StarIcon, Step1CheckEmail, Step1ForgotPassword, Tag, TagAvatar, TagGroup, type TagItem, TagList, TeamSectionSimple01, TestimonialCardBrand, TextArea, TextAreaBase, type Theme$1 as Theme, type ThemeColors, ThemeProvider, type ThemeProviderProps, type ThemeProviderState, Toggle, ToggleBase, Tooltip, type TooltipProps, TooltipTrigger, type UILibraryConfig, UntitledLogo, Wreath, agencyOsTheme, cn, cx, defaultTheme, isClassComponent, isForwardRefComponent, isFunctionComponent, isReactComponent, neutralTheme, sortCx, themeNames, themes, useBreakpoint, useClipboard, useTheme };
+export { AffirmIcon, AfterpayIcon, AlipayIcon, AmazonIcon, AmexIcon, AngelList, AppGalleryButton, AppStoreButton, Apple, ApplePayIcon, AvatarLabelGroup, AydenIcon, Badge, BadgeColor, BadgeGroup, BadgeGroupProps, BadgeIcon, BadgeIconProps, BadgeProps, BadgeWithButton, BadgeWithButtonProps, BadgeWithDot, BadgeWithDotProps, BadgeWithFlag, BadgeWithFlagProps, BadgeWithIcon, BadgeWithIconProps, BadgeWithImage, BadgeWithImageProps, BancontactIcon, BannerCountdownBrand, BinancePayIcon, BitcoinCashIcon, BitcoinIcon, BitpayIcon, BoltIcon, BraintreeIcon, Button, ButtonGroup, ButtonGroupItem, ButtonGroupItemProps, ButtonGroupOption, ButtonGroupProps, ButtonProps, CTAAbstractImagesBrand, Card, CardContent, CardFooter, CardHeader, CardProps, CardTitle, CareersSimple01Brand, CashAppPayIcon, ChatGPTIcon, Checkbox, CheckboxBase, CheckboxBaseProps, CheckboxProps, CitadeleIcon, ClaudeIcon, Clubhouse, CoinbaseIcon, ColorMode, ComboBox, ComboBoxProps, ContactCenteredMap, ContentLargeImage01, CreditCard, CreditCardIllustration, CursorIcon, Dialog, DialogAction, DialogProps, DialogSlotProps, DinersClubIcon, Discord, DiscoverIcon, Dot, Dribbble, Dropdown, DropdownAccountBreadcrumb, DropdownMenuFeatureCard, DropdownMenuItemData, DropdownMenuProps, EloIcon, EtheriumIcon, FAQAccordion01Brand, Facebook, FeaturedIcon, FeaturedIconProps, FeaturesAlternatingLayout01, Figma, FigmaIcon, FileTrigger, FileTriggerProps, FolderIcon, FooterLarge01Brand, ForbrugsforeningenIcon, FormField, FormFieldProps, GalaxyStoreButton, GeminiIcon, GiropayIcon, GitHub, GitHubIcon, Google, GooglePayIcon, GooglePlayButton, GooglePlayWhiteButton, GradientScan, GridCheck, GrokIcon, HeaderCenteredBrand, HintText, HintTextProps, HookForm, HookFormFieldConfig, HookFormProps, IPhoneMockup, IdealIcon, ImageCropper, Img, Input, InputGroup, InputGroupProps, InputPrefix, InputPrefixProps, InputProps, Instagram, InteracIcon, JCBIcon, KlarnaIcon, Label, LabelProps, Layers, LightcoinIcon, LinkedIn, LoginCardCombined, LovableIcon, MaestroIcon, MastercardIcon, MetricsCardGrayLight, MultiSelect, MultiSelectProps, NativeSelect, NativeSelectProps, NewsletterIPhoneMockup01, NextjsIcon, NotFoundIllustration01, PayPalIcon, PayoneerIcon, PaysafeIcon, PerplexityIcon, Pinterest, PlayButtonIcon, Popover, PricingAbstractAngles, ProgressBarCircle, ProgressBarHalfCircle, QRCode, QiwiIcon, RadioButton, RadioButtonBase, RadioButtonBaseProps, RadioButtonProps, RadioGroup, RadioGroupContextType, RadioGroupProps, RadioOption, RatingBadge, RatingStar, RatingStarProps, RatingStars, RatingStarsProps, RazorpayIcon, ReactIcon, Reddit, ReplitIcon, RevolutIcon, RuPayIcon, SEPAIcon, SamsungPayIcon, SectionDivider, _Select as Select, SelectItemProps, SelectProps, ShopPayIcon, ShopeePayIcon, Signal, SignupCardCombined, SkrillIcon, Slider, Snapchat, SocialProofCardBrand, SofortIcon, StarIcon, Step1CheckEmail, Step1ForgotPassword, StripeIcon, Tag, TagAvatar, TagGroup, TagGroupProps, TagItem, TagList, TagProps, TagSelect, TagSelectProps, TailwindCSSIcon, TeamSectionSimple01, Telegram, TestimonialCardBrand, TextArea, TextAreaBase, Theme, ThemeColors, ThemeProvider, ThemeProviderProps, ThemeProviderState, TikTok, Toggle, ToggleBase, Tooltip, TooltipProps, TooltipTrigger, Tumblr, Twitter, UIDensity, UILibraryConfig, UIStyle, UPIIcon, UnionPayIcon, UntitledLogo, UntitledLogoMinimal, V0Icon, VenmoIcon, VerifoneIcon, VisaIcon, ViteIcon, WeChatIcon, WeChatPayIcon, WebmoneyIcon, WiseIcon, Wreath, X, YandexIcon, YouTube, ZelleIcon, ZipPayIcon, cn, cx, defaultTheme, densityNames, isClassComponent, isForwardRefComponent, isFunctionComponent, isReactComponent, neutralTheme, sortCx, styleNames, themeNames, themes, uiDensities, uiStyles, useBreakpoint, useClipboard, useTheme };

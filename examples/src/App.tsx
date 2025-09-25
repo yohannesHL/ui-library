@@ -27,13 +27,20 @@ const localStyles: Record<string, UIStyle> = {
   },
 };
 
+const localDensities = {
+  spacious: { displayName: "Spacious", spacing: "0.3125rem" },
+};
+
 function ThemeControls() {
   const {
     availableStyles,
     availableThemes,
+    availableDensities,
     colorMode,
+    densityId,
     resolvedColorMode,
     setColorMode,
+    setDensity,
     setStyle,
     setTheme,
     styleId,
@@ -48,6 +55,17 @@ function ThemeControls() {
           {availableStyles.map((style) => (
             <option key={style} value={style}>
               {style}
+            </option>
+          ))}
+        </select>
+      </label>
+
+      <label className="example-control">
+        <span>Density</span>
+        <select value={densityId} onChange={(event) => setDensity(event.target.value)}>
+          {availableDensities.map((density) => (
+            <option key={density} value={density}>
+              {density}
             </option>
           ))}
         </select>
@@ -127,8 +145,8 @@ function ExamplePage() {
         <p>UI Library</p>
         <h1>One API, different styles</h1>
         <p>
-          Switch the style and theme independently, then compare data driven and
-          composed Select, Card, and Dialog APIs.
+          Switch the theme, visual style, and spacing density independently,
+          then compare data driven and composed Select, Card, and Dialog APIs.
         </p>
 
         <div className="example-theme-swatch">
@@ -192,7 +210,7 @@ function ExamplePage() {
         </div>
 
         <section className="example-panel" style={{ marginTop: "1rem" }}>
-          <RatingBadge title="Component library" subtitle="Style and theme preview" rating={4.5} />
+          <RatingBadge title="Component library" subtitle="Style, theme, and density preview" rating={4.5} />
         </section>
       </div>
     </main>
@@ -201,7 +219,13 @@ function ExamplePage() {
 
 export function App() {
   return (
-    <ThemeProvider name="default" style="default" styles={localStyles}>
+    <ThemeProvider
+      name="default"
+      style="default"
+      styles={localStyles}
+      density="regular"
+      densities={localDensities}
+    >
       <ExamplePage />
     </ThemeProvider>
   );

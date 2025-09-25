@@ -20,7 +20,6 @@ export const neutralTheme: Theme = {
       border: "hsl(0 0% 89.8%)",
       input: "hsl(0 0% 89.8%)",
       ring: "hsl(0 0% 9%)",
-      radius: "0.5rem",
     },
     dark: {
       primary: "hsl(0 0% 98%)",
@@ -38,7 +37,6 @@ export const neutralTheme: Theme = {
       border: "hsl(0 0% 14.9%)",
       input: "hsl(0 0% 14.9%)",
       ring: "hsl(0 0% 83.1%)",
-      radius: "0.5rem",
     },
   },
   cssVars: {
@@ -58,7 +56,6 @@ export const neutralTheme: Theme = {
       "--border": "0 0% 89.8%",
       "--input": "0 0% 89.8%",
       "--ring": "0 0% 9%",
-      "--radius": "0.5rem",
     },
     dark: {
       "--background": "0 0% 3.9%",
@@ -76,7 +73,6 @@ export const neutralTheme: Theme = {
       "--border": "0 0% 14.9%",
       "--input": "0 0% 14.9%",
       "--ring": "0 0% 83.1%",
-      "--radius": "0.5rem",
     },
   },
 };

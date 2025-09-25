@@ -14,7 +14,6 @@ export interface ThemeColors {
   border: string;
   input: string;
   ring: string;
-  radius: string;
 }
 
 export interface Theme {

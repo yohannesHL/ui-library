@@ -11,6 +11,6 @@ npm install --prefix examples
 npm run dev --prefix examples
 ```
 
-The page demonstrates independent theme and style switching, a registered
-custom style, data driven and composed `Select` options, and prop-driven `Card`
-and `Dialog` layouts.
+The page demonstrates independent theme, style, and density switching, a
+registered custom style and density, data driven and composed `Select` options,
+and prop-driven `Card` and `Dialog` layouts.

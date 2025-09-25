@@ -17,7 +17,7 @@ import {
   FigmaLogoOutlined,
   GoogleLogo,
   TwitterLogo,
-} from "../../icons/social-logos/SocialLogos";
+} from "./SocialLogos";
 
 export const styles = sortCx({
   common: {

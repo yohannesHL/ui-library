@@ -1,7 +1,7 @@
 import type { DetailedReactHTMLElement, HTMLAttributes, ReactNode } from "react";
 import React, { cloneElement, useRef } from "react";
 import { filterDOMProps } from "@react-aria/utils";
-import { Button } from "../buttons/Button";
+import { Button } from "../../action/buttons/Button";
 
 export interface FileTriggerProps {
     /**

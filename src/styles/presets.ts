@@ -16,6 +16,7 @@ export const uiStyles: Record<string, UIStyle> = {
   flat: {
     displayName: "Flat",
     cssVars: {
+      "--radius": "0px",
       "--radius-xs": "0px",
       "--radius-sm": "0px",
       "--radius-DEFAULT": "0px",

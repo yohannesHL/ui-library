@@ -117,6 +117,10 @@ const appDensities = {
 | `regular` | 4px | Default balance |
 | `comfortable` | 4.5px | Roomier controls and layouts |
 
+Changing density updates the root spacing variable once; spacing utility classes
+reuse it instead of requiring density-specific props on each component. The
+browser recalculates styles and layout for elements that use those utilities.
+
 ### useTheme Hook
 
 Access and control theming from any component:
@@ -335,7 +339,9 @@ The library uses CSS custom properties for theming. Each theme defines:
 - `--accent`, `--accent-foreground`
 - `--destructive`, `--destructive-foreground`
 - `--border`, `--input`, `--ring`
-- `--radius`
+
+Color themes provide the palette. Radius and elevation are visual style tokens;
+spacing is controlled by density.
 
 ## Storybook story generation
 
