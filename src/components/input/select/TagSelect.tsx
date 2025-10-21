@@ -1,8 +1,8 @@
 import { Avatar } from "@/components/display/avatar/Avatar";
-import type { IconComponentType } from "@/components/feedback/badges/badge-types";
+import type { IconComponentType } from "@/components/feedback/badge/BadgeTypes";
 import { HintText } from "@/components/input/text-field/HintText";
-import { Label } from "@/components/input/text-field/label";
-import { Popover } from "@/components/utilities/popover";
+import { Label } from "@/components/input/text-field/Label";
+import { Popover } from "@/components/utilities/Popover";
 import {
   type SelectItemType,
   sizes,

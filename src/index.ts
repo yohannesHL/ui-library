@@ -19,7 +19,7 @@ export {
 } from "./utils/is-react-component";
 
 // Hooks
-export { useTheme } from "./components/utilities/theme/ThemeProvider";
+export { useTheme } from "./components/utilities/ThemeProvider";
 export { useBreakpoint } from "./hooks/use-breakpoint";
 export { useClipboard } from "./hooks/use-clipboard";
 
@@ -27,7 +27,7 @@ export { useClipboard } from "./hooks/use-clipboard";
 export type {
   ThemeProviderProps,
   ThemeProviderState,
-} from "./components/utilities/theme/ThemeProvider";
+} from "./components/utilities/ThemeProvider";
 export type { Theme, ThemeColors } from "./themes/types";
 export type { ColorMode, UILibraryConfig } from "./types/config";
 

@@ -1,6 +1,6 @@
 import { cx as clx, sortCx } from "@/utils/cx";
 
-interface ProgressBarProps {
+export interface ProgressBarProps {
     value: number;
     min?: number;
     max?: number;

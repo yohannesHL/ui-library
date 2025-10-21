@@ -1,4 +1,4 @@
-import { Button } from "@/components/action/buttons/Button";
+import { Button } from "@/components/action/Button";
 import { InputBase } from "@/components/input/text-field/Input";
 import { InputGroup } from "@/components/input/text-field/InputGroup";
 import { cx } from "@/utils/cx";

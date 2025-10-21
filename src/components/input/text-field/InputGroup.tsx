@@ -1,7 +1,7 @@
 import { HintText } from "@/components/input/text-field/HintText";
 import type { TextFieldProps } from "@/components/input/text-field/Input";
 import { TextField } from "@/components/input/text-field/Input";
-import { Label } from "@/components/input/text-field/label";
+import { Label } from "@/components/input/text-field/Label";
 import { cx, sortCx } from "@/utils/cx";
 import { type HTMLAttributes, type ReactNode } from "react";
 

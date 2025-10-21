@@ -1,4 +1,4 @@
-import { Button } from "@/components/action/buttons/Button";
+import { Button } from "@/components/action/Button";
 import { Dropdown } from "@/components/navigation/dropdown/Dropdown";
 import { ChevronDown } from "@untitledui/icons";
 import { SubmenuTrigger } from "react-aria-components";

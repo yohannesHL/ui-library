@@ -1,7 +1,7 @@
-import { Button } from "@/components/action/buttons/Button";
+import { Button } from "@/components/action/Button";
 import { Form } from "@/components/input/form/Form";
 import { Input } from "@/components/input/text-field/Input";
-import { IPhoneMockup } from "@/components/display/mockups/IphoneMockup";
+import { IPhoneMockup } from "@/components/display/IPhoneMockup";
 
 export const NewsletterIPhoneMockup01 = () => {
   return (

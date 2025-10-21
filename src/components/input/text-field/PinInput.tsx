@@ -1,5 +1,5 @@
 import { HintText } from "@/components/input/text-field/HintText";
-import { Label as LabelBase } from "@/components/input/text-field/label";
+import { Label as LabelBase } from "@/components/input/text-field/Label";
 import { cx } from "@/utils/cx";
 import { OTPInput, OTPInputContext } from "input-otp";
 import type { ComponentPropsWithRef } from "react";

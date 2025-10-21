@@ -1,5 +1,5 @@
 import { Avatar } from "@/components/display/avatar/Avatar";
-import { Button } from "@/components/action/buttons/Button";
+import { Button } from "@/components/action/Button";
 import { cx } from "@/utils/cx";
 import {
   CreditCardRefresh,

@@ -1,17 +1,18 @@
-export { Button } from "./buttons/Button";
-export type { ButtonProps } from "./buttons/Button";
+export { Button } from "./Button";
+export type { ButtonProps } from "./Button";
+export { SocialButton } from "./SocialButton";
+export type { SocialButtonProps } from "./SocialButton";
+export { AppStoreBadge } from "./AppStoreBadge";
+export type {
+  AppStoreBadgeProps,
+  AppStoreBadgeVariant,
+} from "./AppStoreBadge";
+export { CloseButton } from "./CloseButton";
+export type { CloseButtonProps } from "./CloseButton";
 
-export { ButtonGroup, ButtonGroupItem } from "./button-group/ButtonGroup";
+export { ButtonGroup } from "./ButtonGroup";
+export { ButtonGroupItem } from "./button-group/ButtonGroup";
 export type {
   ButtonGroupItemProps,
-  ButtonGroupOption,
-  ButtonGroupProps,
 } from "./button-group/ButtonGroup";
-
-export {
-  AppGalleryButton,
-  AppStoreButton,
-  GalaxyStoreButton,
-  GooglePlayButton,
-  GooglePlayWhiteButton,
-} from "./buttons/AppStoreButtons";
+export type { ButtonGroupOption, ButtonGroupProps } from "./ButtonGroup";

@@ -1,5 +1,5 @@
-import { Button } from "@/components/action/buttons/Button";
-import { UntitledLogo } from "@/components/icons/logo/UntitleduiLogo";
+import { Button } from "@/components/action/Button";
+import { UntitledLogo } from "@/components/icons/UntitleduiLogo";
 
 const footerNavList = [
   {

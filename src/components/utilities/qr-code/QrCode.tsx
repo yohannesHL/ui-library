@@ -24,7 +24,7 @@ const styles = {
     lg: { root: "p-3", qr: { width: 128, height: 128 } },
 };
 
-interface QRCodeProps {
+export interface QRCodeProps {
     /**
      * The value to encode in the QR code.
      */

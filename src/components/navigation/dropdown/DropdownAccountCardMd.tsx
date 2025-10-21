@@ -12,7 +12,7 @@ import {
 import { useState } from "react";
 import type { Selection } from "react-aria-components";
 import { Button as AriaButton, SubmenuTrigger } from "react-aria-components";
-import { AvatarLabelGroup } from "../avatar/AvatarLabelGroup";
+import { AvatarLabelGroup } from "../../display/avatar/AvatarLabelGroup";
 
 export const DropdownAccountCardMD = () => {
   const [selectedAccount, setSelectedAccount] = useState<Selection>(

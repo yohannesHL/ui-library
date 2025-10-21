@@ -1,9 +1,9 @@
-import { Button } from "@/components/action/buttons/Button";
-import { SocialButton } from "@/components/action/buttons/SocialButton";
+import { Button } from "@/components/action/Button";
+import { SocialButton } from "@/components/action/SocialButton";
 import { Form } from "@/components/input/form/Form";
 import { HintText } from "@/components/input/text-field/HintText";
 import { Input, InputBase, TextField } from "@/components/input/text-field/Input";
-import { UntitledLogoMinimal } from "@/components/icons/logo/UntitleduiLogoMinimal";
+import { UntitledLogoMinimal } from "@/components/icons/UntitleduiLogoMinimal";
 import { cx } from "@/utils/cx";
 import { CheckCircle } from "@untitledui/icons";
 import { useState } from "react";

@@ -1,5 +1,5 @@
-import { Button } from "@/components/action/buttons/Button";
-import { Illustration } from "@/components/display/illustrations";
+import { Button } from "@/components/action/Button";
+import { Illustration } from "@/components/display";
 import { ArrowLeft, SearchLg } from "@untitledui/icons";
 
 export const NotFoundIllustration01 = () => {
@@ -8,7 +8,7 @@ export const NotFoundIllustration01 = () => {
       <div className="mx-auto grid h-full max-w-container grid-cols-1 items-center gap-8 px-4 md:grid-cols-2 md:px-8">
         <div className="flex h-full flex-1 flex-col items-start gap-8 md:justify-center md:gap-12 md:pr-8">
           <div className="md:hidden">
-            <Illustration type="cloud" size="sm">
+            <Illustration name="cloud" size="sm">
               <SearchLg />
             </Illustration>
           </div>
@@ -37,7 +37,7 @@ export const NotFoundIllustration01 = () => {
 
         <div className="relative hidden h-full flex-1 items-center justify-center px-14 md:flex">
           <Illustration
-            type="cloud"
+            name="cloud"
             size="lg"
             className="h-64 w-100 shrink-0 xl:h-87.25 xl:w-120"
             childrenClassName="size-22 xl:size-30.5"

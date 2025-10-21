@@ -43,6 +43,17 @@ function App() {
 }
 ```
 
+## Storybook
+
+Run the component library with `npm run storybook`. Main components have
+curated stories with useful defaults and variants; the generator fills in
+simple docs for eligible top-level components without a curated page. Storybook
+opens into the documentation catalog: choose a category, then a component.
+Component implementation folders do not become extra sidebar groups. Icons
+are collected in the Icon gallery instead of appearing as dozens of separate
+pages. Theme, style, and density switches are available in the preview toolbar.
+Build the static Storybook with `npm run build-storybook`.
+
 ## Theming
 
 ### ThemeProvider
@@ -348,8 +359,7 @@ spacing is controlled by density.
 ```bash
 npm run stories:generate              # Add missing stories; update changed prop contracts
 npm run stories:generate -- --dry-run # List planned changes without writing
-npm run stories:check                 # CI: exit 1 if generation is needed
-npm run test:story-generator          # Test preservation and change detection
+npm test                              # Check story generator behavior
 npm run storybook                     # Generates stories before starting Storybook
 ```
 
@@ -358,27 +368,39 @@ Storybook is already running, rerun `npm run stories:generate`; Storybook picks 
 the new files.
 
 The generator uses the installed TypeScript compiler and `tsconfig.json` to find
-exported React components throughout `src/components`, including icons, internal
-building blocks, default exports, memo/forwardRef wrappers, classes, and compound
-components. Re-export aliases share one story. Each component gets a Docs page,
-a default example, and individual variants for its local literal-union and boolean
-props. These are individual prop variations, not every combination of all props.
+exported React components directly inside each top-level component category.
+It skips icon assets and implementation files in nested folders. Components
+deeper in the source tree can remain part of the public API, but do not get
+separate Storybook pages. Use a handwritten story under
+`src/stories/components` when a component needs a meaningful example, child
+composition, controlled state, or a gallery. `Icon` and `Illustration` are
+curated galleries for their larger asset collections.
+Each generated component gets a Docs page, a primary/default example, and
+individual variants for its local literal-union and boolean props. These are
+individual prop variations, not every combination of all props. Storybook titles
+use only the component category and component name; source folders do not become
+nested sidebar levels.
 
 Generated files live in `src/stories/generated`. Their headers record the source
-component, its prop-contract hash, and a content checksum. There are no timestamps,
-random values, network calls, or AI-generated code in the generation process.
+component, a generation hash (prop contract plus generator schema version), and a
+content checksum. There are no timestamps, random values, network calls, or
+AI-generated code in the generation process.
 
 - Repeated runs leave unchanged files byte-for-byte intact, including their modification times.
 - A new component adds only its own story file.
 - Moving a component updates its generated source marker, title, and import path.
 - Changes to prop names, types, optionality, local inherited/nested types, union branches,
   or destructured default values update only the affected generated stories.
+- Bumping the generator schema version refreshes generated output after template or
+  grouping changes.
 - Styling, render-body, and comment changes do not rewrite stories.
-- Handwritten stories, including the existing Button and Card stories, are never overwritten.
+- Handwritten stories under `src/stories/components` are never overwritten.
 - If a generated story was edited by hand, a required update stops with a clear conflict.
   Move custom examples to a handwritten story and remove the generated copy to take ownership.
-- Component removal or renaming does not delete files automatically. Remove its old generated
-  story explicitly, then rerun the generator.
+- When a component is moved into a nested folder or removed, the generator deletes
+  its old generated story only after checking the generated header and content
+  checksum. Edited generated stories stop the run so their examples can be moved
+  into a handwritten story first.
 
 ### Examples that need context or sample data
 
@@ -398,9 +420,9 @@ For example, Select's fixture supplies its collection items and children, while
 the generated stories continue to control its size and disabled state. Updating
 a fixture's React implementation takes effect directly in Storybook.
 
-Changes to generator templates or fixture arg configuration deliberately do not
-rewrite existing stories automatically. To apply an intentional change to one
-component, use its exact key from the story's `@component` header:
+Fixture arg configuration changes deliberately do not rewrite existing stories
+automatically. To apply an intentional fixture change to one component, use its
+exact key from the story's `@component` header:
 
 ```bash
 npm run stories:generate -- --refresh 'src/components/input/select/Select.tsx#Select'

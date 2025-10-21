@@ -1,9 +1,9 @@
 import { cx } from "@/utils/cx";
 import type { SVGProps } from "react";
-import { Circle } from "./circle";
-import { Grid } from "./grid";
+import { Circle } from "./Circle";
+import { Grid } from "./Grid";
 import { GridCheck } from "./GridCheck";
-import { Square } from "./square";
+import { Square } from "./Square";
 
 const patterns = {
   circle: Circle,

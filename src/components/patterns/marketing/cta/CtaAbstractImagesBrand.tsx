@@ -1,4 +1,4 @@
-import { Button } from "@/components/action/buttons/Button";
+import { Button } from "@/components/action/Button";
 
 export const CTAAbstractImagesBrand = () => {
   return (

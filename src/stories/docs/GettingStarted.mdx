@@ -1,0 +1,34 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Documentation/Getting Started" />
+
+# UI Library
+
+Browse components by their role in the sidebar: actions, display, inputs,
+layout, feedback, navigation, utilities, icons, and complete patterns.
+
+Each component page includes a live example and controls for the props that can
+be changed. Use the toolbar at the top of the preview to compare color themes,
+visual styles, and spacing densities across the whole library.
+
+## Use a component
+
+Import components from the library's public entry point and include its global
+styles once in your application:
+
+```tsx
+import { Button, ThemeProvider } from "@yohanneshl/ui-library";
+import "@yohanneshl/ui-library/styles/globals.css";
+
+export function App() {
+  return (
+    <ThemeProvider>
+      <Button>Save changes</Button>
+    </ThemeProvider>
+  );
+}
+```
+
+The generated component stories stay in sync with component prop types. When a
+component needs a richer example, its handwritten story can demonstrate the
+same public API with realistic content and child composition.

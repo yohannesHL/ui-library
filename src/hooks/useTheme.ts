@@ -1,5 +1,5 @@
-export { useTheme } from "../components/utilities/theme/ThemeProvider";
+export { useTheme } from "../components/utilities/ThemeProvider";
 export type {
   ColorMode,
   ThemeProviderState,
-} from "../components/utilities/theme/ThemeProvider";
+} from "../components/utilities/ThemeProvider";

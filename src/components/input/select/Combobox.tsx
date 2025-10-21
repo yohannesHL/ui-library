@@ -1,6 +1,6 @@
 import { HintText } from "@/components/input/text-field/HintText";
-import { Label } from "@/components/input/text-field/label";
-import { Popover } from "@/components/utilities/popover";
+import { Label } from "@/components/input/text-field/Label";
+import { Popover } from "@/components/utilities/Popover";
 import { SelectItem } from "@/components/input/select/SelectItem";
 import {
   type CommonProps,

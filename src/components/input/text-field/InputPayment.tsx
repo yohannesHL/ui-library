@@ -1,7 +1,7 @@
 import { HintText } from "@/components/input/text-field/HintText";
 import type { InputProps } from "@/components/input/text-field/Input";
 import { InputBase, TextField } from "@/components/input/text-field/Input";
-import { Label } from "@/components/input/text-field/label";
+import { Label } from "@/components/input/text-field/Label";
 import {
   AmexIcon,
   DiscoverIcon,

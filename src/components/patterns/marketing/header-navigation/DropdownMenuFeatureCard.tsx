@@ -1,4 +1,4 @@
-import { Button } from "@/components/action/buttons/Button";
+import { Button } from "@/components/action/Button";
 import { BookClosed, FileCode01, PlayCircle, Stars02 } from "@untitledui/icons";
 import { NavMenuItemLink } from "./NavMenuItem";
 import { FeatureCardVertical } from "./NavMenuItemCard";

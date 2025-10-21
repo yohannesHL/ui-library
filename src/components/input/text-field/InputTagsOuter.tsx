@@ -1,7 +1,7 @@
 import { HintText } from "@/components/input/text-field/HintText";
 import { InputBase } from "@/components/input/text-field/Input";
-import { Label } from "@/components/input/text-field/label";
-import { Tag, TagGroup, TagList } from "@/components/display/tags/tags";
+import { Label } from "@/components/input/text-field/Label";
+import { Tag, TagGroup, TagList } from "@/components/display/tags/Tags";
 import { cx } from "@/utils/cx";
 import type { Key, KeyboardEvent, ReactNode } from "react";
 import { useCallback, useRef, useState } from "react";

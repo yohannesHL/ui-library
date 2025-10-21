@@ -1,4 +1,4 @@
-import { Button } from "@/components/action/buttons/Button";
+import { Button } from "@/components/action/Button";
 import { Dropdown } from "@/components/navigation/dropdown/Dropdown";
 import { ChevronDown, Plus, SearchLg } from "@untitledui/icons";
 import { useState } from "react";
@@ -9,7 +9,7 @@ import {
   SubmenuTrigger,
   useFilter,
 } from "react-aria-components";
-import { InputBase } from "../input/Input";
+import { InputBase } from "../../input/text-field/Input";
 
 export const DropdownSearchAdvanced = () => {
   const [selectedUsers, setSelectedUsers] = useState<Selection>(

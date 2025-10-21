@@ -122,7 +122,7 @@ export const Wreath = (props: HTMLAttributes<HTMLOrSVGElement>) => (
   </svg>
 );
 
-interface RatingBadgeProps extends HTMLAttributes<HTMLDivElement> {
+export interface RatingBadgeProps extends HTMLAttributes<HTMLDivElement> {
   title?: string;
   subtitle?: string;
   rating?: number;

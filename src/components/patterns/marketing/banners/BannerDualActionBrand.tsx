@@ -1,5 +1,5 @@
-import { Button } from "@/components/action/buttons/Button";
-import { CloseButton } from "@/components/action/buttons/CloseButton";
+import { Button } from "@/components/action/Button";
+import { CloseButton } from "@/components/action/CloseButton";
 import { CheckVerified02 } from "@untitledui/icons";
 
 export const BannerDualActionBrand = () => {

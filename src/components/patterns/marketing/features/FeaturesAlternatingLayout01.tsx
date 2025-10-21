@@ -1,4 +1,4 @@
-import { FeaturedIcon } from "@/components/icons/featured-icon/FeaturedIcon";
+import { FeaturedIcon } from "@/components/icons/FeaturedIcon";
 import { CheckItemText } from "@/components/patterns/marketing/pricing-sections/PricingTierCard";
 import { cx } from "@/utils/cx";
 import {

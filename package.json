@@ -33,12 +33,9 @@
     "dev": "tsup --watch",
     "typecheck": "tsc --noEmit",
     "stories:generate": "node scripts/generate-stories.mjs",
-    "stories:check": "node scripts/generate-stories.mjs --check",
-    "test:story-generator": "node --test scripts/generate-stories.test.mjs",
-    "prestorybook": "npm run stories:generate",
-    "storybook": "storybook dev -p 6006",
-    "prebuild-storybook": "npm run stories:generate",
-    "build-storybook": "storybook build"
+    "test": "node --test",
+    "storybook": "npm run stories:generate && storybook dev -p 6006",
+    "build-storybook": "npm run stories:generate && storybook build"
   },
   "peerDependencies": {
     "react": ">=18",

@@ -1,7 +1,7 @@
 import type { ReactElement, ReactNode } from "react";
 import { Children, Fragment, isValidElement } from "react";
-import { Button } from "../../action/buttons/Button";
-import type { ButtonProps } from "../../action/buttons/Button";
+import { Button } from "../../action/Button";
+import type { ButtonProps } from "../../action/Button";
 import { cn } from "../../../utils/cn";
 import type { DialogTriggerProps as AriaDialogTriggerProps } from "react-aria-components";
 import {

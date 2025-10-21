@@ -1,4 +1,4 @@
-import { CloseButton } from "@/components/action/buttons/CloseButton";
+import { CloseButton } from "@/components/action/CloseButton";
 
 export const BannerSlimBrandFullWidth = () => {
   return (

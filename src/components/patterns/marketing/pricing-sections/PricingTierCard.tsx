@@ -1,7 +1,7 @@
-import { BadgeGroup } from "@/components/feedback/badges/BadgeGroup";
-import { Badge } from "@/components/feedback/badges/Badges";
-import { Button } from "@/components/action/buttons/Button";
-import { FeaturedIcon } from "@/components/icons/featured-icon/FeaturedIcon";
+import { BadgeGroup } from "@/components/feedback/badge/BadgeGroup";
+import { Badge } from "@/components/feedback/Badge";
+import { Button } from "@/components/action/Button";
+import { FeaturedIcon } from "@/components/icons/FeaturedIcon";
 import { cx } from "@/utils/cx";
 import { CheckCircle } from "@untitledui/icons";
 import type { FC, ReactNode } from "react";

@@ -20,9 +20,9 @@ import {
   Separator as AriaSeparator,
 } from "react-aria-components";
 import { Avatar } from "../../display/avatar/Avatar";
-import { CheckboxBase } from "../../input/checkbox/Checkbox";
+import { CheckboxBase } from "../../input/Checkbox";
 import { RadioButtonBase } from "../../input/radio-buttons/RadioButtons";
-import { ToggleBase } from "../../input/toggle/Toggle";
+import { ToggleBase } from "../../input/Toggle";
 
 interface DropdownItemProps extends AriaMenuItemProps {
   /** The label of the item to be displayed. */

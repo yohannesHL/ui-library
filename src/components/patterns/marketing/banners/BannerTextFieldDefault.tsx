@@ -1,8 +1,8 @@
-import { Button } from "@/components/action/buttons/Button";
-import { CloseButton } from "@/components/action/buttons/CloseButton";
+import { Button } from "@/components/action/Button";
+import { CloseButton } from "@/components/action/CloseButton";
 import { Form } from "@/components/input/form/Form";
 import { Input } from "@/components/input/text-field/Input";
-import { FeaturedIcon } from "@/components/icons/featured-icon/FeaturedIcon";
+import { FeaturedIcon } from "@/components/icons/FeaturedIcon";
 import { Mail01 } from "@untitledui/icons";
 
 export const BannerTextFieldDefault = () => {

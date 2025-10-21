@@ -1,7 +1,7 @@
-import { Button } from "@/components/action/buttons/Button";
+import { Button } from "@/components/action/Button";
 import { HintText } from "@/components/input/text-field/HintText";
-import { Label } from "@/components/input/text-field/label";
-import { FeaturedIcon } from "@/components/icons/featured-icon/FeaturedIcon";
+import { Label } from "@/components/input/text-field/Label";
+import { FeaturedIcon } from "@/components/icons/FeaturedIcon";
 import { cx } from "@/utils/cx";
 import { ChevronDown, SearchLg } from "@untitledui/icons";
 import type { ReactNode, RefAttributes } from "react";

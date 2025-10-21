@@ -1,9 +1,9 @@
-import { Button } from "@/components/action/buttons/Button";
-import { SocialButton } from "@/components/action/buttons/SocialButton";
-import { Checkbox } from "@/components/input/checkbox/Checkbox";
+import { Button } from "@/components/action/Button";
+import { SocialButton } from "@/components/action/SocialButton";
+import { Checkbox } from "@/components/input/Checkbox";
 import { Form } from "@/components/input/form/Form";
 import { Input } from "@/components/input/text-field/Input";
-import { UntitledLogoMinimal } from "@/components/icons/logo/UntitleduiLogoMinimal";
+import { UntitledLogoMinimal } from "@/components/icons/UntitleduiLogoMinimal";
 
 export const LoginCardCombined = () => {
   return (

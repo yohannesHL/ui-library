@@ -1,6 +1,6 @@
-import { Button } from "@/components/action/buttons/Button";
-import { CloseButton } from "@/components/action/buttons/CloseButton";
-import { FeaturedIcon } from "@/components/icons/featured-icon/FeaturedIcon";
+import { Button } from "@/components/action/Button";
+import { CloseButton } from "@/components/action/CloseButton";
+import { FeaturedIcon } from "@/components/icons/FeaturedIcon";
 import { Stars02 } from "@untitledui/icons";
 
 export const BannerSingleActionBrandFullWidth = () => {

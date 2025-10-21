@@ -1,5 +1,5 @@
 import { HintText } from "@/components/input/text-field/HintText";
-import { Label } from "@/components/input/text-field/label";
+import { Label } from "@/components/input/text-field/Label";
 import { cx } from "@/utils/cx";
 import { ChevronDown } from "@untitledui/icons";
 import { type SelectHTMLAttributes, useId } from "react";

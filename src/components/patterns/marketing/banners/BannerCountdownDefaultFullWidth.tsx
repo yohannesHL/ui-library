@@ -1,4 +1,4 @@
-import { CloseButton } from "@/components/action/buttons/CloseButton";
+import { CloseButton } from "@/components/action/CloseButton";
 
 const CountdownUnit = ({ value, label }: { value: number; label: string }) => (
   <div className="flex items-center gap-1.5">

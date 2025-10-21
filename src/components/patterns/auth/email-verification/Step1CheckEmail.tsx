@@ -1,5 +1,5 @@
-import { Button } from "@/components/action/buttons/Button";
-import { FeaturedIcon } from "@/components/icons/featured-icon/FeaturedIcon";
+import { Button } from "@/components/action/Button";
+import { FeaturedIcon } from "@/components/icons/FeaturedIcon";
 import { ArrowLeft, Mail01 } from "@untitledui/icons";
 
 export const Step1CheckEmail = () => {

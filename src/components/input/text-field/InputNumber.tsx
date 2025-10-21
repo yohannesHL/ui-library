@@ -11,9 +11,9 @@ import {
   type NumberFieldProps as AriaNumberFieldProps,
   type DateValue,
 } from "react-aria-components";
-import { Button } from "../buttons/Button";
+import { Button } from "../../action/Button";
 import { HintText } from "./HintText";
-import { Label } from "./label";
+import { Label } from "./Label";
 
 const NumberFieldContext = createContext<{
   size?: "sm" | "md" | "lg";

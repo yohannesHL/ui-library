@@ -1,7 +1,7 @@
 import { Avatar } from "@/components/display/avatar/Avatar";
-import { BadgeGroup } from "@/components/feedback/badges/BadgeGroup";
-import { Badge, type BadgeColor } from "@/components/feedback/badges/Badges";
-import { Button } from "@/components/action/buttons/Button";
+import { BadgeGroup } from "@/components/feedback/badge/BadgeGroup";
+import { Badge, type BadgeColor } from "@/components/feedback";
+import { Button } from "@/components/action/Button";
 import { cx } from "@/utils/cx";
 import { ArrowUpRight } from "@untitledui/icons";
 import type { ComponentProps } from "react";

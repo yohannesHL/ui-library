@@ -1,5 +1,5 @@
 import { Clock, MarkerPin02 } from "@untitledui/icons";
-import type { BadgeColors } from "@/components/feedback/badges/badge-types";
+import type { BadgeColors } from "@/components/feedback/badge/BadgeTypes";
 
 type JobCardNakedProps = { title: string; description: string; href: string; location: string; type: string; badgeText?: string; badgeColor: BadgeColors };
 

@@ -1,6 +1,6 @@
 import type { HTMLAttributes } from "react";
 import { cx } from "@/utils/cx";
-import { PlayIcon } from "./icons";
+import { PlayIcon } from "./Icons";
 
 /**
  * Rounded play icon with blurred background and a filled triangle in the middle.

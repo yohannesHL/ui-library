@@ -1,7 +1,7 @@
-import { Button } from "@/components/action/buttons/Button";
+import { Button } from "@/components/action/Button";
 import { Form } from "@/components/input/form/Form";
 import { Input } from "@/components/input/text-field/Input";
-import { FeaturedIcon } from "@/components/icons/featured-icon/FeaturedIcon";
+import { FeaturedIcon } from "@/components/icons/FeaturedIcon";
 import { ArrowLeft, Key01 } from "@untitledui/icons";
 
 export const Step1ForgotPassword = () => {

@@ -1,10 +1,10 @@
-import { Button } from "@/components/action/buttons/Button";
+import { Button } from "@/components/action/Button";
 import { Dropdown } from "@/components/navigation/dropdown/Dropdown";
 import { ChevronDown, SearchLg } from "@untitledui/icons";
 import { useState } from "react";
 import type { Selection } from "react-aria-components";
 import { Autocomplete, SearchField, useFilter } from "react-aria-components";
-import { InputBase } from "../input/Input";
+import { InputBase } from "../../input/text-field/Input";
 
 export const DropdownSearchSimple = () => {
   const [selectedUsers, setSelectedUsers] = useState<Selection>(

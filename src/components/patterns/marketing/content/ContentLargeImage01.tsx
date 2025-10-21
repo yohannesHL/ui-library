@@ -1,5 +1,5 @@
-import { Badge } from "@/components/feedback/badges/Badges";
-import { Button } from "@/components/action/buttons/Button";
+import { Badge } from "@/components/feedback/Badge";
+import { Button } from "@/components/action/Button";
 import { Facebook, LinkedIn, X } from "@/components/icons/social-icons";
 import { useClipboard } from "@/hooks/use-clipboard";
 import { Check, Copy01, Link01 } from "@untitledui/icons";

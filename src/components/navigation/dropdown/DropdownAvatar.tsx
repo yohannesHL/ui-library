@@ -1,5 +1,5 @@
 import { Avatar } from "@/components/display/avatar/Avatar";
-import { Button } from "@/components/action/buttons/Button";
+import { Button } from "@/components/action/Button";
 import { Dropdown } from "@/components/navigation/dropdown/Dropdown";
 import { cx } from "@/utils/cx";
 import {
@@ -14,7 +14,7 @@ import {
 import { useState } from "react";
 import type { Selection } from "react-aria-components";
 import { Button as AriaButton, SubmenuTrigger } from "react-aria-components";
-import { AvatarLabelGroup } from "../avatar/AvatarLabelGroup";
+import { AvatarLabelGroup } from "../../display/avatar/AvatarLabelGroup";
 
 export const DropdownAvatar = () => {
   const [selectedTheme, setSelectedTheme] = useState<Selection>(

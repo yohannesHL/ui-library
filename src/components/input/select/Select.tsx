@@ -1,6 +1,6 @@
 import { Avatar } from "@/components/display/avatar/Avatar";
 import { HintText } from "@/components/input/text-field/HintText";
-import { Label } from "@/components/input/text-field/label";
+import { Label } from "@/components/input/text-field/Label";
 import { cx } from "@/utils/cx";
 import { isReactComponent } from "@/utils/is-react-component";
 import { ChevronDown } from "@untitledui/icons";
@@ -14,7 +14,7 @@ import {
   SelectValue as AriaSelectValue,
 } from "react-aria-components";
 import { ComboBox } from "./Combobox";
-import { Popover } from "@/components/utilities/popover";
+import { Popover } from "@/components/utilities/Popover";
 import { SelectItem, type SelectItemProps } from "./SelectItem";
 import {
   type CommonProps,

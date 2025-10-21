@@ -1,8 +1,8 @@
-export { Checkbox, CheckboxBase } from "./checkbox/Checkbox";
-export type { CheckboxBaseProps, CheckboxProps } from "./checkbox/Checkbox";
+export { Checkbox, CheckboxBase } from "./Checkbox";
+export type { CheckboxBaseProps, CheckboxProps } from "./Checkbox";
 
-export { FileTrigger } from "./file-upload-trigger/FileUploadTrigger";
-export type { FileTriggerProps } from "./file-upload-trigger/FileUploadTrigger";
+export { FileTrigger } from "./FileTrigger";
+export type { FileTriggerProps } from "./FileTrigger";
 
 export { FormField, HookForm } from "./form/HookForm";
 export type {
@@ -15,8 +15,8 @@ export { HintText } from "./text-field/HintText";
 export type { HintTextProps } from "./text-field/HintText";
 export { InputGroup, InputPrefix } from "./text-field/InputGroup";
 export type { InputGroupProps, InputPrefixProps } from "./text-field/InputGroup";
-export { Label } from "./text-field/label";
-export type { LabelProps } from "./text-field/label";
+export { Label } from "./text-field/Label";
+export type { LabelProps } from "./text-field/Label";
 export { Input } from "./text-field/Input";
 export type { InputProps } from "./text-field/Input";
 
@@ -33,7 +33,8 @@ export type {
   RadioGroupProps,
 } from "./radio-buttons/RadioButtons";
 
-export { Slider } from "./slider/Slider";
+export { Slider } from "./Slider";
+export type { SliderProps } from "./Slider";
 
 export { Select } from "./select/Select";
 export type { SelectProps } from "./select/Select";
@@ -47,5 +48,7 @@ export type { NativeSelectProps } from "./select/SelectNative";
 export { TagSelect } from "./select/TagSelect";
 export type { TagSelectProps } from "./select/TagSelect";
 
-export { TextArea, TextAreaBase } from "./textarea/Textarea";
-export { Toggle, ToggleBase } from "./toggle/Toggle";
+export { TextArea, TextAreaBase } from "./TextArea";
+export type { TextAreaProps } from "./TextArea";
+export { Toggle, ToggleBase } from "./Toggle";
+export type { ToggleProps } from "./Toggle";

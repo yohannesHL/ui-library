@@ -1,6 +1,6 @@
 import { HintText } from "@/components/input/text-field/HintText";
-import { Label } from "@/components/input/text-field/label";
-import { Tag, TagGroup, TagList } from "@/components/display/tags/tags";
+import { Label } from "@/components/input/text-field/Label";
+import { Tag, TagGroup, TagList } from "@/components/display/tags/Tags";
 import { Tooltip, TooltipTrigger } from "@/components/utilities/tooltip/Tooltip";
 import { cx, sortCx } from "@/utils/cx";
 import { HelpCircle, InfoCircle } from "@untitledui/icons";

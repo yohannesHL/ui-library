@@ -1,5 +1,5 @@
 import { HintText } from "@/components/input/text-field/HintText";
-import { Label } from "@/components/input/text-field/label";
+import { Label } from "@/components/input/text-field/Label";
 import { Tooltip, TooltipTrigger } from "@/components/utilities/tooltip/Tooltip";
 import { cx, sortCx } from "@/utils/cx";
 import { Eye, EyeOff, HelpCircle, InfoCircle } from "@untitledui/icons";

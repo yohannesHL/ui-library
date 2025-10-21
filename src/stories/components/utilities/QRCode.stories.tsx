@@ -1,0 +1,15 @@
+import type { Meta, StoryObj } from "@storybook/react";
+import { QRCode } from "@/components/utilities";
+
+const meta = {
+  title: "Utilities/QRCode",
+  component: QRCode,
+  tags: ["autodocs"],
+  args: { value: "https://example.com", size: "md" },
+} satisfies Meta<typeof QRCode>;
+
+export default meta;
+type Story = StoryObj<typeof meta>;
+
+export const Default: Story = {};
+export const Large: Story = { args: { size: "lg" } };

@@ -1,5 +1,5 @@
 import { Avatar } from "@/components/display/avatar/Avatar";
-import { CheckboxBase } from "@/components/input/checkbox/Checkbox";
+import { CheckboxBase } from "@/components/input/Checkbox";
 import { cx } from "@/utils/cx";
 import { isReactComponent } from "@/utils/is-react-component";
 import { Check } from "@untitledui/icons";
