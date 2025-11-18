@@ -15,6 +15,7 @@ import {
   TagGroup as AriaTagGroup,
   type TagGroupProps as AriaTagGroupProps,
   TagList as AriaTagList,
+  type TagListProps as AriaTagListProps,
   type TagProps as AriaTagProps,
 } from "react-aria-components";
 import { TagCheckbox } from "./TagCheckbox";
@@ -98,13 +99,13 @@ export const TagGroup = ({
   }
 
   const tagList = items ? (
-    <AriaTagList items={items}>
+    <TagList items={items}>
       {typeof children === "function"
         ? children
         : (item: TagItem) => (
             <Tag key={item.id} {...item} />
           )}
-    </AriaTagList>
+    </TagList>
   ) : (
     children as ReactNode
   );
@@ -114,7 +115,6 @@ export const TagGroup = ({
       <AriaTagGroup
         aria-label={label}
         selectionMode={selectionMode}
-        disallowEmptySelection={selectionMode === "single"}
         {...otherProps}
       >
         {tagList}
@@ -123,7 +123,20 @@ export const TagGroup = ({
   );
 };
 
-export const TagList = AriaTagList;
+export const TagList = <T extends object>({
+  className,
+  ...otherProps
+}: AriaTagListProps<T>) => (
+  <AriaTagList
+    {...otherProps}
+    className={(state) =>
+      cx(
+        "flex flex-wrap items-center gap-1.5",
+        typeof className === "function" ? className(state) : className,
+      )
+    }
+  />
+);
 
 const styles = {
   sm: {
@@ -225,7 +238,7 @@ export const Tag = ({
         )
       }
     >
-      {({ isSelected, isDisabled, allowsRemoving }) => (
+      {({ isSelected, isDisabled, isFocused, allowsRemoving }) => (
         <>
           <div
             className={cx(
@@ -238,6 +251,7 @@ export const Tag = ({
                 size={context.size}
                 isSelected={isSelected}
                 isDisabled={isDisabled}
+                isFocused={isFocused}
               />
             )}
 

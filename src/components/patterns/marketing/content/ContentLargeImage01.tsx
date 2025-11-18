@@ -1,4 +1,4 @@
-import { Badge } from "@/components/feedback/Badge";
+import { Badge } from "@/components/feedback";
 import { Button } from "@/components/action/Button";
 import { Facebook, LinkedIn, X } from "@/components/icons/social-icons";
 import { useClipboard } from "@/hooks/use-clipboard";

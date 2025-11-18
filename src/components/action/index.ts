@@ -2,11 +2,6 @@ export { Button } from "./Button";
 export type { ButtonProps } from "./Button";
 export { SocialButton } from "./SocialButton";
 export type { SocialButtonProps } from "./SocialButton";
-export { AppStoreBadge } from "./AppStoreBadge";
-export type {
-  AppStoreBadgeProps,
-  AppStoreBadgeVariant,
-} from "./AppStoreBadge";
 export { CloseButton } from "./CloseButton";
 export type { CloseButtonProps } from "./CloseButton";
 

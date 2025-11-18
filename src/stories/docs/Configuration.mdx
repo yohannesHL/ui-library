@@ -1,0 +1,166 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Documentation/Configuration" />
+
+# Configuration
+
+The library keeps color, visual treatment, and spacing as separate settings:
+
+- **Theme** sets the color palette and its light and dark values.
+- **Style** changes shape and elevation tokens such as corner radius and shadow.
+- **Density** changes shared spacing. Text sizes stay fixed for readability.
+- **Color mode** chooses light, dark, or the user's system preference.
+
+Use the Storybook toolbar to compare these settings across components.
+
+## Configure the provider
+
+```tsx
+import { ThemeProvider } from "@yohanneshl/ui-library";
+
+<ThemeProvider
+  name="neutral"
+  style="flat"
+  density="compact"
+  defaultColorMode="system"
+  storageKey="my-app-color-mode"
+>
+  {children}
+</ThemeProvider>
+```
+
+`name` defaults to `default`, `style` to `default`, `density` to `regular`,
+`defaultColorMode` to `system`, and `storageKey` to `ui-color-mode`. The provider
+persists the color mode using that storage key.
+
+## Available presets
+
+### Themes
+
+| Theme ID | Palette |
+| --- | --- |
+| `default` | Blue-based primary colors |
+| `neutral` | Grayscale neutral palette |
+
+### Styles
+
+| Style ID | Treatment |
+| --- | --- |
+| `default` | Uses the standard radius and elevation tokens |
+| `flat` | Removes corner radius and shadow from components using shared tokens |
+
+### Densities
+
+| Density ID | Base spacing | Use |
+| --- | --- | --- |
+| `minimal` | 3px | Smallest component and layout spacing |
+| `compact` | 3.5px | Dense screens and data-heavy views |
+| `regular` | 4px | Default balance |
+| `comfortable` | 4.5px | Roomier controls and layouts |
+
+Changing density updates the root `--spacing` variable. Spacing utilities reuse
+that value without requiring density-specific props on each component; the
+browser recalculates layout for elements using those utilities.
+
+## Add application presets
+
+Pass extra styles and densities to `ThemeProvider`. A style supplies CSS custom
+properties; a density supplies the base spacing value.
+
+```tsx
+const appStyles = {
+  tactile: {
+    displayName: "Tactile",
+    cssVars: {
+      "--radius-lg": "0.875rem",
+      "--shadow-xs": "0 1px 2px rgb(0 0 0 / 0.12)",
+    },
+  },
+};
+
+const appDensities = {
+  spacious: { displayName: "Spacious", spacing: "0.3125rem" },
+};
+
+<ThemeProvider
+  style="tactile"
+  styles={appStyles}
+  density="spacious"
+  densities={appDensities}
+>
+  {children}
+</ThemeProvider>
+```
+
+Application-defined style and density IDs are available to the same theme
+switcher and Storybook toolbar APIs as the built-in presets.
+
+## Change settings in an application
+
+`useTheme()` exposes the current theme, style, density, and color mode together
+with setters and available preset IDs:
+
+```tsx
+import { useTheme } from "@yohanneshl/ui-library";
+
+function AppearanceSettings() {
+  const {
+    themeId,
+    setTheme,
+    colorMode,
+    resolvedColorMode,
+    setColorMode,
+    availableThemes,
+    styleId,
+    setStyle,
+    availableStyles,
+    densityId,
+    setDensity,
+    availableDensities,
+  } = useTheme();
+
+  return (
+    <section>
+      <label>
+        Theme
+        <select value={themeId} onChange={(event) => setTheme(event.target.value)}>
+          {availableThemes.map((id) => <option key={id} value={id}>{id}</option>)}
+        </select>
+      </label>
+      <label>
+        Style
+        <select value={styleId} onChange={(event) => setStyle(event.target.value)}>
+          {availableStyles.map((id) => <option key={id} value={id}>{id}</option>)}
+        </select>
+      </label>
+      <label>
+        Density
+        <select value={densityId} onChange={(event) => setDensity(event.target.value)}>
+          {availableDensities.map((id) => <option key={id} value={id}>{id}</option>)}
+        </select>
+      </label>
+      <button onClick={() => setColorMode(resolvedColorMode === "dark" ? "light" : "dark")}>
+        Switch to {resolvedColorMode === "dark" ? "light" : "dark"} mode
+      </button>
+      <p>Current color mode setting: {colorMode}</p>
+    </section>
+  );
+}
+```
+
+## Theme CSS variables
+
+Each theme provides light and dark values for these palette variables:
+
+| Variable | Purpose |
+| --- | --- |
+| `--primary`, `--primary-foreground` | Primary surface or action and its text |
+| `--secondary`, `--secondary-foreground` | Secondary surface and its text |
+| `--background`, `--foreground` | Main page surface and text |
+| `--muted`, `--muted-foreground` | Subdued surface and text |
+| `--accent`, `--accent-foreground` | Accent surface and its text |
+| `--destructive`, `--destructive-foreground` | Destructive state and its text |
+| `--border`, `--input`, `--ring` | Borders, form control outlines, and focus rings |
+
+Themes set color values. Styles set radius and elevation tokens; density sets
+the shared spacing scale.

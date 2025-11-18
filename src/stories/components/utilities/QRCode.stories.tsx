@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react";
-import { QRCode } from "@/components/utilities";
+import { GradientScan, QRCode } from "@/components/utilities";
 
 const meta = {
   title: "Utilities/QRCode",
@@ -13,3 +13,11 @@ type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {};
 export const Large: Story = { args: { size: "lg" } };
+export const ScanningOverlay: Story = {
+  render: (args) => (
+    <div className="relative w-max">
+      <QRCode {...args} />
+      <GradientScan />
+    </div>
+  ),
+};

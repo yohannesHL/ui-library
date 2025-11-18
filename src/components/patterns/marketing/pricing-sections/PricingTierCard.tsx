@@ -1,5 +1,5 @@
 import { BadgeGroup } from "@/components/feedback/badge/BadgeGroup";
-import { Badge } from "@/components/feedback/Badge";
+import { Badge } from "@/components/feedback";
 import { Button } from "@/components/action/Button";
 import { FeaturedIcon } from "@/components/icons/FeaturedIcon";
 import { cx } from "@/utils/cx";

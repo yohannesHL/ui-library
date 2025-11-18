@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react";
 import { ProgressBarCircle, ProgressBarHalfCircle } from "@/components/feedback";
 
 const meta = {
-  title: "Feedback/Progress",
+  title: "Feedback/ProgressBarCircle",
   component: ProgressBarCircle,
   tags: ["autodocs"],
   args: { value: 68, size: "md", label: "Storage" },

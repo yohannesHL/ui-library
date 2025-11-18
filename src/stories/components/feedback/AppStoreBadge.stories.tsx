@@ -1,8 +1,8 @@
 import type { Meta, StoryObj } from "@storybook/react";
-import { AppStoreBadge } from "@/components/action";
+import { AppStoreBadge } from "@/components/feedback";
 
 const meta = {
-  title: "Action/AppStoreBadge",
+  title: "Feedback/AppStoreBadge",
   component: AppStoreBadge,
   tags: ["autodocs"],
   args: { variant: "apple", size: "md", href: "#" },

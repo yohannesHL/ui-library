@@ -2,18 +2,16 @@ import { Meta } from "@storybook/addon-docs/blocks";
 
 <Meta title="Documentation/Getting Started" />
 
-# UI Library
+# Getting started
 
-Browse components by their role in the sidebar: actions, display, inputs,
-layout, feedback, navigation, utilities, icons, and complete patterns.
-
-Each component page includes a live example and controls for the props that can
-be changed. Use the toolbar at the top of the preview to compare color themes,
-visual styles, and spacing densities across the whole library.
+Browse components by role in the sidebar: actions, display, inputs, layout,
+feedback, navigation, utilities, icons, and complete patterns. Each component
+page includes its public API, a live example, and its variants. Use the toolbar
+to compare themes, visual styles, and spacing densities.
 
 ## Use a component
 
-Import components from the library's public entry point and include its global
+Import components from the public package entry point and include the global
 styles once in your application:
 
 ```tsx
@@ -29,6 +27,6 @@ export function App() {
 }
 ```
 
-The generated component stories stay in sync with component prop types. When a
-component needs a richer example, its handwritten story can demonstrate the
-same public API with realistic content and child composition.
+The provider is optional if your application manages the theme variables and
+color mode itself. See [Styles and density](?path=/docs/documentation-styles-and-density--docs)
+for configuration options and custom presets.

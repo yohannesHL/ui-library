@@ -3,8 +3,13 @@ export type { RatingBadgeProps } from "./rating/RatingBadge";
 export { RatingStar, RatingStars, StarIcon } from "./rating/RatingStar";
 export type { RatingStarProps, RatingStarsProps } from "./rating/RatingStar";
 
-export { Badge } from "./Badge";
-export type { BadgeProps } from "./Badge";
+export { AppStoreBadge } from "./badge/AppStoreBadge";
+export type {
+  AppStoreBadgeProps,
+  AppStoreBadgeVariant,
+} from "./badge/AppStoreBadge";
+export { Badge } from "./badge/Badge";
+export type { BadgeProps } from "./badge/Badge";
 export { BadgeGroup } from "./badge/BadgeGroup";
 export type { BadgeGroupProps } from "./badge/BadgeGroup";
 export {

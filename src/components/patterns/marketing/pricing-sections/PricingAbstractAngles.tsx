@@ -1,4 +1,4 @@
-import { Badge } from "@/components/feedback/Badge";
+import { Badge } from "@/components/feedback";
 import { Toggle } from "@/components/input/Toggle";
 import { BackgroundStripes } from "@/components/patterns/marketing/header-section/BackgroundStripes";
 import { PricingTierCardIcon } from "@/components/patterns/marketing/pricing-sections/PricingTierCard";
