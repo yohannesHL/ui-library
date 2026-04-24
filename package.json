@@ -10,13 +10,15 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.mjs",
       "require": "./dist/index.js"
-    }
+    },
+    "./styles/globals.css": "./dist/styles/globals.css",
+    "./styles/theme.css": "./dist/styles/theme.css"
   },
   "bin": {
     "ui-library-init": "./dist/cli/init.js"
   },
   "scripts": {
-    "build": "tsup",
+    "build": "tsup && node -e \"require('fs').cpSync('src/styles', 'dist/styles', {recursive: true})\"",
     "dev": "tsup --watch",
     "typecheck": "tsc --noEmit"
   },
