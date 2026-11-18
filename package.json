@@ -2,6 +2,14 @@
   "name": "@yohanneshl/ui-library",
   "version": "0.1.0",
   "description": "A general UI library based on UntitledUI components",
+  "keywords": [
+    "react",
+    "components",
+    "design-system",
+    "ui",
+    "tailwindcss"
+  ],
+  "author": "Yohannes Libanos",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
@@ -15,24 +23,29 @@
     "./styles/theme.css": "./dist/styles/theme.css"
   },
   "bin": {
-    "ui-library-init": "./dist/cli/init.js"
+    "ui-library-init": "dist/cli/init.js"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/yohanneshl/ui-library.git"
   },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/yohanneshl/ui-library/issues"
   },
   "homepage": "https://github.com/yohanneshl/ui-library#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
   "scripts": {
     "build": "tsup && node -e \"require('fs').cpSync('src/styles', 'dist/styles', {recursive: true})\"",
     "dev": "tsup --watch",
     "typecheck": "tsc --noEmit",
-    "storybook": "storybook dev -p 6006"
+    "storybook": "storybook dev -p 6006",
+    "prepublishOnly": "npm run typecheck && npm run build"
   },
   "peerDependencies": {
     "react": ">=18",
@@ -44,17 +57,17 @@
     "@react-stately/utils": "^3.12.0",
     "@tailwindcss/typography": "^0.5.4",
     "@untitledui/icons": "^0.0.22",
-    "clsx": "latest",
+    "clsx": "^2.1.1",
     "input-otp": "^1.4.2",
     "motion": "^12.38.0",
-    "prompts": "latest",
+    "prompts": "^2.4.2",
     "qr-code-styling": "^1.9.2",
     "react-aria": "^3.48.0",
     "react-aria-components": "^1.17.0",
     "react-hook-form": "^7.73.1",
     "react-image-crop": "^11.0.10",
     "tailwind-merge": "^3.5.0",
-    "tailwindcss-animate": "latest",
+    "tailwindcss-animate": "^1.0.7",
     "tailwindcss-react-aria-components": "^1.2.0"
   },
   "devDependencies": {
@@ -87,6 +100,7 @@
   "files": [
     "dist",
     "tailwind.config.ts",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ]
 }

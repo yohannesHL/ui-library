@@ -1,8 +1,8 @@
 import * as react_jsx_runtime from 'react/jsx-runtime';
 import * as React$1 from 'react';
-import React__default, { DetailedHTMLProps, ButtonHTMLAttributes, ReactNode, FC, AnchorHTMLAttributes, RefAttributes, PropsWithChildren, ImgHTMLAttributes, SVGProps, HTMLAttributes, Ref, ComponentPropsWithoutRef, ComponentType, SelectHTMLAttributes, MouseEventHandler, ComponentPropsWithRef } from 'react';
+import React__default, { DetailedHTMLProps, ButtonHTMLAttributes, ReactNode, FC, AnchorHTMLAttributes, RefAttributes, PropsWithChildren, ImgHTMLAttributes, HTMLAttributes, SVGProps, Ref, ComponentPropsWithoutRef, ComponentType, SelectHTMLAttributes, MouseEventHandler, ComponentPropsWithRef } from 'react';
 import * as react_aria_components from 'react-aria-components';
-import { ButtonProps as ButtonProps$1, LinkProps as LinkProps$1, ToggleButtonProps, ToggleButtonGroupProps, TagGroupProps as TagGroupProps$1, TagProps as TagProps$1, CheckboxProps as CheckboxProps$1, Form, TextProps, TextFieldProps as TextFieldProps$2, InputProps as InputProps$1, LabelProps as LabelProps$1, RadioProps, RadioGroupProps as RadioGroupProps$1, SliderProps as SliderProps$1, ComboBoxProps as ComboBoxProps$1, ListBoxProps, ListBoxItemProps, SelectProps as SelectProps$1, Selection, Key, TextAreaProps, SwitchProps, DialogTriggerProps, MenuProps, MenuTrigger, SeparatorProps, MenuItemProps, PopoverProps as PopoverProps$1, TooltipTriggerComponentProps, TooltipProps as TooltipProps$1 } from 'react-aria-components';
+import { ButtonProps as ButtonProps$2, LinkProps as LinkProps$2, ToggleButtonProps, ToggleButtonGroupProps, TagGroupProps as TagGroupProps$1, TagListProps, TagProps as TagProps$1, CheckboxProps as CheckboxProps$1, Form, TextProps, TextFieldProps as TextFieldProps$1, InputProps as InputProps$1, LabelProps as LabelProps$1, RadioProps, RadioGroupProps as RadioGroupProps$1, SliderProps as SliderProps$1, ComboBoxProps as ComboBoxProps$1, ListBoxProps, ListBoxItemProps, SelectProps as SelectProps$1, Selection, Key, TextAreaProps as TextAreaProps$1, SwitchProps, DialogTriggerProps, MenuProps, MenuTrigger, SeparatorProps, MenuItemProps, PopoverProps as PopoverProps$1, TooltipTriggerComponentProps, TooltipProps as TooltipProps$1 } from 'react-aria-components';
 import { FieldValues, FieldPath, UseControllerReturn, UseFormReturn, Control } from 'react-hook-form';
 import { ListData } from 'react-stately';
 import { Options } from 'qr-code-styling';
@@ -70,7 +70,7 @@ declare const styles$3: {
 /**
  * Common props shared between button and anchor variants
  */
-interface CommonProps$1 {
+interface CommonProps$2 {
     /** Button text when a children composition is not needed. */
     label?: ReactNode;
     /** Disables the button and shows a disabled state */
@@ -97,22 +97,79 @@ interface CommonProps$1 {
 /**
  * Props for the button variant (non-link)
  */
-interface ButtonProps extends CommonProps$1, DetailedHTMLProps<Omit<ButtonHTMLAttributes<HTMLButtonElement>, "color" | "slot">, HTMLButtonElement> {
+interface ButtonProps$1 extends CommonProps$2, DetailedHTMLProps<Omit<ButtonHTMLAttributes<HTMLButtonElement>, "color" | "slot">, HTMLButtonElement> {
     /** Slot name for react-aria component */
-    slot?: ButtonProps$1["slot"];
+    slot?: ButtonProps$2["slot"];
 }
 /**
  * Props for the link variant (anchor tag)
  */
-interface LinkProps extends CommonProps$1, DetailedHTMLProps<Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "color">, HTMLAnchorElement> {
+interface LinkProps$1 extends CommonProps$2, DetailedHTMLProps<Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "color">, HTMLAnchorElement> {
     /** Options for the configured client side router. */
-    routerOptions?: LinkProps$1["routerOptions"];
+    routerOptions?: LinkProps$2["routerOptions"];
 }
 /** Union type of button and link props */
-type Props$m = ButtonProps | LinkProps;
+type Props$m = ButtonProps$1 | LinkProps$1;
 declare const Button: ({ size, color, children, label, className, noTextPadding, iconLeading: IconLeading, iconTrailing: IconTrailing, isDisabled: disabled, isLoading: loading, showTextWhileLoading, ...otherProps }: Props$m) => react_jsx_runtime.JSX.Element;
 
 declare const styles$2: {
+    common: {
+        root: string;
+        icon: string;
+    };
+    sizes: {
+        md: {
+            root: string;
+            icon: string;
+        };
+        lg: {
+            root: string;
+            icon: string;
+        };
+    };
+    colors: {
+        gray: {
+            root: string;
+            icon: string;
+        };
+        black: {
+            root: string;
+            icon: string;
+        };
+        facebook: {
+            root: string;
+            icon: string;
+        };
+        dribble: {
+            root: string;
+            icon: string;
+        };
+    };
+};
+interface CommonProps$1 {
+    social: "google" | "facebook" | "apple" | "twitter" | "figma" | "dribble";
+    disabled?: boolean;
+    theme?: "brand" | "color" | "gray";
+    size?: keyof typeof styles$2.sizes;
+}
+interface ButtonProps extends CommonProps$1, DetailedHTMLProps<Omit<ButtonHTMLAttributes<HTMLButtonElement>, "color" | "slot">, HTMLButtonElement> {
+    slot?: ButtonProps$2["slot"];
+}
+interface LinkProps extends CommonProps$1, DetailedHTMLProps<Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "color">, HTMLAnchorElement> {
+    /** Options for the configured client side router. */
+    routerOptions?: LinkProps$2["routerOptions"];
+}
+type SocialButtonProps = ButtonProps | LinkProps;
+declare const SocialButton: ({ size, theme, social, className, children, disabled, ...otherProps }: SocialButtonProps) => react_jsx_runtime.JSX.Element;
+
+interface CloseButtonProps extends ButtonProps$2 {
+    theme?: "light" | "dark";
+    size?: "xs" | "sm" | "md" | "lg";
+    label?: string;
+}
+declare const CloseButton: ({ label, className, size, theme, ...otherProps }: CloseButtonProps) => react_jsx_runtime.JSX.Element;
+
+declare const styles$1: {
     common: {
         root: string;
         icon: string;
@@ -132,7 +189,7 @@ declare const styles$2: {
         };
     };
 };
-type ButtonSize = keyof typeof styles$2.sizes;
+type ButtonSize = keyof typeof styles$1.sizes;
 interface ButtonGroupItemProps extends ToggleButtonProps, RefAttributes<HTMLButtonElement> {
     label?: ReactNode;
     iconLeading?: FC<{
@@ -164,22 +221,6 @@ interface ButtonGroupProps extends Omit<ToggleButtonGroupProps, "orientation" | 
     children?: ReactNode | ((item: ButtonGroupOption) => ReactNode);
 }
 declare const ButtonGroup: ({ children, items, size, className, ...otherProps }: ButtonGroupProps) => react_jsx_runtime.JSX.Element;
-
-declare const GooglePlayButton: ({ size, ...props }: AnchorHTMLAttributes<HTMLAnchorElement> & {
-    size?: "md" | "lg";
-}) => react_jsx_runtime.JSX.Element;
-declare const GooglePlayWhiteButton: ({ size, ...props }: AnchorHTMLAttributes<HTMLAnchorElement> & {
-    size?: "md" | "lg";
-}) => react_jsx_runtime.JSX.Element;
-declare const AppStoreButton: ({ size, ...props }: AnchorHTMLAttributes<HTMLAnchorElement> & {
-    size?: "md" | "lg";
-}) => react_jsx_runtime.JSX.Element;
-declare const GalaxyStoreButton: ({ size, ...props }: AnchorHTMLAttributes<HTMLAnchorElement> & {
-    size?: "md" | "lg";
-}) => react_jsx_runtime.JSX.Element;
-declare const AppGalleryButton: ({ size, ...props }: AnchorHTMLAttributes<HTMLAnchorElement> & {
-    size?: "md" | "lg";
-}) => react_jsx_runtime.JSX.Element;
 
 interface AvatarProps {
     size?: "xs" | "sm" | "md" | "lg" | "xl" | "2xl";
@@ -275,12 +316,31 @@ interface TagGroupProps extends Omit<TagGroupProps$1, "children">, RefAttributes
     children?: ReactNode | ((item: TagItem) => ReactNode);
 }
 declare const TagGroup: ({ label, selectionMode, size, items, children, ...otherProps }: TagGroupProps) => react_jsx_runtime.JSX.Element;
-declare const TagList: <T extends object>(props: react_aria_components.TagListProps<T> & React.RefAttributes<HTMLDivElement>) => React.ReactElement<unknown, string | React.JSXElementConstructor<any>> | null;
+declare const TagList: <T extends object>({ className, ...otherProps }: TagListProps<T>) => react_jsx_runtime.JSX.Element;
 interface TagProps extends TagProps$1, RefAttributes<object>, Omit<TagItem, "id" | "label"> {
     /** Tag content in the prop-driven form. */
     label?: ReactNode;
 }
 declare const Tag: ({ id, avatarSrc, avatarContrastBorder, dot, dotClassName, isDisabled, count, className, label, children, onClose, }: PropsWithChildren<TagProps>) => react_jsx_runtime.JSX.Element;
+
+interface IllustrationProps$1 extends HTMLAttributes<HTMLDivElement> {
+    size?: "sm" | "md" | "lg";
+    svgClassName?: string;
+    childrenClassName?: string;
+}
+
+declare const illustrations: {
+    box: ({ size, ...otherProps }: IllustrationProps$1) => react_jsx_runtime.JSX.Element;
+    cloud: ({ size, ...otherProps }: IllustrationProps$1) => react_jsx_runtime.JSX.Element;
+    documents: ({ size, ...otherProps }: IllustrationProps$1) => react_jsx_runtime.JSX.Element;
+    "credit-card": ({ size, ...otherProps }: IllustrationProps$1) => react_jsx_runtime.JSX.Element;
+};
+type IllustrationName = keyof typeof illustrations;
+interface IllustrationProps extends IllustrationProps$1 {
+    /** Name of the illustration to render. */
+    name: IllustrationName;
+}
+declare const Illustration: ({ name, ...props }: IllustrationProps) => react_jsx_runtime.JSX.Element;
 
 interface IPhoneMockupProps extends SVGProps<SVGSVGElement> {
     /**
@@ -318,14 +378,6 @@ interface CreditCardProps {
     width?: number;
 }
 declare const CreditCard: ({ company, cardNumber, cardHolder, cardExpiration, type, className, width, }: CreditCardProps) => react_jsx_runtime.JSX.Element;
-
-interface IllustrationProps extends HTMLAttributes<HTMLDivElement> {
-    size?: "sm" | "md" | "lg";
-    svgClassName?: string;
-    childrenClassName?: string;
-}
-
-declare const CreditCardIllustration: ({ size, ...otherProps }: IllustrationProps) => react_jsx_runtime.JSX.Element;
 
 /**
  * Rounded play icon with blurred background and a filled triangle in the middle.
@@ -460,9 +512,9 @@ interface InputBaseProps extends Omit<InputProps$1, "size"> {
 }
 interface TextFieldContextProps extends Partial<Pick<InputBaseProps, "size" | "wrapperClassName" | "inputClassName" | "iconClassName" | "tooltipClassName">> {
 }
-interface TextFieldProps$1 extends TextFieldProps$2, TextFieldContextProps {
+interface TextFieldProps extends TextFieldProps$1, TextFieldContextProps {
 }
-interface InputProps extends TextFieldProps$2, Pick<InputBaseProps, "ref" | "placeholder" | "icon" | "shortcut" | "tooltip" | "groupRef" | "size" | "wrapperClassName" | "inputClassName" | "iconClassName" | "tooltipClassName"> {
+interface InputProps extends TextFieldProps$1, Pick<InputBaseProps, "ref" | "placeholder" | "icon" | "shortcut" | "tooltip" | "groupRef" | "size" | "wrapperClassName" | "inputClassName" | "iconClassName" | "tooltipClassName"> {
     /** Label text for the input */
     label?: string;
     /** Helper text displayed below the input */
@@ -484,7 +536,7 @@ interface InputPrefixProps extends HTMLAttributes<HTMLDivElement> {
     text?: ReactNode;
 }
 declare const InputPrefix: ({ children, text, ...props }: InputPrefixProps) => react_jsx_runtime.JSX.Element;
-interface InputGroupProps extends TextFieldProps$1 {
+interface InputGroupProps extends TextFieldProps {
     /** A prefix text that is displayed in the same box as the input.*/
     prefix?: string;
     /** A leading addon that is displayed with visual separation from the input. */
@@ -563,13 +615,13 @@ interface RadioGroupProps extends RadioGroupContextType, Omit<RadioGroupProps$1,
 }
 declare const RadioGroup: ({ children, options, className, size, ...props }: RadioGroupProps) => react_jsx_runtime.JSX.Element;
 
-declare const styles$1: {
+declare const styles: {
     default: string;
     bottom: string;
     "top-floating": string;
 };
 interface SliderProps extends SliderProps$1 {
-    labelPosition?: keyof typeof styles$1;
+    labelPosition?: keyof typeof styles;
     labelFormatter?: (value: number) => string;
 }
 declare const Slider: ({ labelPosition, minValue, maxValue, labelFormatter, formatOptions, ...rest }: SliderProps) => react_jsx_runtime.JSX.Element;
@@ -784,7 +836,7 @@ declare const TagSelect: typeof TagSelectBase & {
     Item: typeof SelectItem;
 };
 
-interface TextAreaBaseProps extends TextAreaProps {
+interface TextAreaBaseProps extends TextAreaProps$1 {
     ref?: Ref<HTMLTextAreaElement>;
     size?: "sm" | "md";
 }
@@ -792,7 +844,7 @@ declare const TextAreaBase: {
     ({ className, size, ...props }: TextAreaBaseProps): react_jsx_runtime.JSX.Element;
     displayName: string;
 };
-interface TextFieldProps extends TextFieldProps$2 {
+interface TextAreaProps extends TextFieldProps$1 {
     /** Label text for the textarea */
     label?: string;
     /** Helper text displayed below the textarea */
@@ -817,7 +869,7 @@ interface TextFieldProps extends TextFieldProps$2 {
     cols?: number;
 }
 declare const TextArea: {
-    ({ label, hint, tooltip, textAreaRef, hideRequiredIndicator, textAreaClassName, placeholder, className, rows, cols, size, ...props }: TextFieldProps): react_jsx_runtime.JSX.Element;
+    ({ label, hint, tooltip, textAreaRef, hideRequiredIndicator, textAreaClassName, placeholder, className, rows, cols, size, ...props }: TextAreaProps): react_jsx_runtime.JSX.Element;
     displayName: string;
 };
 
@@ -886,7 +938,7 @@ declare namespace Card {
 interface DialogAction {
     label: ReactNode;
     onPress?: () => void;
-    color?: ButtonProps["color"];
+    color?: ButtonProps$1["color"];
     isDisabled?: boolean;
     /** Keep the dialog open after this action runs. Defaults to false. */
     closeOnPress?: boolean;
@@ -962,28 +1014,15 @@ interface RatingStarsProps extends HTMLAttributes<HTMLDivElement> {
 }
 declare const RatingStars: ({ rating, stars, starClassName, ...props }: RatingStarsProps) => react_jsx_runtime.JSX.Element;
 
-type Size = "md" | "lg";
-type Color = "brand" | "warning" | "error" | "gray" | "success";
-type Theme$1 = "light" | "modern";
-type Align = "leading" | "trailing";
-interface BadgeGroupProps {
-    /** Main badge text in the prop-driven form. */
-    label?: ReactNode;
-    children?: string | ReactNode;
-    addonText: string;
-    size?: Size;
-    color: Color;
-    theme?: Theme$1;
-    /**
-     * Alignment of the badge addon element.
-     */
-    align?: Align;
-    iconTrailing?: FC<{
-        className?: string;
-    }> | ReactNode;
-    className?: string;
+type AppStoreBadgeVariant = "apple" | "google";
+interface AppStoreBadgeProps extends AnchorHTMLAttributes<HTMLAnchorElement> {
+    /** App marketplace displayed in the badge. */
+    variant?: AppStoreBadgeVariant;
+    /** Badge size. */
+    size?: "md" | "lg";
 }
-declare const BadgeGroup: ({ children, label, addonText, size, color, theme, align, className, iconTrailing: IconTrailing, }: BadgeGroupProps) => react_jsx_runtime.JSX.Element;
+/** A marketplace badge for the Apple App Store or Google Play. */
+declare const AppStoreBadge: ({ variant, size, ...props }: AppStoreBadgeProps) => react_jsx_runtime.JSX.Element;
 
 declare const withPillTypes: {
     "pill-color": {
@@ -1113,6 +1152,29 @@ interface BadgeIconProps<T extends BadgeTypes> {
 }
 declare const BadgeIcon: <T extends BadgeTypes>(props: BadgeIconProps<T>) => react_jsx_runtime.JSX.Element;
 
+type Size = "md" | "lg";
+type Color = "brand" | "warning" | "error" | "gray" | "success";
+type Theme$1 = "light" | "modern";
+type Align = "leading" | "trailing";
+interface BadgeGroupProps {
+    /** Main badge text in the prop-driven form. */
+    label?: ReactNode;
+    children?: string | ReactNode;
+    addonText: string;
+    size?: Size;
+    color: Color;
+    theme?: Theme$1;
+    /**
+     * Alignment of the badge addon element.
+     */
+    align?: Align;
+    iconTrailing?: FC<{
+        className?: string;
+    }> | ReactNode;
+    className?: string;
+}
+declare const BadgeGroup: ({ children, label, addonText, size, color, theme, align, className, iconTrailing: IconTrailing, }: BadgeGroupProps) => react_jsx_runtime.JSX.Element;
+
 interface ProgressBarProps {
     value: number;
     min?: number;
@@ -1170,7 +1232,7 @@ declare const Dropdown: {
     SectionHeader: (props: react_aria_components.HeaderProps & React.RefAttributes<HTMLElement>) => React.ReactElement<unknown, string | React.JSXElementConstructor<any>> | null;
     Item: ({ label, children, addon, icon: Icon, avatarUrl, unstyled, selectionIndicator, ...props }: DropdownItemProps) => react_jsx_runtime.JSX.Element;
     Separator: (props: SeparatorProps) => react_jsx_runtime.JSX.Element;
-    DotsButton: (props: ButtonProps$1 & RefAttributes<HTMLButtonElement>) => react_jsx_runtime.JSX.Element;
+    DotsButton: (props: ButtonProps$2 & RefAttributes<HTMLButtonElement>) => react_jsx_runtime.JSX.Element;
 };
 
 interface ThemeColors {
@@ -1304,7 +1366,7 @@ interface TooltipProps extends TooltipTriggerComponentProps, Omit<TooltipProps$1
     delay?: number;
 }
 declare const Tooltip: ({ title, description, children, arrow, delay, closeDelay, trigger, isDisabled, isOpen, defaultOpen, offset, crossOffset, placement, onOpenChange, ...tooltipProps }: TooltipProps) => react_jsx_runtime.JSX.Element;
-interface TooltipTriggerProps extends ButtonProps$1 {
+interface TooltipTriggerProps extends ButtonProps$2 {
 }
 declare const TooltipTrigger: ({ children, className, ...buttonProps }: TooltipTriggerProps) => react_jsx_runtime.JSX.Element;
 
@@ -1341,44 +1403,40 @@ interface ImgProps extends ComponentPropsWithRef<"img"> {
 }
 declare const Img: (props: ImgProps) => react_jsx_runtime.JSX.Element;
 
-declare const Dot: ({ size, ...props }: HTMLAttributes<HTMLOrSVGElement> & {
-    size?: "sm" | "md";
+declare const GoogleLogo: ({ colorful, ...props }: SVGProps<SVGSVGElement> & {
+    colorful?: boolean;
 }) => react_jsx_runtime.JSX.Element;
+declare const FigmaLogo: ({ colorful, ...props }: SVGProps<SVGSVGElement> & {
+    colorful?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+declare const FigmaLogoOutlined: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+declare const DribbleLogo: ({ colorful, ...props }: SVGProps<SVGSVGElement> & {
+    colorful?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+declare const FacebookLogo: ({ colorful, ...props }: SVGProps<SVGSVGElement> & {
+    colorful?: boolean;
+}) => react_jsx_runtime.JSX.Element;
+declare const AppleLogo: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
+declare const TwitterLogo: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
 
-interface FeaturedIconProps {
-    ref?: Ref<HTMLDivElement>;
-    children?: ReactNode;
-    className?: string;
-    icon?: FC<{
-        className?: string;
-    }> | ReactNode;
-    /** Additional ornament in the prop-driven form. */
-    decoration?: ReactNode;
-    size?: "sm" | "md" | "lg" | "xl";
-    color: "brand" | "gray" | "success" | "warning" | "error";
-    theme?: "light" | "gradient" | "dark" | "outline" | "modern" | "modern-neue";
+declare const logos_AppleLogo: typeof AppleLogo;
+declare const logos_DribbleLogo: typeof DribbleLogo;
+declare const logos_FacebookLogo: typeof FacebookLogo;
+declare const logos_FigmaLogo: typeof FigmaLogo;
+declare const logos_FigmaLogoOutlined: typeof FigmaLogoOutlined;
+declare const logos_GoogleLogo: typeof GoogleLogo;
+declare const logos_TwitterLogo: typeof TwitterLogo;
+declare namespace logos {
+  export {
+    logos_AppleLogo as AppleLogo,
+    logos_DribbleLogo as DribbleLogo,
+    logos_FacebookLogo as FacebookLogo,
+    logos_FigmaLogo as FigmaLogo,
+    logos_FigmaLogoOutlined as FigmaLogoOutlined,
+    logos_GoogleLogo as GoogleLogo,
+    logos_TwitterLogo as TwitterLogo,
+  };
 }
-declare const FeaturedIcon: (props: FeaturedIconProps) => react_jsx_runtime.JSX.Element;
-
-declare const styles: {
-    brand: {
-        back: string;
-        front: string;
-    };
-    gray: {
-        back: string;
-        front: string;
-    };
-};
-interface FolderProps extends SVGProps<SVGSVGElement> {
-    color: keyof typeof styles;
-    type?: "open" | "closed";
-}
-declare const FolderIcon: ({ type, ...props }: FolderProps) => react_jsx_runtime.JSX.Element;
-
-declare const UntitledLogo: (props: HTMLAttributes<HTMLOrSVGElement>) => react_jsx_runtime.JSX.Element;
-
-declare const UntitledLogoMinimal: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
 
 declare const BoltIcon: ({ grayscale, ...props }: SVGProps<SVGSVGElement> & {
     grayscale?: boolean;
@@ -1443,6 +1501,43 @@ declare const V0Icon: ({ grayscale, ...props }: SVGProps<SVGSVGElement> & {
 declare const ViteIcon: ({ grayscale, ...props }: SVGProps<SVGSVGElement> & {
     grayscale?: boolean;
 }) => react_jsx_runtime.JSX.Element;
+
+declare const integrationIcons_BoltIcon: typeof BoltIcon;
+declare const integrationIcons_ChatGPTIcon: typeof ChatGPTIcon;
+declare const integrationIcons_ClaudeIcon: typeof ClaudeIcon;
+declare const integrationIcons_CursorIcon: typeof CursorIcon;
+declare const integrationIcons_FigmaIcon: typeof FigmaIcon;
+declare const integrationIcons_GeminiIcon: typeof GeminiIcon;
+declare const integrationIcons_GitHubIcon: typeof GitHubIcon;
+declare const integrationIcons_GrokIcon: typeof GrokIcon;
+declare const integrationIcons_LovableIcon: typeof LovableIcon;
+declare const integrationIcons_NextjsIcon: typeof NextjsIcon;
+declare const integrationIcons_PerplexityIcon: typeof PerplexityIcon;
+declare const integrationIcons_ReactIcon: typeof ReactIcon;
+declare const integrationIcons_ReplitIcon: typeof ReplitIcon;
+declare const integrationIcons_TailwindCSSIcon: typeof TailwindCSSIcon;
+declare const integrationIcons_V0Icon: typeof V0Icon;
+declare const integrationIcons_ViteIcon: typeof ViteIcon;
+declare namespace integrationIcons {
+  export {
+    integrationIcons_BoltIcon as BoltIcon,
+    integrationIcons_ChatGPTIcon as ChatGPTIcon,
+    integrationIcons_ClaudeIcon as ClaudeIcon,
+    integrationIcons_CursorIcon as CursorIcon,
+    integrationIcons_FigmaIcon as FigmaIcon,
+    integrationIcons_GeminiIcon as GeminiIcon,
+    integrationIcons_GitHubIcon as GitHubIcon,
+    integrationIcons_GrokIcon as GrokIcon,
+    integrationIcons_LovableIcon as LovableIcon,
+    integrationIcons_NextjsIcon as NextjsIcon,
+    integrationIcons_PerplexityIcon as PerplexityIcon,
+    integrationIcons_ReactIcon as ReactIcon,
+    integrationIcons_ReplitIcon as ReplitIcon,
+    integrationIcons_TailwindCSSIcon as TailwindCSSIcon,
+    integrationIcons_V0Icon as V0Icon,
+    integrationIcons_ViteIcon as ViteIcon,
+  };
+}
 
 declare const AffirmIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
 
@@ -1556,6 +1651,123 @@ declare const ZelleIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.J
 
 declare const ZipPayIcon: (props: SVGProps<SVGSVGElement>) => react_jsx_runtime.JSX.Element;
 
+declare const paymentIcons_AffirmIcon: typeof AffirmIcon;
+declare const paymentIcons_AfterpayIcon: typeof AfterpayIcon;
+declare const paymentIcons_AlipayIcon: typeof AlipayIcon;
+declare const paymentIcons_AmazonIcon: typeof AmazonIcon;
+declare const paymentIcons_AmexIcon: typeof AmexIcon;
+declare const paymentIcons_ApplePayIcon: typeof ApplePayIcon;
+declare const paymentIcons_AydenIcon: typeof AydenIcon;
+declare const paymentIcons_BancontactIcon: typeof BancontactIcon;
+declare const paymentIcons_BinancePayIcon: typeof BinancePayIcon;
+declare const paymentIcons_BitcoinCashIcon: typeof BitcoinCashIcon;
+declare const paymentIcons_BitcoinIcon: typeof BitcoinIcon;
+declare const paymentIcons_BitpayIcon: typeof BitpayIcon;
+declare const paymentIcons_BraintreeIcon: typeof BraintreeIcon;
+declare const paymentIcons_CashAppPayIcon: typeof CashAppPayIcon;
+declare const paymentIcons_CitadeleIcon: typeof CitadeleIcon;
+declare const paymentIcons_CoinbaseIcon: typeof CoinbaseIcon;
+declare const paymentIcons_DinersClubIcon: typeof DinersClubIcon;
+declare const paymentIcons_DiscoverIcon: typeof DiscoverIcon;
+declare const paymentIcons_EloIcon: typeof EloIcon;
+declare const paymentIcons_EtheriumIcon: typeof EtheriumIcon;
+declare const paymentIcons_ForbrugsforeningenIcon: typeof ForbrugsforeningenIcon;
+declare const paymentIcons_GiropayIcon: typeof GiropayIcon;
+declare const paymentIcons_GooglePayIcon: typeof GooglePayIcon;
+declare const paymentIcons_IdealIcon: typeof IdealIcon;
+declare const paymentIcons_InteracIcon: typeof InteracIcon;
+declare const paymentIcons_JCBIcon: typeof JCBIcon;
+declare const paymentIcons_KlarnaIcon: typeof KlarnaIcon;
+declare const paymentIcons_LightcoinIcon: typeof LightcoinIcon;
+declare const paymentIcons_MaestroIcon: typeof MaestroIcon;
+declare const paymentIcons_MastercardIcon: typeof MastercardIcon;
+declare const paymentIcons_PayPalIcon: typeof PayPalIcon;
+declare const paymentIcons_PayoneerIcon: typeof PayoneerIcon;
+declare const paymentIcons_PaysafeIcon: typeof PaysafeIcon;
+declare const paymentIcons_QiwiIcon: typeof QiwiIcon;
+declare const paymentIcons_RazorpayIcon: typeof RazorpayIcon;
+declare const paymentIcons_RevolutIcon: typeof RevolutIcon;
+declare const paymentIcons_RuPayIcon: typeof RuPayIcon;
+declare const paymentIcons_SEPAIcon: typeof SEPAIcon;
+declare const paymentIcons_SamsungPayIcon: typeof SamsungPayIcon;
+declare const paymentIcons_ShopPayIcon: typeof ShopPayIcon;
+declare const paymentIcons_ShopeePayIcon: typeof ShopeePayIcon;
+declare const paymentIcons_SkrillIcon: typeof SkrillIcon;
+declare const paymentIcons_SofortIcon: typeof SofortIcon;
+declare const paymentIcons_StripeIcon: typeof StripeIcon;
+declare const paymentIcons_UPIIcon: typeof UPIIcon;
+declare const paymentIcons_UnionPayIcon: typeof UnionPayIcon;
+declare const paymentIcons_VenmoIcon: typeof VenmoIcon;
+declare const paymentIcons_VerifoneIcon: typeof VerifoneIcon;
+declare const paymentIcons_VisaIcon: typeof VisaIcon;
+declare const paymentIcons_WeChatIcon: typeof WeChatIcon;
+declare const paymentIcons_WeChatPayIcon: typeof WeChatPayIcon;
+declare const paymentIcons_WebmoneyIcon: typeof WebmoneyIcon;
+declare const paymentIcons_WiseIcon: typeof WiseIcon;
+declare const paymentIcons_YandexIcon: typeof YandexIcon;
+declare const paymentIcons_ZelleIcon: typeof ZelleIcon;
+declare const paymentIcons_ZipPayIcon: typeof ZipPayIcon;
+declare namespace paymentIcons {
+  export {
+    paymentIcons_AffirmIcon as AffirmIcon,
+    paymentIcons_AfterpayIcon as AfterpayIcon,
+    paymentIcons_AlipayIcon as AlipayIcon,
+    paymentIcons_AmazonIcon as AmazonIcon,
+    paymentIcons_AmexIcon as AmexIcon,
+    paymentIcons_ApplePayIcon as ApplePayIcon,
+    paymentIcons_AydenIcon as AydenIcon,
+    paymentIcons_BancontactIcon as BancontactIcon,
+    paymentIcons_BinancePayIcon as BinancePayIcon,
+    paymentIcons_BitcoinCashIcon as BitcoinCashIcon,
+    paymentIcons_BitcoinIcon as BitcoinIcon,
+    paymentIcons_BitpayIcon as BitpayIcon,
+    paymentIcons_BraintreeIcon as BraintreeIcon,
+    paymentIcons_CashAppPayIcon as CashAppPayIcon,
+    paymentIcons_CitadeleIcon as CitadeleIcon,
+    paymentIcons_CoinbaseIcon as CoinbaseIcon,
+    paymentIcons_DinersClubIcon as DinersClubIcon,
+    paymentIcons_DiscoverIcon as DiscoverIcon,
+    paymentIcons_EloIcon as EloIcon,
+    paymentIcons_EtheriumIcon as EtheriumIcon,
+    paymentIcons_ForbrugsforeningenIcon as ForbrugsforeningenIcon,
+    paymentIcons_GiropayIcon as GiropayIcon,
+    paymentIcons_GooglePayIcon as GooglePayIcon,
+    paymentIcons_IdealIcon as IdealIcon,
+    paymentIcons_InteracIcon as InteracIcon,
+    paymentIcons_JCBIcon as JCBIcon,
+    paymentIcons_KlarnaIcon as KlarnaIcon,
+    paymentIcons_LightcoinIcon as LightcoinIcon,
+    paymentIcons_MaestroIcon as MaestroIcon,
+    paymentIcons_MastercardIcon as MastercardIcon,
+    paymentIcons_PayPalIcon as PayPalIcon,
+    paymentIcons_PayoneerIcon as PayoneerIcon,
+    paymentIcons_PaysafeIcon as PaysafeIcon,
+    paymentIcons_QiwiIcon as QiwiIcon,
+    paymentIcons_RazorpayIcon as RazorpayIcon,
+    paymentIcons_RevolutIcon as RevolutIcon,
+    paymentIcons_RuPayIcon as RuPayIcon,
+    paymentIcons_SEPAIcon as SEPAIcon,
+    paymentIcons_SamsungPayIcon as SamsungPayIcon,
+    paymentIcons_ShopPayIcon as ShopPayIcon,
+    paymentIcons_ShopeePayIcon as ShopeePayIcon,
+    paymentIcons_SkrillIcon as SkrillIcon,
+    paymentIcons_SofortIcon as SofortIcon,
+    paymentIcons_StripeIcon as StripeIcon,
+    paymentIcons_UPIIcon as UPIIcon,
+    paymentIcons_UnionPayIcon as UnionPayIcon,
+    paymentIcons_VenmoIcon as VenmoIcon,
+    paymentIcons_VerifoneIcon as VerifoneIcon,
+    paymentIcons_VisaIcon as VisaIcon,
+    paymentIcons_WeChatIcon as WeChatIcon,
+    paymentIcons_WeChatPayIcon as WeChatPayIcon,
+    paymentIcons_WebmoneyIcon as WebmoneyIcon,
+    paymentIcons_WiseIcon as WiseIcon,
+    paymentIcons_YandexIcon as YandexIcon,
+    paymentIcons_ZelleIcon as ZelleIcon,
+    paymentIcons_ZipPayIcon as ZipPayIcon,
+  };
+}
+
 interface Props$l extends SVGProps<SVGSVGElement> {
     size?: number;
 }
@@ -1665,6 +1877,79 @@ interface Props extends SVGProps<SVGSVGElement> {
     size?: number;
 }
 declare const YouTube: ({ size, ...props }: Props) => react_jsx_runtime.JSX.Element;
+
+declare const socialIcons_AngelList: typeof AngelList;
+declare const socialIcons_Apple: typeof Apple;
+declare const socialIcons_Clubhouse: typeof Clubhouse;
+declare const socialIcons_Discord: typeof Discord;
+declare const socialIcons_Dribbble: typeof Dribbble;
+declare const socialIcons_Facebook: typeof Facebook;
+declare const socialIcons_Figma: typeof Figma;
+declare const socialIcons_GitHub: typeof GitHub;
+declare const socialIcons_Google: typeof Google;
+declare const socialIcons_Instagram: typeof Instagram;
+declare const socialIcons_Layers: typeof Layers;
+declare const socialIcons_LinkedIn: typeof LinkedIn;
+declare const socialIcons_Pinterest: typeof Pinterest;
+declare const socialIcons_Reddit: typeof Reddit;
+declare const socialIcons_Signal: typeof Signal;
+declare const socialIcons_Snapchat: typeof Snapchat;
+declare const socialIcons_Telegram: typeof Telegram;
+declare const socialIcons_TikTok: typeof TikTok;
+declare const socialIcons_Tumblr: typeof Tumblr;
+declare const socialIcons_Twitter: typeof Twitter;
+declare const socialIcons_X: typeof X;
+declare const socialIcons_YouTube: typeof YouTube;
+declare namespace socialIcons {
+  export {
+    socialIcons_AngelList as AngelList,
+    socialIcons_Apple as Apple,
+    socialIcons_Clubhouse as Clubhouse,
+    socialIcons_Discord as Discord,
+    socialIcons_Dribbble as Dribbble,
+    socialIcons_Facebook as Facebook,
+    socialIcons_Figma as Figma,
+    socialIcons_GitHub as GitHub,
+    socialIcons_Google as Google,
+    socialIcons_Instagram as Instagram,
+    socialIcons_Layers as Layers,
+    socialIcons_LinkedIn as LinkedIn,
+    socialIcons_Pinterest as Pinterest,
+    socialIcons_Reddit as Reddit,
+    socialIcons_Signal as Signal,
+    socialIcons_Snapchat as Snapchat,
+    socialIcons_Telegram as Telegram,
+    socialIcons_TikTok as TikTok,
+    socialIcons_Tumblr as Tumblr,
+    socialIcons_Twitter as Twitter,
+    socialIcons_X as X,
+    socialIcons_YouTube as YouTube,
+  };
+}
+
+type IconName = "Dot" | "FolderIcon" | keyof typeof logos | "UntitledLogo" | "UntitledLogoMinimal" | keyof typeof socialIcons | keyof typeof paymentIcons | keyof typeof integrationIcons | "PaypassIcon" | "MastercardIconWhite" | "CreditCardMastercardIcon";
+interface IconProps extends SVGProps<SVGSVGElement> {
+    /** Name of an icon from the library's icon collections. */
+    name: IconName;
+    /** Render brand marks in their original colors where supported. */
+    colorful?: boolean;
+}
+declare const Icon: ({ name, colorful, ...props }: IconProps) => react_jsx_runtime.JSX.Element;
+
+interface FeaturedIconProps {
+    ref?: Ref<HTMLDivElement>;
+    children?: ReactNode;
+    className?: string;
+    icon?: FC<{
+        className?: string;
+    }> | ReactNode;
+    /** Additional ornament in the prop-driven form. */
+    decoration?: ReactNode;
+    size?: "sm" | "md" | "lg" | "xl";
+    color: "brand" | "gray" | "success" | "warning" | "error";
+    theme?: "light" | "gradient" | "dark" | "outline" | "modern" | "modern-neue";
+}
+declare const FeaturedIcon: (props: FeaturedIconProps) => react_jsx_runtime.JSX.Element;
 
 declare const Step1CheckEmail: () => react_jsx_runtime.JSX.Element;
 
@@ -1792,4 +2077,4 @@ interface UILibraryConfig {
     density?: string;
 }
 
-export { AffirmIcon, AfterpayIcon, AlipayIcon, AmazonIcon, AmexIcon, AngelList, AppGalleryButton, AppStoreButton, Apple, ApplePayIcon, AvatarLabelGroup, AydenIcon, Badge, BadgeColor, BadgeGroup, BadgeGroupProps, BadgeIcon, BadgeIconProps, BadgeProps, BadgeWithButton, BadgeWithButtonProps, BadgeWithDot, BadgeWithDotProps, BadgeWithFlag, BadgeWithFlagProps, BadgeWithIcon, BadgeWithIconProps, BadgeWithImage, BadgeWithImageProps, BancontactIcon, BannerCountdownBrand, BinancePayIcon, BitcoinCashIcon, BitcoinIcon, BitpayIcon, BoltIcon, BraintreeIcon, Button, ButtonGroup, ButtonGroupItem, ButtonGroupItemProps, ButtonGroupOption, ButtonGroupProps, ButtonProps, CTAAbstractImagesBrand, Card, CardContent, CardFooter, CardHeader, CardProps, CardTitle, CareersSimple01Brand, CashAppPayIcon, ChatGPTIcon, Checkbox, CheckboxBase, CheckboxBaseProps, CheckboxProps, CitadeleIcon, ClaudeIcon, Clubhouse, CoinbaseIcon, ColorMode, ComboBox, ComboBoxProps, ContactCenteredMap, ContentLargeImage01, CreditCard, CreditCardIllustration, CursorIcon, Dialog, DialogAction, DialogProps, DialogSlotProps, DinersClubIcon, Discord, DiscoverIcon, Dot, Dribbble, Dropdown, DropdownAccountBreadcrumb, DropdownMenuFeatureCard, DropdownMenuItemData, DropdownMenuProps, EloIcon, EtheriumIcon, FAQAccordion01Brand, Facebook, FeaturedIcon, FeaturedIconProps, FeaturesAlternatingLayout01, Figma, FigmaIcon, FileTrigger, FileTriggerProps, FolderIcon, FooterLarge01Brand, ForbrugsforeningenIcon, FormField, FormFieldProps, GalaxyStoreButton, GeminiIcon, GiropayIcon, GitHub, GitHubIcon, Google, GooglePayIcon, GooglePlayButton, GooglePlayWhiteButton, GradientScan, GridCheck, GrokIcon, HeaderCenteredBrand, HintText, HintTextProps, HookForm, HookFormFieldConfig, HookFormProps, IPhoneMockup, IdealIcon, ImageCropper, Img, Input, InputGroup, InputGroupProps, InputPrefix, InputPrefixProps, InputProps, Instagram, InteracIcon, JCBIcon, KlarnaIcon, Label, LabelProps, Layers, LightcoinIcon, LinkedIn, LoginCardCombined, LovableIcon, MaestroIcon, MastercardIcon, MetricsCardGrayLight, MultiSelect, MultiSelectProps, NativeSelect, NativeSelectProps, NewsletterIPhoneMockup01, NextjsIcon, NotFoundIllustration01, PayPalIcon, PayoneerIcon, PaysafeIcon, PerplexityIcon, Pinterest, PlayButtonIcon, Popover, PricingAbstractAngles, ProgressBarCircle, ProgressBarHalfCircle, QRCode, QiwiIcon, RadioButton, RadioButtonBase, RadioButtonBaseProps, RadioButtonProps, RadioGroup, RadioGroupContextType, RadioGroupProps, RadioOption, RatingBadge, RatingStar, RatingStarProps, RatingStars, RatingStarsProps, RazorpayIcon, ReactIcon, Reddit, ReplitIcon, RevolutIcon, RuPayIcon, SEPAIcon, SamsungPayIcon, SectionDivider, _Select as Select, SelectItemProps, SelectProps, ShopPayIcon, ShopeePayIcon, Signal, SignupCardCombined, SkrillIcon, Slider, Snapchat, SocialProofCardBrand, SofortIcon, StarIcon, Step1CheckEmail, Step1ForgotPassword, StripeIcon, Tag, TagAvatar, TagGroup, TagGroupProps, TagItem, TagList, TagProps, TagSelect, TagSelectProps, TailwindCSSIcon, TeamSectionSimple01, Telegram, TestimonialCardBrand, TextArea, TextAreaBase, Theme, ThemeColors, ThemeProvider, ThemeProviderProps, ThemeProviderState, TikTok, Toggle, ToggleBase, Tooltip, TooltipProps, TooltipTrigger, Tumblr, Twitter, UIDensity, UILibraryConfig, UIStyle, UPIIcon, UnionPayIcon, UntitledLogo, UntitledLogoMinimal, V0Icon, VenmoIcon, VerifoneIcon, VisaIcon, ViteIcon, WeChatIcon, WeChatPayIcon, WebmoneyIcon, WiseIcon, Wreath, X, YandexIcon, YouTube, ZelleIcon, ZipPayIcon, cn, cx, defaultTheme, densityNames, isClassComponent, isForwardRefComponent, isFunctionComponent, isReactComponent, neutralTheme, sortCx, styleNames, themeNames, themes, uiDensities, uiStyles, useBreakpoint, useClipboard, useTheme };
+export { AppStoreBadge, AppStoreBadgeProps, AppStoreBadgeVariant, AvatarLabelGroup, Badge, BadgeColor, BadgeColors, BadgeGroup, BadgeGroupProps, BadgeIcon, BadgeIconProps, BadgeProps, BadgeWithButton, BadgeWithButtonProps, BadgeWithDot, BadgeWithDotProps, BadgeWithFlag, BadgeWithFlagProps, BadgeWithIcon, BadgeWithIconProps, BadgeWithImage, BadgeWithImageProps, BannerCountdownBrand, Button, ButtonGroup, ButtonGroupItem, ButtonGroupItemProps, ButtonGroupOption, ButtonGroupProps, ButtonProps$1 as ButtonProps, CTAAbstractImagesBrand, Card, CardContent, CardFooter, CardHeader, CardProps, CardTitle, CareersSimple01Brand, Checkbox, CheckboxBase, CheckboxBaseProps, CheckboxProps, CloseButton, CloseButtonProps, ColorMode, ComboBox, ComboBoxProps, ContactCenteredMap, ContentLargeImage01, CreditCard, Dialog, DialogAction, DialogProps, DialogSlotProps, Dropdown, DropdownAccountBreadcrumb, DropdownMenuFeatureCard, DropdownMenuItemData, DropdownMenuProps, FAQAccordion01Brand, FeaturedIcon, FeaturedIconProps, FeaturesAlternatingLayout01, FileTrigger, FileTriggerProps, FooterLarge01Brand, FormField, FormFieldProps, GradientScan, GridCheck, HeaderCenteredBrand, HintText, HintTextProps, HookForm, HookFormFieldConfig, HookFormProps, IPhoneMockup, Icon, IconComponentType, IconName, IconProps, Illustration, IllustrationProps, ImageCropper, Img, Input, InputGroup, InputGroupProps, InputPrefix, InputPrefixProps, InputProps, Label, LabelProps, LoginCardCombined, MetricsCardGrayLight, MultiSelect, MultiSelectProps, NativeSelect, NativeSelectProps, NewsletterIPhoneMockup01, NotFoundIllustration01, PlayButtonIcon, Popover, PopoverProps, PricingAbstractAngles, ProgressBarCircle, ProgressBarHalfCircle, ProgressBarProps, QRCode, QRCodeProps, RadioButton, RadioButtonBase, RadioButtonBaseProps, RadioButtonProps, RadioGroup, RadioGroupContextType, RadioGroupProps, RadioOption, RatingBadge, RatingBadgeProps, RatingStar, RatingStarProps, RatingStars, RatingStarsProps, SectionDivider, _Select as Select, SelectItemProps, SelectProps, SignupCardCombined, Slider, SliderProps, SocialButton, SocialButtonProps, SocialProofCardBrand, StarIcon, Step1CheckEmail, Step1ForgotPassword, Tag, TagAvatar, TagGroup, TagGroupProps, TagItem, TagList, TagProps, TagSelect, TagSelectProps, TeamSectionSimple01, TestimonialCardBrand, TextArea, TextAreaBase, TextAreaProps, Theme, ThemeColors, ThemeProvider, ThemeProviderProps, ThemeProviderState, Toggle, ToggleBase, ToggleProps, Tooltip, TooltipProps, TooltipTrigger, UIDensity, UILibraryConfig, UIStyle, Wreath, cn, cx, defaultTheme, densityNames, isClassComponent, isForwardRefComponent, isFunctionComponent, isReactComponent, neutralTheme, sortCx, styleNames, themeNames, themes, uiDensities, uiStyles, useBreakpoint, useClipboard, useTheme };

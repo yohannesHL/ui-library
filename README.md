@@ -22,16 +22,6 @@ Install directly from GitHub:
 npm install github:yohanneshl/ui-library
 ```
 
-The repository includes the checked-in `dist` bundle, so the package can be
-used without a separate build step. You can also add it to `package.json`:
-
-```json
-{
-  "dependencies": {
-    "@yohanneshl/ui-library": "github:yohanneshl/ui-library"
-  }
-}
-```
 
 ### GitHub Packages
 
@@ -78,9 +68,3 @@ organized by role under `src/components` (`action`, `display`, `input`,
 `src/components/index.ts` barrel defines the component public exports;
 supporting implementation pieces remain internal unless exported there.
 
-## Publish a release
-
-Package publishing is a manual GitHub Actions workflow. Run **Publish package**
-from the Actions tab to publish to npm and GitHub Packages. npm publishing uses
-the repository's `NPM_TOKEN` secret; GitHub Packages publishing uses the
-workflow's `GITHUB_TOKEN`.

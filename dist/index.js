@@ -19,7 +19,11 @@ var React2__default = /*#__PURE__*/_interopDefault(React2);
 var QRCodeStyling__default = /*#__PURE__*/_interopDefault(QRCodeStyling);
 var ReactCrop__default = /*#__PURE__*/_interopDefault(ReactCrop);
 
-// src/components/action/buttons/Button.tsx
+var __defProp = Object.defineProperty;
+var __export = (target, all) => {
+  for (var name in all)
+    __defProp(target, name, { get: all[name], enumerable: true });
+};
 var twMerge = tailwindMerge.extendTailwindMerge({
   extend: {
     theme: {
@@ -251,7 +255,280 @@ var Button = ({
     }
   );
 };
+
+// src/components/icons/SocialLogos.tsx
+var SocialLogos_exports = {};
+__export(SocialLogos_exports, {
+  AppleLogo: () => AppleLogo,
+  DribbleLogo: () => DribbleLogo,
+  FacebookLogo: () => FacebookLogo,
+  FigmaLogo: () => FigmaLogo,
+  FigmaLogoOutlined: () => FigmaLogoOutlined,
+  GoogleLogo: () => GoogleLogo,
+  TwitterLogo: () => TwitterLogo
+});
+var GoogleLogo = ({ colorful, ...props }) => {
+  return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", ...props, children: [
+    /* @__PURE__ */ jsxRuntime.jsx(
+      "path",
+      {
+        d: "M23.766 12.2764C23.766 11.4607 23.6999 10.6406 23.5588 9.83807H12.24V14.4591H18.7217C18.4528 15.9494 17.5885 17.2678 16.323 18.1056V21.1039H20.19C22.4608 19.0139 23.766 15.9274 23.766 12.2764Z",
+        fill: colorful ? "#4285F4" : "currentColor"
+      }
+    ),
+    /* @__PURE__ */ jsxRuntime.jsx(
+      "path",
+      {
+        d: "M12.24 24.0008C15.4764 24.0008 18.2058 22.9382 20.1944 21.1039L16.3274 18.1055C15.2516 18.8375 13.8626 19.252 12.2444 19.252C9.11376 19.252 6.45934 17.1399 5.50693 14.3003H1.51648V17.3912C3.55359 21.4434 7.70278 24.0008 12.24 24.0008Z",
+        fill: colorful ? "#34A853" : "currentColor"
+      }
+    ),
+    /* @__PURE__ */ jsxRuntime.jsx(
+      "path",
+      {
+        d: "M5.50253 14.3003C4.99987 12.8099 4.99987 11.1961 5.50253 9.70575V6.61481H1.51649C-0.18551 10.0056 -0.18551 14.0004 1.51649 17.3912L5.50253 14.3003Z",
+        fill: colorful ? "#FBBC04" : "currentColor"
+      }
+    ),
+    /* @__PURE__ */ jsxRuntime.jsx(
+      "path",
+      {
+        d: "M12.24 4.74966C13.9508 4.7232 15.6043 5.36697 16.8433 6.54867L20.2694 3.12262C18.1 1.0855 15.2207 -0.034466 12.24 0.000808666C7.70277 0.000808666 3.55359 2.55822 1.51648 6.61481L5.50252 9.70575C6.45052 6.86173 9.10935 4.74966 12.24 4.74966Z",
+        fill: colorful ? "#EA4335" : "currentColor"
+      }
+    )
+  ] });
+};
+var FigmaLogo = ({ colorful, ...props }) => {
+  return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", ...props, children: [
+    /* @__PURE__ */ jsxRuntime.jsx(
+      "path",
+      {
+        d: "M8.00006 24.0001C10.2081 24.0001 12.0001 22.208 12.0001 20V16H8.00006C5.79205 16 4 17.792 4 20C4 22.208 5.79205 24.0001 8.00006 24.0001Z",
+        fill: colorful ? "#24CB71" : "currentColor"
+      }
+    ),
+    /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M4 12C4 9.79203 5.79205 8 8.00006 8H12.0001V16H8.00006C5.79205 16.0001 4 14.208 4 12Z", fill: colorful ? "#874FFF" : "currentColor" }),
+    /* @__PURE__ */ jsxRuntime.jsx(
+      "path",
+      {
+        d: "M4 4.00003C4 1.79203 5.79205 0 8.00006 0H12.0001V7.99997H8.00006C5.79205 7.99997 4 6.20803 4 4.00003Z",
+        fill: colorful ? "#FF3737" : "currentColor"
+      }
+    ),
+    /* @__PURE__ */ jsxRuntime.jsx(
+      "path",
+      {
+        d: "M12 0H16.0001C18.2081 0 20.0001 1.79203 20.0001 4.00003C20.0001 6.20803 18.2081 7.99997 16.0001 7.99997H12V0Z",
+        fill: colorful ? "#FF7237" : "currentColor"
+      }
+    ),
+    /* @__PURE__ */ jsxRuntime.jsx(
+      "path",
+      {
+        d: "M20.0001 12C20.0001 14.208 18.2081 16.0001 16.0001 16.0001C13.792 16.0001 12 14.208 12 12C12 9.79203 13.792 8 16.0001 8C18.2081 8 20.0001 9.79203 20.0001 12Z",
+        fill: colorful ? "#00B6FF" : "currentColor"
+      }
+    )
+  ] });
+};
+var FigmaLogoOutlined = (props) => {
+  return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
+    "path",
+    {
+      fillRule: "evenodd",
+      clipRule: "evenodd",
+      d: "M8.25 2C7.51349 2 6.81155 2.28629 6.29747 2.78895C5.78414 3.29087 5.5 3.96677 5.5 4.66667C5.5 5.36657 5.78414 6.04247 6.29747 6.54438C6.81155 7.04705 7.51349 7.33333 8.25 7.33333H11V2H8.25ZM13 2V7.33333H15.75C16.1142 7.33333 16.4744 7.26316 16.8097 7.12736C17.145 6.99157 17.4482 6.79311 17.7025 6.54438C17.9569 6.29571 18.1574 6.00171 18.2938 5.67977C18.4301 5.35788 18.5 5.0137 18.5 4.66667C18.5 4.31964 18.4301 3.97545 18.2938 3.65356C18.1574 3.33162 17.9569 3.03763 17.7025 2.78895C17.4482 2.54022 17.145 2.34177 16.8097 2.20598C16.4744 2.07017 16.1142 2 15.75 2H13ZM18.6884 8.33334C18.8324 8.22191 18.9702 8.10211 19.1008 7.9744C19.5429 7.54211 19.8948 7.02769 20.1353 6.45991C20.3759 5.89208 20.5 5.28266 20.5 4.66667C20.5 4.05067 20.3759 3.44126 20.1353 2.87342C19.8948 2.30564 19.5429 1.79122 19.1008 1.35894C18.6587 0.926696 18.1351 0.584984 17.5605 0.352241C16.9858 0.119512 16.3707 0 15.75 0H8.25C6.99738 0 5.79167 0.486331 4.89923 1.35894C4.00603 2.23228 3.5 3.42165 3.5 4.66667C3.5 5.91169 4.00603 7.10105 4.89923 7.9744C5.03021 8.10247 5.16794 8.22222 5.31158 8.33333C5.16794 8.44445 5.03021 8.5642 4.89923 8.69227C4.00603 9.56562 3.5 10.755 3.5 12C3.5 13.245 4.00603 14.4344 4.89923 15.3077C5.03022 15.4358 5.16795 15.5556 5.31159 15.6667C5.16795 15.7778 5.03022 15.8975 4.89923 16.0256C4.00603 16.899 3.5 18.0883 3.5 19.3333C3.5 20.5784 4.00603 21.7677 4.89923 22.6411C5.79167 23.5137 6.99738 24 8.25 24C9.5026 24 10.7083 23.5137 11.6008 22.6411C12.494 21.7677 13 20.5784 13 19.3333V15.8051C13.2922 16.0089 13.6073 16.1799 13.9395 16.3144C14.5142 16.5472 15.1293 16.6667 15.75 16.6667C16.3707 16.6667 16.9858 16.5472 17.5605 16.3144C18.1351 16.0817 18.6587 15.74 19.1008 15.3077C19.5429 14.8754 19.8948 14.361 20.1353 13.7932C20.3759 13.2254 20.5 12.616 20.5 12C20.5 11.384 20.3759 10.7746 20.1353 10.2068C19.8948 9.63898 19.5429 9.12456 19.1008 8.69227C18.9702 8.56456 18.8324 8.44476 18.6884 8.33334ZM11 14.6667V9.33333H8.25C7.51349 9.33333 6.81155 9.61962 6.29747 10.1223C5.78414 10.6242 5.5 11.3001 5.5 12C5.5 12.6999 5.78414 13.3758 6.29747 13.8777C6.81155 14.3804 7.51349 14.6667 8.25 14.6667H11ZM11 16.6667H8.25C7.51349 16.6667 6.81155 16.953 6.29747 17.4556C5.78414 17.9575 5.5 18.6334 5.5 19.3333C5.5 20.0332 5.78414 20.7091 6.29747 21.2111C6.81155 21.7137 7.51349 22 8.25 22C8.98651 22 9.6884 21.7137 10.2025 21.2111C10.7159 20.7091 11 20.0332 11 19.3333V16.6667ZM15.75 9.33333C15.3858 9.33333 15.0256 9.4035 14.6903 9.53931C14.355 9.6751 14.0518 9.87356 13.7975 10.1223C13.5431 10.371 13.3426 10.665 13.2062 10.9869C13.0699 11.3088 13 11.653 13 12C13 12.347 13.0699 12.6912 13.2062 13.0131C13.3426 13.335 13.5431 13.629 13.7975 13.8777C14.0518 14.1264 14.355 14.3249 14.6903 14.4607C15.0256 14.5965 15.3858 14.6667 15.75 14.6667C16.1142 14.6667 16.4744 14.5965 16.8097 14.4607C17.145 14.3249 17.4482 14.1264 17.7025 13.8777C17.9569 13.629 18.1574 13.335 18.2938 13.0131C18.4301 12.6912 18.5 12.347 18.5 12C18.5 11.653 18.4301 11.3088 18.2938 10.9869C18.1574 10.665 17.9569 10.371 17.7025 10.1223C17.4482 9.87356 17.145 9.6751 16.8097 9.53931C16.4744 9.4035 16.1142 9.33333 15.75 9.33333Z",
+      fill: "currentColor"
+    }
+  ) });
+};
+var DribbleLogo = ({ colorful, ...props }) => {
+  return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", ...props, children: [
+    /* @__PURE__ */ jsxRuntime.jsx(
+      "path",
+      {
+        d: "M12 23.625C18.4203 23.625 23.625 18.4203 23.625 12C23.625 5.57969 18.4203 0.375 12 0.375C5.57969 0.375 0.375 5.57969 0.375 12C0.375 18.4203 5.57969 23.625 12 23.625Z",
+        fill: colorful ? "#EA4C89" : "none"
+      }
+    ),
+    /* @__PURE__ */ jsxRuntime.jsx(
+      "path",
+      {
+        fillRule: "evenodd",
+        clipRule: "evenodd",
+        d: "M12 0C5.37527 0 0 5.37527 0 12C0 18.6248 5.37527 24 12 24C18.6117 24 24 18.6248 24 12C24 5.37527 18.6117 0 12 0ZM19.9262 5.53145C21.3579 7.27549 22.217 9.50107 22.243 11.9089C21.9046 11.8439 18.5206 11.154 15.1106 11.5835C15.0325 11.4143 14.9675 11.2321 14.8894 11.0499C14.6811 10.5554 14.4469 10.0477 14.2126 9.56618C17.9869 8.0304 19.705 5.81779 19.9262 5.53145ZM12 1.77007C14.603 1.77007 16.9848 2.74621 18.7939 4.34707C18.6117 4.60738 17.0629 6.67679 13.4186 8.04338C11.7397 4.95878 9.87855 2.43384 9.5922 2.04338C10.3601 1.86117 11.1671 1.77007 12 1.77007ZM7.63995 2.73319C7.91325 3.09761 9.73538 5.63558 11.4404 8.65508C6.65076 9.9306 2.42083 9.90458 1.96529 9.90458C2.62907 6.72885 4.77657 4.08676 7.63995 2.73319ZM1.74404 12.0131C1.74404 11.9089 1.74404 11.8048 1.74404 11.7007C2.18655 11.7136 7.15835 11.7787 12.2733 10.243C12.5727 10.8156 12.846 11.4013 13.1063 11.9869C12.9761 12.026 12.8329 12.0651 12.7028 12.1041C7.41865 13.8091 4.60738 18.4685 4.3731 18.859C2.7462 17.0499 1.74404 14.6421 1.74404 12.0131ZM12 22.256C9.6312 22.256 7.44469 21.449 5.71367 20.0954C5.89588 19.718 7.97827 15.7094 13.757 13.692C13.783 13.679 13.7961 13.679 13.8221 13.666C15.2668 17.4013 15.8525 20.5379 16.0087 21.436C14.7722 21.9696 13.4186 22.256 12 22.256ZM17.7136 20.4989C17.6096 19.8742 17.0629 16.8807 15.7223 13.1974C18.9371 12.6898 21.7484 13.5228 22.0998 13.6399C21.6573 16.4902 20.0173 18.9501 17.7136 20.4989Z",
+        fill: colorful ? "#C32361" : "currentColor"
+      }
+    )
+  ] });
+};
+var FacebookLogo = ({ colorful, ...props }) => {
+  return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
+    "path",
+    {
+      d: "M24 12C24 5.37258 18.6274 0 12 0C5.37258 0 0 5.37258 0 12C0 17.9895 4.3882 22.954 10.125 23.8542V15.4688H7.07812V12H10.125V9.35625C10.125 6.34875 11.9166 4.6875 14.6576 4.6875C15.9701 4.6875 17.3438 4.92188 17.3438 4.92188V7.875H15.8306C14.34 7.875 13.875 8.80008 13.875 9.75V12H17.2031L16.6711 15.4688H13.875V23.8542C19.6118 22.954 24 17.9895 24 12Z",
+      fill: colorful ? "#1877F2" : "currentColor"
+    }
+  ) });
+};
+var AppleLogo = (props) => {
+  return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
+    "path",
+    {
+      d: "M20.8426 17.1449C20.5099 17.9135 20.1161 18.6211 19.6598 19.2715C19.0379 20.1583 18.5286 20.7721 18.1362 21.113C17.5278 21.6724 16.876 21.959 16.178 21.9753C15.6769 21.9753 15.0726 21.8327 14.3691 21.5434C13.6634 21.2555 13.0148 21.113 12.4218 21.113C11.7998 21.113 11.1328 21.2555 10.4193 21.5434C9.70475 21.8327 9.1291 21.9834 8.68898 21.9984C8.01963 22.0269 7.35246 21.7322 6.6865 21.113C6.26145 20.7422 5.7298 20.1067 5.09291 19.2063C4.40957 18.2449 3.84778 17.13 3.40766 15.8589C2.9363 14.486 2.70001 13.1565 2.70001 11.8694C2.70001 10.3951 3.01859 9.12345 3.65671 8.05784C4.15821 7.20191 4.82539 6.52672 5.66041 6.03105C6.49543 5.53539 7.39768 5.2828 8.36931 5.26664C8.90096 5.26664 9.59815 5.43109 10.4645 5.75429C11.3285 6.07858 11.8832 6.24303 12.1264 6.24303C12.3083 6.24303 12.9245 6.05074 13.9692 5.66738C14.9571 5.31186 15.7909 5.16466 16.474 5.22264C18.3249 5.37202 19.7155 6.10167 20.6403 7.41619C18.9849 8.4192 18.1661 9.82403 18.1824 11.6262C18.1973 13.03 18.7065 14.1981 19.7074 15.1256C20.1609 15.5561 20.6675 15.8888 21.231 16.1251C21.1088 16.4795 20.9798 16.819 20.8426 17.1449ZM16.5976 0.440369C16.5976 1.54062 16.1956 2.56792 15.3944 3.51878C14.4275 4.64917 13.258 5.30236 11.9898 5.19929C11.9737 5.06729 11.9643 4.92837 11.9643 4.78239C11.9643 3.72615 12.4241 2.59576 13.2407 1.67152C13.6483 1.20356 14.1668 0.814453 14.7955 0.504058C15.4229 0.198295 16.0164 0.0292007 16.5745 0.000244141C16.5908 0.147331 16.5976 0.294426 16.5976 0.440355V0.440369Z",
+      fill: "currentColor"
+    }
+  ) });
+};
+var TwitterLogo = (props) => {
+  return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
+    "path",
+    {
+      fillRule: "evenodd",
+      clipRule: "evenodd",
+      d: "M15.9455 23L10.396 15.0901L3.44886 23H0.509766L9.09209 13.2311L0.509766 1H8.05571L13.286 8.45502L19.8393 1H22.7784L14.5943 10.3165L23.4914 23H15.9455ZM19.2185 20.77H17.2398L4.71811 3.23H6.6971L11.7121 10.2532L12.5793 11.4719L19.2185 20.77Z",
+      fill: "currentColor"
+    }
+  ) });
+};
 var styles2 = sortCx({
+  common: {
+    root: "group disabled:stroke-fg-disabled disabled:text-fg-disabled disabled:*:text-fg-disabled relative inline-flex h-max cursor-pointer items-center justify-center font-semibold whitespace-nowrap outline-focus-ring transition duration-100 ease-linear before:absolute focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed",
+    icon: "pointer-events-none shrink-0 transition-inherit-all"
+  },
+  sizes: {
+    md: {
+      root: "gap-2 rounded-lg px-3.5 py-2.5 text-sm before:rounded-[var(--radius-control-inner)] data-icon-only:p-3",
+      icon: "size-4"
+    },
+    lg: {
+      root: "gap-2.5 rounded-lg px-4 py-2.5 text-md before:rounded-[var(--radius-control-inner)] data-icon-only:p-3",
+      icon: "size-5"
+    }
+  },
+  colors: {
+    gray: {
+      root: "bg-primary text-secondary shadow-xs-skeuomorphic ring-1 ring-primary ring-inset hover:bg-primary_hover hover:text-secondary_hover",
+      icon: "text-fg-quaternary group-hover:text-fg-quaternary_hover"
+    },
+    black: {
+      root: "bg-black text-white shadow-xs-skeuomorphic ring-1 ring-transparent ring-inset before:absolute before:inset-px before:border before:border-white/12 before:mask-b-from-0%",
+      icon: ""
+    },
+    facebook: {
+      root: "bg-[#1877F2] text-white shadow-xs-skeuomorphic ring-1 ring-transparent ring-inset before:absolute before:inset-px before:border before:border-white/12 before:mask-b-from-0% hover:bg-[#0C63D4]",
+      icon: ""
+    },
+    dribble: {
+      root: "bg-[#EA4C89] text-white shadow-xs-skeuomorphic ring-1 ring-transparent ring-inset before:absolute before:inset-px before:border before:border-white/12 before:mask-b-from-0% hover:bg-[#E62872]",
+      icon: ""
+    }
+  }
+});
+var SocialButton = ({
+  size = "lg",
+  theme = "brand",
+  social,
+  className,
+  children,
+  disabled,
+  ...otherProps
+}) => {
+  const href = "href" in otherProps ? otherProps.href : void 0;
+  const Component = href ? reactAriaComponents.Link : reactAriaComponents.Button;
+  const isIconOnly = !children;
+  const socialToColor = {
+    google: "gray",
+    facebook: "facebook",
+    apple: "black",
+    twitter: "black",
+    figma: "black",
+    dribble: "dribble"
+  };
+  const colorStyles = theme === "brand" ? styles2.colors[socialToColor[social]] : styles2.colors.gray;
+  const logos = {
+    google: GoogleLogo,
+    facebook: FacebookLogo,
+    apple: AppleLogo,
+    twitter: TwitterLogo,
+    figma: theme === "gray" ? FigmaLogoOutlined : FigmaLogo,
+    dribble: DribbleLogo
+  };
+  const Logo = logos[social];
+  let props = {};
+  if (href) {
+    props = {
+      ...otherProps,
+      href: disabled ? void 0 : href,
+      // Since anchor elements do not support the `disabled` attribute and state,
+      // we need to specify `data-rac` and `data-disabled` in order to be able
+      // to use the `disabled:` selector in classes.
+      ...disabled ? { "data-rac": true, "data-disabled": true } : {}
+    };
+  } else {
+    props = {
+      ...otherProps,
+      type: otherProps.type || "button",
+      isDisabled: disabled
+    };
+  }
+  return /* @__PURE__ */ jsxRuntime.jsxs(
+    Component,
+    {
+      isDisabled: disabled,
+      ...props,
+      "data-icon-only": isIconOnly ? true : void 0,
+      className: cx(
+        styles2.common.root,
+        styles2.sizes[size].root,
+        colorStyles.root,
+        className
+      ),
+      children: [
+        /* @__PURE__ */ jsxRuntime.jsx(
+          Logo,
+          {
+            className: cx(
+              styles2.common.icon,
+              styles2.sizes[size].icon,
+              theme === "gray" ? colorStyles.icon : theme === "brand" && (social === "facebook" || social === "apple" || social === "twitter") ? "text-white" : theme === "color" && (social === "apple" || social === "twitter") ? "text-alpha-black" : ""
+            ),
+            colorful: theme === "brand" && (social === "google" || social === "figma") || theme === "color" && (social === "google" || social === "facebook" || social === "figma" || social === "dribble") || void 0
+          }
+        ),
+        children
+      ]
+    }
+  );
+};
+var sizes = {
+  xs: { root: "size-7", icon: "size-4" },
+  sm: { root: "size-9", icon: "size-5" },
+  md: { root: "size-10", icon: "size-5" },
+  lg: { root: "size-11", icon: "size-6" }
+};
+var themes = {
+  light: "text-fg-quaternary hover:bg-primary_hover hover:text-fg-quaternary_hover focus-visible:outline-2 focus-visible:outline-offset-2 outline-focus-ring",
+  dark: "text-fg-white/70 hover:text-fg-white hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-2 outline-focus-ring"
+};
+var CloseButton = ({ label, className, size = "sm", theme = "light", ...otherProps }) => {
+  return /* @__PURE__ */ jsxRuntime.jsx(
+    reactAriaComponents.Button,
+    {
+      ...otherProps,
+      "aria-label": label || "Close",
+      className: (state) => cx(
+        "flex cursor-pointer items-center justify-center rounded-lg p-2 transition duration-100 ease-linear focus:outline-hidden",
+        sizes[size].root,
+        themes[theme],
+        typeof className === "function" ? className(state) : className
+      ),
+      children: /* @__PURE__ */ jsxRuntime.jsx(icons.X, { "aria-hidden": "true", className: cx("shrink-0 transition-inherit-all", sizes[size].icon) })
+    }
+  );
+};
+var styles3 = sortCx({
   common: {
     root: [
       "group/button-group inline-flex h-max cursor-pointer items-center bg-primary font-semibold whitespace-nowrap text-secondary shadow-skeuomorphic ring-1 ring-primary outline-brand transition duration-100 ease-linear ring-inset",
@@ -301,12 +578,12 @@ var ButtonGroupItem = ({
       ...otherProps,
       "data-icon-only": isIcon ? true : void 0,
       "data-icon-leading": IconLeading ? true : void 0,
-      className: cx(styles2.common.root, styles2.sizes[size].root, className),
+      className: cx(styles3.common.root, styles3.sizes[size].root, className),
       children: [
-        isReactComponent(IconLeading) && /* @__PURE__ */ jsxRuntime.jsx(IconLeading, { className: cx(styles2.common.icon, styles2.sizes[size].icon) }),
+        isReactComponent(IconLeading) && /* @__PURE__ */ jsxRuntime.jsx(IconLeading, { className: cx(styles3.common.icon, styles3.sizes[size].icon) }),
         React2.isValidElement(IconLeading) && IconLeading,
         content,
-        isReactComponent(IconTrailing) && /* @__PURE__ */ jsxRuntime.jsx(IconTrailing, { className: cx(styles2.common.icon, styles2.sizes[size].icon) }),
+        isReactComponent(IconTrailing) && /* @__PURE__ */ jsxRuntime.jsx(IconTrailing, { className: cx(styles3.common.icon, styles3.sizes[size].icon) }),
         React2.isValidElement(IconTrailing) && IconTrailing
       ]
     }
@@ -340,822 +617,7 @@ var ButtonGroup = ({ children, items: items2, size = "md", className, ...otherPr
     }
   ) });
 };
-var GooglePlayButton = ({ size = "md", ...props }) => {
-  return /* @__PURE__ */ jsxRuntime.jsx(
-    "a",
-    {
-      "aria-label": "Get it on Google Play",
-      href: "#",
-      ...props,
-      className: cx(
-        "rounded-[7px] bg-black ring-1 ring-app-store-badge-border outline-focus-ring ring-inset focus-visible:outline-2 focus-visible:outline-offset-2",
-        props.className
-      ),
-      children: /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: size === "md" ? 135 : 149, height: size === "md" ? 40 : 44, viewBox: "0 0 135 40", fill: "none", children: [
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M68.136 21.7511C65.784 21.7511 63.867 23.5401 63.867 26.0041C63.867 28.4531 65.784 30.2571 68.136 30.2571C70.489 30.2571 72.406 28.4531 72.406 26.0041C72.405 23.5401 70.488 21.7511 68.136 21.7511ZM68.136 28.5831C66.847 28.5831 65.736 27.5201 65.736 26.0051C65.736 24.4741 66.848 23.4271 68.136 23.4271C69.425 23.4271 70.536 24.4741 70.536 26.0051C70.536 27.5191 69.425 28.5831 68.136 28.5831ZM58.822 21.7511C56.47 21.7511 54.553 23.5401 54.553 26.0041C54.553 28.4531 56.47 30.2571 58.822 30.2571C61.175 30.2571 63.092 28.4531 63.092 26.0041C63.092 23.5401 61.175 21.7511 58.822 21.7511ZM58.822 28.5831C57.533 28.5831 56.422 27.5201 56.422 26.0051C56.422 24.4741 57.534 23.4271 58.822 23.4271C60.111 23.4271 61.222 24.4741 61.222 26.0051C61.223 27.5191 60.111 28.5831 58.822 28.5831ZM47.744 23.0571V24.8611H52.062C51.933 25.8761 51.595 26.6171 51.079 27.1321C50.451 27.7601 49.468 28.4531 47.744 28.4531C45.086 28.4531 43.008 26.3101 43.008 23.6521C43.008 20.9941 45.086 18.8511 47.744 18.8511C49.178 18.8511 50.225 19.4151 50.998 20.1401L52.271 18.8671C51.191 17.8361 49.758 17.0471 47.744 17.0471C44.103 17.0471 41.042 20.0111 41.042 23.6521C41.042 27.2931 44.103 30.2571 47.744 30.2571C49.709 30.2571 51.192 29.6121 52.351 28.4041C53.543 27.2121 53.914 25.5361 53.914 24.1831C53.914 23.7651 53.882 23.3781 53.817 23.0561H47.744V23.0571ZM93.052 24.4581C92.698 23.5081 91.618 21.7511 89.411 21.7511C87.22 21.7511 85.399 23.4751 85.399 26.0041C85.399 28.3881 87.204 30.2571 89.62 30.2571C91.569 30.2571 92.697 29.0651 93.165 28.3721L91.715 27.4051C91.232 28.1141 90.571 28.5811 89.62 28.5811C88.67 28.5811 87.993 28.1461 87.558 27.2921L93.245 24.9401L93.052 24.4581ZM87.252 25.8761C87.204 24.2321 88.525 23.3951 89.476 23.3951C90.217 23.3951 90.845 23.7661 91.055 24.2971L87.252 25.8761ZM82.629 30.0001H84.497V17.4991H82.629V30.0001ZM79.567 22.7021H79.503C79.084 22.2021 78.278 21.7511 77.264 21.7511C75.137 21.7511 73.188 23.6201 73.188 26.0211C73.188 28.4051 75.137 30.2581 77.264 30.2581C78.279 30.2581 79.084 29.8071 79.503 29.2921H79.567V29.9041C79.567 31.5311 78.697 32.4011 77.296 32.4011C76.152 32.4011 75.443 31.5801 75.153 30.8871L73.526 31.5641C73.993 32.6911 75.233 34.0771 77.296 34.0771C79.487 34.0771 81.34 32.7881 81.34 29.6461V22.0101H79.568V22.7021H79.567ZM77.425 28.5831C76.136 28.5831 75.057 27.5031 75.057 26.0211C75.057 24.5221 76.136 23.4271 77.425 23.4271C78.697 23.4271 79.696 24.5221 79.696 26.0211C79.696 27.5031 78.697 28.5831 77.425 28.5831ZM101.806 17.4991H97.335V30.0001H99.2V25.2641H101.805C103.873 25.2641 105.907 23.7671 105.907 21.3821C105.907 18.9971 103.874 17.4991 101.806 17.4991ZM101.854 23.5241H99.2V19.2391H101.854C103.249 19.2391 104.041 20.3941 104.041 21.3821C104.041 22.3501 103.249 23.5241 101.854 23.5241ZM113.386 21.7291C112.035 21.7291 110.636 22.3241 110.057 23.6431L111.713 24.3341C112.067 23.6431 112.727 23.4171 113.418 23.4171C114.383 23.4171 115.364 23.9961 115.38 25.0251V25.1541C115.042 24.9611 114.318 24.6721 113.434 24.6721C111.649 24.6721 109.831 25.6531 109.831 27.4861C109.831 29.1591 111.295 30.2361 112.935 30.2361C114.189 30.2361 114.881 29.6731 115.315 29.0131H115.379V29.9781H117.181V25.1851C117.182 22.9671 115.524 21.7291 113.386 21.7291ZM113.16 28.5801C112.55 28.5801 111.697 28.2741 111.697 27.5181C111.697 26.5531 112.759 26.1831 113.676 26.1831C114.495 26.1831 114.882 26.3601 115.38 26.6011C115.235 27.7601 114.238 28.5801 113.16 28.5801ZM123.743 22.0021L121.604 27.4221H121.54L119.32 22.0021H117.31L120.639 29.5771L118.741 33.7911H120.687L125.818 22.0021H123.743ZM106.937 30.0001H108.802V17.4991H106.937V30.0001Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M47.418 10.2429C47.418 11.0809 47.1701 11.7479 46.673 12.2459C46.109 12.8379 45.3731 13.1339 44.4691 13.1339C43.6031 13.1339 42.8661 12.8339 42.2611 12.2339C41.6551 11.6329 41.3521 10.8889 41.3521 10.0009C41.3521 9.11194 41.6551 8.36794 42.2611 7.76794C42.8661 7.16694 43.6031 6.86694 44.4691 6.86694C44.8991 6.86694 45.3101 6.95094 45.7001 7.11794C46.0911 7.28594 46.404 7.50894 46.6381 7.78794L46.111 8.31594C45.714 7.84094 45.167 7.60394 44.468 7.60394C43.836 7.60394 43.29 7.82594 42.829 8.26994C42.368 8.71394 42.1381 9.29094 42.1381 9.99994C42.1381 10.7089 42.368 11.2859 42.829 11.7299C43.29 12.1739 43.836 12.3959 44.468 12.3959C45.138 12.3959 45.6971 12.1729 46.1441 11.7259C46.4341 11.4349 46.602 11.0299 46.647 10.5109H44.468V9.78994H47.375C47.405 9.94694 47.418 10.0979 47.418 10.2429Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M52.0281 7.737H49.2961V9.639H51.7601V10.36H49.2961V12.262H52.0281V13H48.5251V7H52.0281V7.737Z", fill: "white" }),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M55.279 13H54.508V7.737H52.832V7H56.955V7.737H55.279V13Z", fill: "white" }),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M59.938 13V7H60.709V13H59.938Z", fill: "white" }),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M64.1281 13H63.3572V7.737H61.6812V7H65.8042V7.737H64.1281V13Z", fill: "white" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M73.6089 12.225C73.0189 12.831 72.2859 13.134 71.4089 13.134C70.5319 13.134 69.7989 12.831 69.2099 12.225C68.6199 11.619 68.3259 10.877 68.3259 9.99999C68.3259 9.12299 68.6199 8.38099 69.2099 7.77499C69.7989 7.16899 70.5319 6.86499 71.4089 6.86499C72.2809 6.86499 73.0129 7.16999 73.6049 7.77899C74.1969 8.38799 74.4929 9.12799 74.4929 9.99999C74.4929 10.877 74.1979 11.619 73.6089 12.225ZM69.7789 11.722C70.2229 12.172 70.7659 12.396 71.4089 12.396C72.0519 12.396 72.5959 12.171 73.0389 11.722C73.4829 11.272 73.7059 10.698 73.7059 9.99999C73.7059 9.30199 73.4829 8.72799 73.0389 8.27799C72.5959 7.82799 72.0519 7.60399 71.4089 7.60399C70.7659 7.60399 70.2229 7.82899 69.7789 8.27799C69.3359 8.72799 69.1129 9.30199 69.1129 9.99999C69.1129 10.698 69.3359 11.272 69.7789 11.722Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M75.5749 13V7H76.513L79.429 11.667H79.4619L79.429 10.511V7H80.1999V13H79.3949L76.344 8.106H76.3109L76.344 9.262V13H75.5749Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M47.418 10.2429C47.418 11.0809 47.1701 11.7479 46.673 12.2459C46.109 12.8379 45.3731 13.1339 44.4691 13.1339C43.6031 13.1339 42.8661 12.8339 42.2611 12.2339C41.6551 11.6329 41.3521 10.8889 41.3521 10.0009C41.3521 9.11194 41.6551 8.36794 42.2611 7.76794C42.8661 7.16694 43.6031 6.86694 44.4691 6.86694C44.8991 6.86694 45.3101 6.95094 45.7001 7.11794C46.0911 7.28594 46.404 7.50894 46.6381 7.78794L46.111 8.31594C45.714 7.84094 45.167 7.60394 44.468 7.60394C43.836 7.60394 43.29 7.82594 42.829 8.26994C42.368 8.71394 42.1381 9.29094 42.1381 9.99994C42.1381 10.7089 42.368 11.2859 42.829 11.7299C43.29 12.1739 43.836 12.3959 44.468 12.3959C45.138 12.3959 45.6971 12.1729 46.1441 11.7259C46.4341 11.4349 46.602 11.0299 46.647 10.5109H44.468V9.78994H47.375C47.405 9.94694 47.418 10.0979 47.418 10.2429Z",
-            stroke: "white",
-            strokeWidth: "0.2",
-            strokeMiterlimit: "10"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M52.0281 7.737H49.2961V9.639H51.7601V10.36H49.2961V12.262H52.0281V13H48.5251V7H52.0281V7.737Z",
-            stroke: "white",
-            strokeWidth: "0.2",
-            strokeMiterlimit: "10"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M55.279 13H54.508V7.737H52.832V7H56.955V7.737H55.279V13Z", stroke: "white", strokeWidth: "0.2", strokeMiterlimit: "10" }),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M59.938 13V7H60.709V13H59.938Z", stroke: "white", strokeWidth: "0.2", strokeMiterlimit: "10" }),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M64.1281 13H63.3572V7.737H61.6812V7H65.8042V7.737H64.1281V13Z", stroke: "white", strokeWidth: "0.2", strokeMiterlimit: "10" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M73.6089 12.225C73.0189 12.831 72.2859 13.134 71.4089 13.134C70.5319 13.134 69.7989 12.831 69.2099 12.225C68.6199 11.619 68.3259 10.877 68.3259 9.99999C68.3259 9.12299 68.6199 8.38099 69.2099 7.77499C69.7989 7.16899 70.5319 6.86499 71.4089 6.86499C72.2809 6.86499 73.0129 7.16999 73.6049 7.77899C74.1969 8.38799 74.4929 9.12799 74.4929 9.99999C74.4929 10.877 74.1979 11.619 73.6089 12.225ZM69.7789 11.722C70.2229 12.172 70.7659 12.396 71.4089 12.396C72.0519 12.396 72.5959 12.171 73.0389 11.722C73.4829 11.272 73.7059 10.698 73.7059 9.99999C73.7059 9.30199 73.4829 8.72799 73.0389 8.27799C72.5959 7.82799 72.0519 7.60399 71.4089 7.60399C70.7659 7.60399 70.2229 7.82899 69.7789 8.27799C69.3359 8.72799 69.1129 9.30199 69.1129 9.99999C69.1129 10.698 69.3359 11.272 69.7789 11.722Z",
-            stroke: "white",
-            strokeWidth: "0.2",
-            strokeMiterlimit: "10"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M75.5749 13V7H76.513L79.429 11.667H79.4619L79.429 10.511V7H80.1999V13H79.3949L76.344 8.106H76.3109L76.344 9.262V13H75.5749Z",
-            stroke: "white",
-            strokeWidth: "0.2",
-            strokeMiterlimit: "10"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#filter0_ii_1303_2188)", children: [
-          /* @__PURE__ */ jsxRuntime.jsx(
-            "path",
-            {
-              d: "M10.4361 7.53803C10.1451 7.84603 9.97314 8.32403 9.97314 8.94303V31.059C9.97314 31.679 10.1451 32.156 10.4361 32.464L10.5101 32.536L22.8991 20.147V20.001V19.855L10.5101 7.46503L10.4361 7.53803Z",
-              fill: "url(#paint0_linear_1303_2188)"
-            }
-          ),
-          /* @__PURE__ */ jsxRuntime.jsx(
-            "path",
-            {
-              d: "M27.0279 24.278L22.8989 20.147V20.001V19.855L27.0289 15.725L27.1219 15.778L32.0149 18.558C33.4119 19.352 33.4119 20.651 32.0149 21.446L27.1219 24.226L27.0279 24.278Z",
-              fill: "url(#paint1_linear_1303_2188)"
-            }
-          ),
-          /* @__PURE__ */ jsxRuntime.jsx("g", { filter: "url(#filter1_i_1303_2188)", children: /* @__PURE__ */ jsxRuntime.jsx(
-            "path",
-            {
-              d: "M27.122 24.225L22.898 20.001L10.436 32.464C10.896 32.952 11.657 33.012 12.514 32.526L27.122 24.225Z",
-              fill: "url(#paint2_linear_1303_2188)"
-            }
-          ) }),
-          /* @__PURE__ */ jsxRuntime.jsx(
-            "path",
-            {
-              d: "M27.122 15.777L12.514 7.47701C11.657 6.99001 10.896 7.05101 10.436 7.53901L22.899 20.002L27.122 15.777Z",
-              fill: "url(#paint3_linear_1303_2188)"
-            }
-          )
-        ] }),
-        /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
-          /* @__PURE__ */ jsxRuntime.jsxs(
-            "filter",
-            {
-              id: "filter0_ii_1303_2188",
-              x: "9.97314",
-              y: "7.14093",
-              width: "23.0894",
-              height: "25.7207",
-              filterUnits: "userSpaceOnUse",
-              colorInterpolationFilters: "sRGB",
-              children: [
-                /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-                /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in: "SourceGraphic", in2: "BackgroundImageFix", result: "shape" }),
-                /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
-                /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "-0.15" }),
-                /* @__PURE__ */ jsxRuntime.jsx("feComposite", { in2: "hardAlpha", operator: "arithmetic", k2: "-1", k3: "1" }),
-                /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 0" }),
-                /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "shape", result: "effect1_innerShadow_1303_2188" }),
-                /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
-                /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "0.15" }),
-                /* @__PURE__ */ jsxRuntime.jsx("feComposite", { in2: "hardAlpha", operator: "arithmetic", k2: "-1", k3: "1" }),
-                /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0" }),
-                /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "effect1_innerShadow_1303_2188", result: "effect2_innerShadow_1303_2188" })
-              ]
-            }
-          ),
-          /* @__PURE__ */ jsxRuntime.jsxs(
-            "filter",
-            {
-              id: "filter1_i_1303_2188",
-              x: "10.436",
-              y: "20.001",
-              width: "16.686",
-              height: "12.8607",
-              filterUnits: "userSpaceOnUse",
-              colorInterpolationFilters: "sRGB",
-              children: [
-                /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-                /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in: "SourceGraphic", in2: "BackgroundImageFix", result: "shape" }),
-                /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
-                /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "-0.15" }),
-                /* @__PURE__ */ jsxRuntime.jsx("feComposite", { in2: "hardAlpha", operator: "arithmetic", k2: "-1", k3: "1" }),
-                /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.08 0" }),
-                /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "shape", result: "effect1_innerShadow_1303_2188" })
-              ]
-            }
-          ),
-          /* @__PURE__ */ jsxRuntime.jsxs("linearGradient", { id: "paint0_linear_1303_2188", x1: "21.8009", y1: "8.70903", x2: "5.01895", y2: "25.491", gradientUnits: "userSpaceOnUse", children: [
-            /* @__PURE__ */ jsxRuntime.jsx("stop", { stopColor: "#00A0FF" }),
-            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.0066", stopColor: "#00A1FF" }),
-            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.2601", stopColor: "#00BEFF" }),
-            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.5122", stopColor: "#00D2FF" }),
-            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.7604", stopColor: "#00DFFF" }),
-            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "1", stopColor: "#00E3FF" })
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsxs("linearGradient", { id: "paint1_linear_1303_2188", x1: "33.8334", y1: "20.001", x2: "9.63753", y2: "20.001", gradientUnits: "userSpaceOnUse", children: [
-            /* @__PURE__ */ jsxRuntime.jsx("stop", { stopColor: "#FFE000" }),
-            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.4087", stopColor: "#FFBD00" }),
-            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.7754", stopColor: "#FFA500" }),
-            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "1", stopColor: "#FF9C00" })
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsxs("linearGradient", { id: "paint2_linear_1303_2188", x1: "24.8281", y1: "22.2949", x2: "2.06964", y2: "45.0534", gradientUnits: "userSpaceOnUse", children: [
-            /* @__PURE__ */ jsxRuntime.jsx("stop", { stopColor: "#FF3A44" }),
-            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "1", stopColor: "#C31162" })
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsxs("linearGradient", { id: "paint3_linear_1303_2188", x1: "7.29743", y1: "0.176806", x2: "17.4597", y2: "10.3391", gradientUnits: "userSpaceOnUse", children: [
-            /* @__PURE__ */ jsxRuntime.jsx("stop", { stopColor: "#32A071" }),
-            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.0685", stopColor: "#2DA771" }),
-            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.4762", stopColor: "#15CF74" }),
-            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.8009", stopColor: "#06E775" }),
-            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "1", stopColor: "#00F076" })
-          ] })
-        ] })
-      ] })
-    }
-  );
-};
-var GooglePlayWhiteButton = ({ size = "md", ...props }) => {
-  return /* @__PURE__ */ jsxRuntime.jsx(
-    "a",
-    {
-      "aria-label": "Get it on Google Play",
-      href: "#",
-      ...props,
-      className: cx(
-        "rounded-[7px] bg-black ring-1 ring-app-store-badge-border outline-focus-ring ring-inset focus-visible:outline-2 focus-visible:outline-offset-2",
-        props.className
-      ),
-      children: /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: size === "md" ? 135 : 149, height: size === "md" ? 40 : 44, viewBox: "0 0 135 40", fill: "none", children: [
-        /* @__PURE__ */ jsxRuntime.jsx("rect", { x: "0.5", y: "0.5", width: "134", height: "39", rx: "6.5", stroke: "white" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M68.136 21.7509C65.784 21.7509 63.867 23.5399 63.867 26.0039C63.867 28.4529 65.784 30.2569 68.136 30.2569C70.489 30.2569 72.406 28.4529 72.406 26.0039C72.405 23.5399 70.488 21.7509 68.136 21.7509ZM68.136 28.5829C66.847 28.5829 65.736 27.5199 65.736 26.0049C65.736 24.4739 66.848 23.4269 68.136 23.4269C69.425 23.4269 70.536 24.4739 70.536 26.0049C70.536 27.5189 69.425 28.5829 68.136 28.5829ZM58.822 21.7509C56.47 21.7509 54.553 23.5399 54.553 26.0039C54.553 28.4529 56.47 30.2569 58.822 30.2569C61.175 30.2569 63.092 28.4529 63.092 26.0039C63.092 23.5399 61.175 21.7509 58.822 21.7509ZM58.822 28.5829C57.533 28.5829 56.422 27.5199 56.422 26.0049C56.422 24.4739 57.534 23.4269 58.822 23.4269C60.111 23.4269 61.222 24.4739 61.222 26.0049C61.223 27.5189 60.111 28.5829 58.822 28.5829ZM47.744 23.0569V24.8609H52.062C51.933 25.8759 51.595 26.6169 51.079 27.1319C50.451 27.7599 49.468 28.4529 47.744 28.4529C45.086 28.4529 43.008 26.3099 43.008 23.6519C43.008 20.9939 45.086 18.8509 47.744 18.8509C49.178 18.8509 50.225 19.4149 50.998 20.1399L52.271 18.8669C51.191 17.8359 49.758 17.0469 47.744 17.0469C44.103 17.0469 41.042 20.0109 41.042 23.6519C41.042 27.2929 44.103 30.2569 47.744 30.2569C49.709 30.2569 51.192 29.6119 52.351 28.4039C53.543 27.2119 53.914 25.5359 53.914 24.1829C53.914 23.7649 53.882 23.3779 53.817 23.0559H47.744V23.0569ZM93.052 24.4579C92.698 23.5079 91.618 21.7509 89.411 21.7509C87.22 21.7509 85.399 23.4749 85.399 26.0039C85.399 28.3879 87.204 30.2569 89.62 30.2569C91.569 30.2569 92.697 29.0649 93.165 28.3719L91.715 27.4049C91.232 28.1139 90.571 28.5809 89.62 28.5809C88.67 28.5809 87.993 28.1459 87.558 27.2919L93.245 24.9399L93.052 24.4579ZM87.252 25.8759C87.204 24.2319 88.525 23.3949 89.476 23.3949C90.217 23.3949 90.845 23.7659 91.055 24.2969L87.252 25.8759ZM82.629 29.9999H84.497V17.4989H82.629V29.9999ZM79.567 22.7019H79.503C79.084 22.2019 78.278 21.7509 77.264 21.7509C75.137 21.7509 73.188 23.6199 73.188 26.0209C73.188 28.4049 75.137 30.2579 77.264 30.2579C78.279 30.2579 79.084 29.8069 79.503 29.2919H79.567V29.9039C79.567 31.5309 78.697 32.4009 77.296 32.4009C76.152 32.4009 75.443 31.5799 75.153 30.8869L73.526 31.5639C73.993 32.6909 75.233 34.0769 77.296 34.0769C79.487 34.0769 81.34 32.7879 81.34 29.6459V22.0099H79.568V22.7019H79.567ZM77.425 28.5829C76.136 28.5829 75.057 27.5029 75.057 26.0209C75.057 24.5219 76.136 23.4269 77.425 23.4269C78.697 23.4269 79.696 24.5219 79.696 26.0209C79.696 27.5029 78.697 28.5829 77.425 28.5829ZM101.806 17.4989H97.335V29.9999H99.2V25.2639H101.805C103.873 25.2639 105.907 23.7669 105.907 21.3819C105.907 18.9969 103.874 17.4989 101.806 17.4989ZM101.854 23.5239H99.2V19.2389H101.854C103.249 19.2389 104.041 20.3939 104.041 21.3819C104.041 22.3499 103.249 23.5239 101.854 23.5239ZM113.386 21.7289C112.035 21.7289 110.636 22.3239 110.057 23.6429L111.713 24.3339C112.067 23.6429 112.727 23.4169 113.418 23.4169C114.383 23.4169 115.364 23.9959 115.38 25.0249V25.1539C115.042 24.9609 114.318 24.6719 113.434 24.6719C111.649 24.6719 109.831 25.6529 109.831 27.4859C109.831 29.1589 111.295 30.2359 112.935 30.2359C114.189 30.2359 114.881 29.6729 115.315 29.0129H115.379V29.9779H117.181V25.1849C117.182 22.9669 115.524 21.7289 113.386 21.7289ZM113.16 28.5799C112.55 28.5799 111.697 28.2739 111.697 27.5179C111.697 26.5529 112.759 26.1829 113.676 26.1829C114.495 26.1829 114.882 26.3599 115.38 26.6009C115.235 27.7599 114.238 28.5799 113.16 28.5799ZM123.743 22.0019L121.604 27.4219H121.54L119.32 22.0019H117.31L120.639 29.5769L118.741 33.7909H120.687L125.818 22.0019H123.743ZM106.937 29.9999H108.802V17.4989H106.937V29.9999Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M47.418 10.2432C47.418 11.0812 47.1701 11.7482 46.673 12.2462C46.109 12.8382 45.3731 13.1342 44.4691 13.1342C43.6031 13.1342 42.8661 12.8342 42.2611 12.2342C41.6551 11.6332 41.3521 10.8892 41.3521 10.0012C41.3521 9.11219 41.6551 8.36819 42.2611 7.76819C42.8661 7.16719 43.6031 6.86719 44.4691 6.86719C44.8991 6.86719 45.3101 6.95119 45.7001 7.11819C46.0911 7.28619 46.404 7.50919 46.6381 7.78819L46.111 8.31619C45.714 7.84119 45.167 7.60419 44.468 7.60419C43.836 7.60419 43.29 7.82619 42.829 8.27019C42.368 8.71419 42.1381 9.29119 42.1381 10.0002C42.1381 10.7092 42.368 11.2862 42.829 11.7302C43.29 12.1742 43.836 12.3962 44.468 12.3962C45.138 12.3962 45.6971 12.1732 46.1441 11.7262C46.4341 11.4352 46.602 11.0302 46.647 10.5112H44.468V9.79019H47.375C47.405 9.94719 47.418 10.0982 47.418 10.2432Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M52.0281 7.73724H49.2961V9.63924H51.7601V10.3602H49.2961V12.2622H52.0281V13.0002H48.5251V7.00024H52.0281V7.73724Z", fill: "white" }),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M55.279 13.0002H54.508V7.73724H52.832V7.00024H56.955V7.73724H55.279V13.0002Z", fill: "white" }),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M59.938 13.0002V7.00024H60.709V13.0002H59.938Z", fill: "white" }),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M64.1281 13.0002H63.3572V7.73724H61.6812V7.00024H65.8042V7.73724H64.1281V13.0002Z", fill: "white" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M73.6089 12.2252C73.0189 12.8312 72.2859 13.1342 71.4089 13.1342C70.5319 13.1342 69.7989 12.8312 69.2099 12.2252C68.6199 11.6192 68.3259 10.8772 68.3259 10.0002C68.3259 9.12323 68.6199 8.38123 69.2099 7.77523C69.7989 7.16923 70.5319 6.86523 71.4089 6.86523C72.2809 6.86523 73.0129 7.17023 73.6049 7.77923C74.1969 8.38823 74.4929 9.12823 74.4929 10.0002C74.4929 10.8772 74.1979 11.6192 73.6089 12.2252ZM69.7789 11.7222C70.2229 12.1722 70.7659 12.3962 71.4089 12.3962C72.0519 12.3962 72.5959 12.1712 73.0389 11.7222C73.4829 11.2722 73.7059 10.6982 73.7059 10.0002C73.7059 9.30223 73.4829 8.72823 73.0389 8.27823C72.5959 7.82823 72.0519 7.60423 71.4089 7.60423C70.7659 7.60423 70.2229 7.82923 69.7789 8.27823C69.3359 8.72823 69.1129 9.30223 69.1129 10.0002C69.1129 10.6982 69.3359 11.2722 69.7789 11.7222Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M75.5749 13.0002V7.00024H76.513L79.429 11.6672H79.4619L79.429 10.5112V7.00024H80.1999V13.0002H79.3949L76.344 8.10625H76.3109L76.344 9.26224V13.0002H75.5749Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M47.418 10.2432C47.418 11.0812 47.1701 11.7482 46.673 12.2462C46.109 12.8382 45.3731 13.1342 44.4691 13.1342C43.6031 13.1342 42.8661 12.8342 42.2611 12.2342C41.6551 11.6332 41.3521 10.8892 41.3521 10.0012C41.3521 9.11219 41.6551 8.36819 42.2611 7.76819C42.8661 7.16719 43.6031 6.86719 44.4691 6.86719C44.8991 6.86719 45.3101 6.95119 45.7001 7.11819C46.0911 7.28619 46.404 7.50919 46.6381 7.78819L46.111 8.31619C45.714 7.84119 45.167 7.60419 44.468 7.60419C43.836 7.60419 43.29 7.82619 42.829 8.27019C42.368 8.71419 42.1381 9.29119 42.1381 10.0002C42.1381 10.7092 42.368 11.2862 42.829 11.7302C43.29 12.1742 43.836 12.3962 44.468 12.3962C45.138 12.3962 45.6971 12.1732 46.1441 11.7262C46.4341 11.4352 46.602 11.0302 46.647 10.5112H44.468V9.79019H47.375C47.405 9.94719 47.418 10.0982 47.418 10.2432Z",
-            stroke: "white",
-            strokeWidth: "0.2",
-            strokeMiterlimit: "10"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M52.0281 7.73724H49.2961V9.63924H51.7601V10.3602H49.2961V12.2622H52.0281V13.0002H48.5251V7.00024H52.0281V7.73724Z",
-            stroke: "white",
-            strokeWidth: "0.2",
-            strokeMiterlimit: "10"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M55.279 13.0002H54.508V7.73724H52.832V7.00024H56.955V7.73724H55.279V13.0002Z", stroke: "white", strokeWidth: "0.2", strokeMiterlimit: "10" }),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M59.938 13.0002V7.00024H60.709V13.0002H59.938Z", stroke: "white", strokeWidth: "0.2", strokeMiterlimit: "10" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M64.1281 13.0002H63.3572V7.73724H61.6812V7.00024H65.8042V7.73724H64.1281V13.0002Z",
-            stroke: "white",
-            strokeWidth: "0.2",
-            strokeMiterlimit: "10"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M73.6089 12.2252C73.0189 12.8312 72.2859 13.1342 71.4089 13.1342C70.5319 13.1342 69.7989 12.8312 69.2099 12.2252C68.6199 11.6192 68.3259 10.8772 68.3259 10.0002C68.3259 9.12323 68.6199 8.38123 69.2099 7.77523C69.7989 7.16923 70.5319 6.86523 71.4089 6.86523C72.2809 6.86523 73.0129 7.17023 73.6049 7.77923C74.1969 8.38823 74.4929 9.12823 74.4929 10.0002C74.4929 10.8772 74.1979 11.6192 73.6089 12.2252ZM69.7789 11.7222C70.2229 12.1722 70.7659 12.3962 71.4089 12.3962C72.0519 12.3962 72.5959 12.1712 73.0389 11.7222C73.4829 11.2722 73.7059 10.6982 73.7059 10.0002C73.7059 9.30223 73.4829 8.72823 73.0389 8.27823C72.5959 7.82823 72.0519 7.60423 71.4089 7.60423C70.7659 7.60423 70.2229 7.82923 69.7789 8.27823C69.3359 8.72823 69.1129 9.30223 69.1129 10.0002C69.1129 10.6982 69.3359 11.2722 69.7789 11.7222Z",
-            stroke: "white",
-            strokeWidth: "0.2",
-            strokeMiterlimit: "10"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M75.5749 13.0002V7.00024H76.513L79.429 11.6672H79.4619L79.429 10.5112V7.00024H80.1999V13.0002H79.3949L76.344 8.10625H76.3109L76.344 9.26224V13.0002H75.5749Z",
-            stroke: "white",
-            strokeWidth: "0.2",
-            strokeMiterlimit: "10"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            fillRule: "evenodd",
-            clipRule: "evenodd",
-            d: "M10.1565 7.96617C10.0384 8.23367 9.97314 8.56144 9.97314 8.94269V31.0587C9.97314 31.4408 10.0385 31.7686 10.1567 32.036L22.1907 20.0003L10.1565 7.96617ZM10.8517 32.7552C11.2978 32.9461 11.8797 32.8855 12.5141 32.5257L26.6712 24.4809L22.8978 20.7074L10.8517 32.7552ZM27.5737 23.9691L32.0151 21.4457C33.4121 20.6507 33.4121 19.3517 32.0151 18.5577L27.5717 16.0328L23.6048 20.0003L27.5737 23.9691ZM26.6699 15.5204L12.5141 7.4767C11.8796 7.11612 11.2977 7.05596 10.8516 7.2471L22.8977 19.2932L26.6699 15.5204Z",
-            fill: "white"
-          }
-        )
-      ] })
-    }
-  );
-};
-var AppStoreButton = ({ size = "md", ...props }) => {
-  return /* @__PURE__ */ jsxRuntime.jsx(
-    "a",
-    {
-      "aria-label": "Download on the App Store",
-      href: "#",
-      ...props,
-      className: cx(
-        "rounded-[7px] bg-black ring-1 ring-app-store-badge-border outline-focus-ring ring-inset focus-visible:outline-2 focus-visible:outline-offset-2",
-        props.className
-      ),
-      children: /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: size === "md" ? 120 : 132, height: size === "md" ? 40 : 44, viewBox: "0 0 120 40", fill: "none", children: [
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M81.5257 19.2009V21.4919H80.0896V22.9944H81.5257V28.0994C81.5257 29.8425 82.3143 30.5398 84.2981 30.5398C84.6468 30.5398 84.9788 30.4983 85.2693 30.4485V28.9626C85.0203 28.9875 84.8626 29.0041 84.5887 29.0041C83.7005 29.0041 83.3104 28.5891 83.3104 27.6428V22.9944H85.2693V21.4919H83.3104V19.2009H81.5257Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M90.3232 30.6643C92.9628 30.6643 94.5815 28.8962 94.5815 25.9661C94.5815 23.0525 92.9545 21.2761 90.3232 21.2761C87.6835 21.2761 86.0566 23.0525 86.0566 25.9661C86.0566 28.8962 87.6752 30.6643 90.3232 30.6643ZM90.3232 29.0789C88.7709 29.0789 87.8994 27.9416 87.8994 25.9661C87.8994 24.0071 88.7709 22.8616 90.3232 22.8616C91.8671 22.8616 92.747 24.0071 92.747 25.9661C92.747 27.9333 91.8671 29.0789 90.3232 29.0789Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M95.9664 30.49H97.7511V25.1526C97.7511 23.8826 98.7056 23.0276 100.059 23.0276C100.374 23.0276 100.905 23.0857 101.055 23.1355V21.3757C100.864 21.3259 100.524 21.301 100.258 21.301C99.0792 21.301 98.0748 21.9485 97.8175 22.8367H97.6846V21.4504H95.9664V30.49Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M105.486 22.7952C106.806 22.7952 107.669 23.7165 107.711 25.136H103.145C103.245 23.7248 104.166 22.7952 105.486 22.7952ZM107.702 28.0496C107.37 28.7551 106.632 29.1453 105.552 29.1453C104.125 29.1453 103.203 28.1409 103.145 26.5554V26.4558H109.529V25.8332C109.529 22.9944 108.009 21.2761 105.494 21.2761C102.946 21.2761 101.327 23.1106 101.327 25.9993C101.327 28.8879 102.913 30.6643 105.503 30.6643C107.57 30.6643 109.014 29.6682 109.421 28.0496H107.702Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M69.8221 27.1518C69.9598 29.3715 71.8095 30.7911 74.5626 30.7911C77.505 30.7911 79.3462 29.3027 79.3462 26.9281C79.3462 25.0612 78.2966 24.0287 75.7499 23.4351L74.382 23.0996C72.7645 22.721 72.1106 22.2134 72.1106 21.3272C72.1106 20.2088 73.1259 19.4775 74.6487 19.4775C76.0941 19.4775 77.0921 20.1916 77.2727 21.3358H79.1483C79.0365 19.2452 77.1953 17.774 74.6745 17.774C71.9644 17.774 70.1576 19.2452 70.1576 21.4563C70.1576 23.2802 71.1815 24.3643 73.427 24.8891L75.0272 25.2763C76.6705 25.6634 77.3932 26.2312 77.3932 27.1776C77.3932 28.2789 76.2575 29.079 74.7089 29.079C73.0484 29.079 71.8955 28.3305 71.7321 27.1518H69.8221Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M51.3348 21.301C50.1063 21.301 49.0437 21.9153 48.4959 22.9446H48.3631V21.4504H46.6448V33.4949H48.4295V29.1204H48.5706C49.0437 30.0749 50.0647 30.6394 51.3514 30.6394C53.6341 30.6394 55.0867 28.8381 55.0867 25.9661C55.0867 23.094 53.6341 21.301 51.3348 21.301ZM50.8284 29.0373C49.3343 29.0373 48.3963 27.8586 48.3963 25.9744C48.3963 24.0818 49.3343 22.9031 50.8367 22.9031C52.3475 22.9031 53.2522 24.0569 53.2522 25.9661C53.2522 27.8835 52.3475 29.0373 50.8284 29.0373Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M61.3316 21.301C60.103 21.301 59.0405 21.9153 58.4927 22.9446H58.3599V21.4504H56.6416V33.4949H58.4263V29.1204H58.5674C59.0405 30.0749 60.0615 30.6394 61.3482 30.6394C63.6309 30.6394 65.0835 28.8381 65.0835 25.9661C65.0835 23.094 63.6309 21.301 61.3316 21.301ZM60.8252 29.0373C59.3311 29.0373 58.3931 27.8586 58.3931 25.9744C58.3931 24.0818 59.3311 22.9031 60.8335 22.9031C62.3443 22.9031 63.249 24.0569 63.249 25.9661C63.249 27.8835 62.3443 29.0373 60.8252 29.0373Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M43.4428 30.49H45.4905L41.008 18.0751H38.9346L34.4521 30.49H36.431L37.5752 27.1948H42.3072L43.4428 30.49ZM39.8724 20.3292H40.0186L41.8168 25.5774H38.0656L39.8724 20.3292Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M35.6514 8.71094V14.7H37.8137C39.5984 14.7 40.6318 13.6001 40.6318 11.6868C40.6318 9.80249 39.5901 8.71094 37.8137 8.71094H35.6514ZM36.5811 9.55762H37.71C38.9509 9.55762 39.6855 10.3462 39.6855 11.6992C39.6855 13.073 38.9634 13.8533 37.71 13.8533H36.5811V9.55762Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M43.7969 14.7871C45.1167 14.7871 45.9261 13.9031 45.9261 12.438C45.9261 10.9812 45.1126 10.093 43.7969 10.093C42.4771 10.093 41.6636 10.9812 41.6636 12.438C41.6636 13.9031 42.4729 14.7871 43.7969 14.7871ZM43.7969 13.9944C43.0208 13.9944 42.585 13.4258 42.585 12.438C42.585 11.4585 43.0208 10.8857 43.7969 10.8857C44.5689 10.8857 45.0088 11.4585 45.0088 12.438C45.0088 13.4216 44.5689 13.9944 43.7969 13.9944Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M52.8182 10.1802H51.9259L51.1207 13.6292H51.0501L50.1205 10.1802H49.2655L48.3358 13.6292H48.2694L47.4601 10.1802H46.5553L47.8004 14.7H48.7176L49.6473 11.3713H49.7179L50.6517 14.7H51.5772L52.8182 10.1802Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M53.8458 14.7H54.7382V12.0562C54.7382 11.3506 55.1574 10.9106 55.8173 10.9106C56.4772 10.9106 56.7926 11.2717 56.7926 11.998V14.7H57.685V11.7739C57.685 10.699 57.1288 10.093 56.1203 10.093C55.4396 10.093 54.9914 10.396 54.7714 10.8982H54.705V10.1802H53.8458V14.7Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M59.0903 14.7H59.9826V8.41626H59.0903V14.7Z", fill: "white" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M63.3386 14.7871C64.6584 14.7871 65.4678 13.9031 65.4678 12.438C65.4678 10.9812 64.6543 10.093 63.3386 10.093C62.0188 10.093 61.2053 10.9812 61.2053 12.438C61.2053 13.9031 62.0146 14.7871 63.3386 14.7871ZM63.3386 13.9944C62.5625 13.9944 62.1267 13.4258 62.1267 12.438C62.1267 11.4585 62.5625 10.8857 63.3386 10.8857C64.1106 10.8857 64.5505 11.4585 64.5505 12.438C64.5505 13.4216 64.1106 13.9944 63.3386 13.9944Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M68.1265 14.0234C67.6409 14.0234 67.2881 13.7869 67.2881 13.3801C67.2881 12.9817 67.5704 12.77 68.1929 12.7285L69.2969 12.658V13.0356C69.2969 13.5959 68.7989 14.0234 68.1265 14.0234ZM67.8982 14.7747C68.4917 14.7747 68.9856 14.5173 69.2554 14.0649H69.326V14.7H70.1851V11.6121C70.1851 10.6575 69.5459 10.093 68.4129 10.093C67.3877 10.093 66.6573 10.5911 66.566 11.3672H67.4292C67.5289 11.0476 67.8733 10.865 68.3714 10.865C68.9815 10.865 69.2969 11.1348 69.2969 11.6121V12.0022L68.0726 12.0728C66.9976 12.1392 66.3916 12.6082 66.3916 13.4216C66.3916 14.2476 67.0267 14.7747 67.8982 14.7747Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M73.2132 14.7747C73.8358 14.7747 74.3629 14.48 74.6327 13.9861H74.7032V14.7H75.5582V8.41626H74.6659V10.8982H74.5995C74.3546 10.4001 73.8316 10.1055 73.2132 10.1055C72.0719 10.1055 71.3373 11.0103 71.3373 12.438C71.3373 13.8699 72.0636 14.7747 73.2132 14.7747ZM73.4664 10.9065C74.2135 10.9065 74.6825 11.5 74.6825 12.4421C74.6825 13.3884 74.2176 13.9736 73.4664 13.9736C72.711 13.9736 72.2586 13.3967 72.2586 12.438C72.2586 11.4875 72.7152 10.9065 73.4664 10.9065Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M81.3447 14.7871C82.6645 14.7871 83.4738 13.9031 83.4738 12.438C83.4738 10.9812 82.6604 10.093 81.3447 10.093C80.0249 10.093 79.2114 10.9812 79.2114 12.438C79.2114 13.9031 80.0207 14.7871 81.3447 14.7871ZM81.3447 13.9944C80.5686 13.9944 80.1328 13.4258 80.1328 12.438C80.1328 11.4585 80.5686 10.8857 81.3447 10.8857C82.1166 10.8857 82.5566 11.4585 82.5566 12.438C82.5566 13.4216 82.1166 13.9944 81.3447 13.9944Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M84.655 14.7H85.5474V12.0562C85.5474 11.3506 85.9666 10.9106 86.6265 10.9106C87.2864 10.9106 87.6018 11.2717 87.6018 11.998V14.7H88.4941V11.7739C88.4941 10.699 87.938 10.093 86.9294 10.093C86.2488 10.093 85.8005 10.396 85.5806 10.8982H85.5142V10.1802H84.655V14.7Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M92.6039 9.05542V10.2009H91.8858V10.9521H92.6039V13.5046C92.6039 14.3762 92.9981 14.7249 93.9901 14.7249C94.1644 14.7249 94.3304 14.7041 94.4757 14.6792V13.9363C94.3512 13.9487 94.2723 13.957 94.1353 13.957C93.6913 13.957 93.4962 13.7495 93.4962 13.2764V10.9521H94.4757V10.2009H93.4962V9.05542H92.6039Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M95.6735 14.7H96.5658V12.0603C96.5658 11.3755 96.9726 10.9148 97.703 10.9148C98.3339 10.9148 98.6701 11.28 98.6701 12.0022V14.7H99.5624V11.7822C99.5624 10.7073 98.9689 10.0972 98.006 10.0972C97.3253 10.0972 96.848 10.4001 96.6281 10.9065H96.5575V8.41626H95.6735V14.7Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M102.781 10.8525C103.441 10.8525 103.873 11.3132 103.894 12.0229H101.611C101.661 11.3174 102.122 10.8525 102.781 10.8525ZM103.89 13.4797C103.724 13.8325 103.354 14.0276 102.815 14.0276C102.101 14.0276 101.64 13.5254 101.611 12.7327V12.6829H104.803V12.3716C104.803 10.9521 104.043 10.093 102.786 10.093C101.511 10.093 100.702 11.0103 100.702 12.4546C100.702 13.8989 101.495 14.7871 102.79 14.7871C103.823 14.7871 104.545 14.2891 104.749 13.4797H103.89Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M24.769 20.3008C24.7907 18.6198 25.6934 17.0292 27.1256 16.1488C26.2221 14.8584 24.7088 14.0403 23.1344 13.9911C21.4552 13.8148 19.8272 14.9959 18.9715 14.9959C18.0992 14.9959 16.7817 14.0086 15.363 14.0378C13.5137 14.0975 11.7898 15.1489 10.8901 16.7656C8.95607 20.1141 10.3987 25.0351 12.2513 27.7417C13.1782 29.0671 14.2615 30.5475 15.6789 30.495C17.066 30.4375 17.584 29.6105 19.2583 29.6105C20.9171 29.6105 21.4031 30.495 22.8493 30.4616C24.3377 30.4375 25.2754 29.1304 26.1698 27.7925C26.8358 26.8481 27.3483 25.8044 27.6882 24.7C25.9391 23.9602 24.771 22.2 24.769 20.3008Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M22.0373 12.2111C22.8489 11.2369 23.2487 9.98469 23.1518 8.72046C21.912 8.85068 20.7668 9.44324 19.9443 10.3801C19.14 11.2954 18.7214 12.5255 18.8006 13.7415C20.0408 13.7542 21.2601 13.1777 22.0373 12.2111Z",
-            fill: "white"
-          }
-        )
-      ] })
-    }
-  );
-};
-var GalaxyStoreButton = ({ size = "md", ...props }) => {
-  return /* @__PURE__ */ jsxRuntime.jsx(
-    "a",
-    {
-      "aria-label": "Available on Galaxy Store",
-      href: "#",
-      ...props,
-      className: cx(
-        "rounded-[7px] bg-black ring-1 ring-app-store-badge-border outline-focus-ring ring-inset focus-visible:outline-2 focus-visible:outline-offset-2",
-        props.className
-      ),
-      children: /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: size === "md" ? 147 : 162, height: size === "md" ? 40 : 44, viewBox: "0 0 147 40", fill: "none", children: [
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M64.7516 20.3987H66.7715V31.3885H64.7516V20.3987Z", fill: "white" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M42.5 25.9699C42.5 22.8811 44.8314 20.4009 48.039 20.4009C50.2816 20.4009 52.0489 21.5444 52.9695 23.1779L51.1875 24.2473C50.5193 23.0146 49.4799 22.3611 48.054 22.3611C46.0343 22.3611 44.5047 23.9946 44.5047 25.9699C44.5047 27.9745 46.0196 29.5786 48.1281 29.5786C49.7469 29.5786 50.8757 28.6578 51.2616 27.2322H47.8017V25.3017H53.4298V26.1037C53.4298 29.0289 51.3657 31.5392 48.1281 31.5392C44.7423 31.5392 42.5 28.9695 42.5 25.9699Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M54.3525 27.0543C54.3525 24.1732 56.4613 22.525 58.6592 22.525C59.8027 22.525 60.8274 22.9999 61.4512 23.7426V22.7032H63.4558V31.3907H61.4512V30.2616C60.8124 31.0636 59.773 31.5689 58.6295 31.5689C56.5354 31.5689 54.3525 29.8904 54.3525 27.0543ZM61.555 27.0246C61.555 25.5543 60.4412 24.3514 58.9562 24.3514C57.4713 24.3514 56.3278 25.5249 56.3278 27.0246C56.3278 28.539 57.4713 29.7272 58.9562 29.7272C60.4412 29.7272 61.555 28.5243 61.555 27.0246Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M67.7938 27.0543C67.7938 24.1732 69.9026 22.525 72.1005 22.525C73.244 22.525 74.2686 22.9999 74.8925 23.7426V22.7032H76.8971V31.3907H74.8925V30.2616C74.2539 31.0636 73.2146 31.5689 72.0707 31.5689C69.977 31.5689 67.7938 29.8904 67.7938 27.0543ZM74.9966 27.0246C74.9966 25.5543 73.8828 24.3514 72.3981 24.3514C70.9128 24.3514 69.7693 25.5249 69.7693 27.0246C69.7693 28.539 70.9128 29.7272 72.3981 29.7272C73.8825 29.7272 74.9966 28.5243 74.9966 27.0246Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M80.8048 26.9652L77.6566 22.7032H80.1072L82.0818 25.4652L84.0424 22.7032H86.4182L83.2994 26.9949L86.6261 31.3907H84.1759L82.0524 28.4949L79.988 31.3907H77.5375L80.8048 26.9652Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M90.3846 30.9598L86.8206 22.7029H88.9588L91.3796 28.554L93.6663 22.7029H95.7757L90.5926 35.4H88.5582L90.3846 30.9598Z", fill: "white" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M99.8907 29.5936L101.732 28.1384C102.282 29.074 103.128 29.6083 104.108 29.6083C105.178 29.6083 105.757 28.911 105.757 28.1531C105.757 27.2325 104.658 26.9505 103.499 26.594C102.044 26.1334 100.426 25.5693 100.426 23.5049C100.426 21.7676 101.94 20.4012 104.019 20.4012C105.772 20.4012 106.781 21.0697 107.658 21.9756L105.994 23.2376C105.534 22.5547 104.895 22.1982 104.034 22.1982C103.054 22.1982 102.519 22.7329 102.519 23.4305C102.519 24.292 103.559 24.5743 104.732 24.9605C106.203 25.4355 107.866 26.089 107.866 28.1681C107.866 29.8757 106.499 31.5395 104.123 31.5395C102.163 31.5392 100.871 30.7071 99.8907 29.5936Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M108.03 22.7029H109.515V21.3812L111.535 20V22.7029H113.302V24.4999H111.535V27.7519C111.535 29.2669 111.743 29.5045 113.302 29.5045V31.3904H113.02C110.332 31.3904 109.515 30.5292 109.515 27.7672V24.4999H108.03L108.03 22.7029Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M113.838 27.0543C113.838 24.5296 115.827 22.5247 118.337 22.5247C120.832 22.5247 122.837 24.5296 122.837 27.0543C122.837 29.5639 120.832 31.5689 118.337 31.5689C115.827 31.5689 113.838 29.5639 113.838 27.0543ZM120.862 27.0543C120.862 25.599 119.747 24.4108 118.337 24.4108C116.896 24.4108 115.812 25.599 115.812 27.0543C115.812 28.4949 116.896 29.6828 118.337 29.6828C119.747 29.6828 120.862 28.4949 120.862 27.0543Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M125.853 22.7029V23.9949C126.254 23.1335 126.981 22.7029 128.08 22.7029C128.704 22.7029 129.223 22.8514 129.61 23.0741L128.852 24.9749C128.555 24.782 128.214 24.6334 127.649 24.6334C126.491 24.6334 125.867 25.2573 125.867 26.7569V31.3904H123.862V22.7029H125.853Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M129.834 27.069C129.834 24.5296 131.808 22.5247 134.348 22.5247C136.932 22.5247 138.818 24.4255 138.818 26.9949V27.7519H131.749C132.017 28.9701 132.997 29.8016 134.423 29.8016C135.536 29.8016 136.413 29.1928 136.828 28.2719L138.477 29.2222C137.719 30.6186 136.353 31.5686 134.423 31.5686C131.69 31.5686 129.834 29.5786 129.834 27.069ZM131.853 26.074H136.784C136.487 24.9158 135.596 24.292 134.348 24.292C133.145 24.292 132.21 25.0196 131.853 26.074Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M46.6986 13.974H43.9018L43.3866 15.4H42.5034L44.8218 9.0244H45.7878L48.097 15.4H47.2138L46.6986 13.974ZM46.4594 13.2932L45.3002 10.0548L44.141 13.2932H46.4594Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M50.4322 14.6272L51.9962 10.3584H52.8886L50.9106 15.4H49.9354L47.9574 10.3584H48.859L50.4322 14.6272Z", fill: "white" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M53.4917 12.8608C53.4917 12.3456 53.5959 11.8948 53.8045 11.5084C54.013 11.1159 54.2982 10.8123 54.6601 10.5976C55.0281 10.3829 55.4359 10.2756 55.8837 10.2756C56.3253 10.2756 56.7086 10.3707 57.0337 10.5608C57.3587 10.7509 57.601 10.9901 57.7605 11.2784V10.3584H58.6069V15.4H57.7605V14.4616C57.5949 14.756 57.3465 15.0013 57.0153 15.1976C56.6902 15.3877 56.3099 15.4828 55.8745 15.4828C55.4267 15.4828 55.0219 15.3724 54.6601 15.1516C54.2982 14.9308 54.013 14.6211 53.8045 14.2224C53.5959 13.8237 53.4917 13.3699 53.4917 12.8608ZM57.7605 12.87C57.7605 12.4897 57.6838 12.1585 57.5305 11.8764C57.3771 11.5943 57.1686 11.3796 56.9049 11.2324C56.6473 11.0791 56.3621 11.0024 56.0493 11.0024C55.7365 11.0024 55.4513 11.076 55.1937 11.2232C54.9361 11.3704 54.7306 11.5851 54.5773 11.8672C54.4239 12.1493 54.3473 12.4805 54.3473 12.8608C54.3473 13.2472 54.4239 13.5845 54.5773 13.8728C54.7306 14.1549 54.9361 14.3727 55.1937 14.526C55.4513 14.6732 55.7365 14.7468 56.0493 14.7468C56.3621 14.7468 56.6473 14.6732 56.9049 14.526C57.1686 14.3727 57.3771 14.1549 57.5305 13.8728C57.6838 13.5845 57.7605 13.2503 57.7605 12.87Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M60.2701 9.5396C60.1106 9.5396 59.9757 9.4844 59.8653 9.374C59.7549 9.2636 59.6997 9.12867 59.6997 8.9692C59.6997 8.80974 59.7549 8.6748 59.8653 8.5644C59.9757 8.454 60.1106 8.3988 60.2701 8.3988C60.4234 8.3988 60.5522 8.454 60.6565 8.5644C60.7669 8.6748 60.8221 8.80974 60.8221 8.9692C60.8221 9.12867 60.7669 9.2636 60.6565 9.374C60.5522 9.4844 60.4234 9.5396 60.2701 9.5396ZM60.6749 10.3584V15.4H59.8377V10.3584H60.6749Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M62.7549 8.592V15.4H61.9177V8.592H62.7549Z", fill: "white" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M63.869 12.8608C63.869 12.3456 63.9732 11.8948 64.1818 11.5084C64.3903 11.1159 64.6755 10.8123 65.0374 10.5976C65.4054 10.3829 65.8132 10.2756 66.261 10.2756C66.7026 10.2756 67.0859 10.3707 67.411 10.5608C67.736 10.7509 67.9783 10.9901 68.1378 11.2784V10.3584H68.9842V15.4H68.1378V14.4616C67.9722 14.756 67.7238 15.0013 67.3926 15.1976C67.0675 15.3877 66.6872 15.4828 66.2518 15.4828C65.804 15.4828 65.3992 15.3724 65.0374 15.1516C64.6755 14.9308 64.3903 14.6211 64.1818 14.2224C63.9732 13.8237 63.869 13.3699 63.869 12.8608ZM68.1378 12.87C68.1378 12.4897 68.0611 12.1585 67.9078 11.8764C67.7544 11.5943 67.5459 11.3796 67.2822 11.2324C67.0246 11.0791 66.7394 11.0024 66.4266 11.0024C66.1138 11.0024 65.8286 11.076 65.571 11.2232C65.3134 11.3704 65.1079 11.5851 64.9546 11.8672C64.8012 12.1493 64.7246 12.4805 64.7246 12.8608C64.7246 13.2472 64.8012 13.5845 64.9546 13.8728C65.1079 14.1549 65.3134 14.3727 65.571 14.526C65.8286 14.6732 66.1138 14.7468 66.4266 14.7468C66.7394 14.7468 67.0246 14.6732 67.2822 14.526C67.5459 14.3727 67.7544 14.1549 67.9078 13.8728C68.0611 13.5845 68.1378 13.2503 68.1378 12.87Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M71.3282 11.2968C71.4999 10.9963 71.7514 10.7509 72.0826 10.5608C72.4138 10.3707 72.791 10.2756 73.2142 10.2756C73.668 10.2756 74.0759 10.3829 74.4378 10.5976C74.7996 10.8123 75.0848 11.1159 75.2934 11.5084C75.5019 11.8948 75.6062 12.3456 75.6062 12.8608C75.6062 13.3699 75.5019 13.8237 75.2934 14.2224C75.0848 14.6211 74.7966 14.9308 74.4286 15.1516C74.0667 15.3724 73.6619 15.4828 73.2142 15.4828C72.7787 15.4828 72.3954 15.3877 72.0642 15.1976C71.7391 15.0075 71.4938 14.7652 71.3282 14.4708V15.4H70.491V8.592H71.3282V11.2968ZM74.7506 12.8608C74.7506 12.4805 74.6739 12.1493 74.5206 11.8672C74.3672 11.5851 74.1587 11.3704 73.895 11.2232C73.6374 11.076 73.3522 11.0024 73.0394 11.0024C72.7327 11.0024 72.4475 11.0791 72.1838 11.2324C71.9262 11.3796 71.7176 11.5973 71.5582 11.8856C71.4048 12.1677 71.3282 12.4959 71.3282 12.87C71.3282 13.2503 71.4048 13.5845 71.5582 13.8728C71.7176 14.1549 71.9262 14.3727 72.1838 14.526C72.4475 14.6732 72.7327 14.7468 73.0394 14.7468C73.3522 14.7468 73.6374 14.6732 73.895 14.526C74.1587 14.3727 74.3672 14.1549 74.5206 13.8728C74.6739 13.5845 74.7506 13.2472 74.7506 12.8608Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M77.5454 8.592V15.4H76.7082V8.592H77.5454Z", fill: "white" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M83.6642 12.686C83.6642 12.8455 83.655 13.0141 83.6366 13.192H79.607C79.6377 13.6888 79.8064 14.0783 80.113 14.3604C80.4258 14.6364 80.803 14.7744 81.2446 14.7744C81.6065 14.7744 81.907 14.6916 82.1462 14.526C82.3916 14.3543 82.5633 14.1273 82.6614 13.8452H83.563C83.4281 14.3297 83.1582 14.7253 82.7534 15.032C82.3486 15.3325 81.8457 15.4828 81.2446 15.4828C80.7662 15.4828 80.3369 15.3755 79.9566 15.1608C79.5825 14.9461 79.2881 14.6425 79.0734 14.25C78.8587 13.8513 78.7514 13.3913 78.7514 12.87C78.7514 12.3487 78.8557 11.8917 79.0642 11.4992C79.2728 11.1067 79.5641 10.8061 79.9382 10.5976C80.3185 10.3829 80.754 10.2756 81.2446 10.2756C81.723 10.2756 82.1462 10.3799 82.5142 10.5884C82.8822 10.7969 83.1643 11.0852 83.3606 11.4532C83.563 11.8151 83.6642 12.226 83.6642 12.686ZM82.7994 12.5112C82.7994 12.1923 82.7289 11.9193 82.5878 11.6924C82.4467 11.4593 82.2536 11.2845 82.0082 11.168C81.769 11.0453 81.5022 10.984 81.2078 10.984C80.7846 10.984 80.4227 11.1189 80.1222 11.3888C79.8278 11.6587 79.6591 12.0328 79.6162 12.5112H82.7994Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M89.6048 15.4828C89.1326 15.4828 88.7032 15.3755 88.3168 15.1608C87.9366 14.9461 87.636 14.6425 87.4152 14.25C87.2006 13.8513 87.0932 13.3913 87.0932 12.87C87.0932 12.3548 87.2036 11.9009 87.4244 11.5084C87.6514 11.1097 87.958 10.8061 88.3444 10.5976C88.7308 10.3829 89.1632 10.2756 89.6416 10.2756C90.12 10.2756 90.5524 10.3829 90.9388 10.5976C91.3252 10.8061 91.6288 11.1067 91.8496 11.4992C92.0766 11.8917 92.19 12.3487 92.19 12.87C92.19 13.3913 92.0735 13.8513 91.8404 14.25C91.6135 14.6425 91.3038 14.9461 90.9112 15.1608C90.5187 15.3755 90.0832 15.4828 89.6048 15.4828ZM89.6048 14.7468C89.9054 14.7468 90.1875 14.6763 90.4512 14.5352C90.715 14.3941 90.9266 14.1825 91.086 13.9004C91.2516 13.6183 91.3344 13.2748 91.3344 12.87C91.3344 12.4652 91.2547 12.1217 91.0952 11.8396C90.9358 11.5575 90.7272 11.3489 90.4696 11.214C90.212 11.0729 89.933 11.0024 89.6324 11.0024C89.3258 11.0024 89.0436 11.0729 88.786 11.214C88.5346 11.3489 88.3322 11.5575 88.1788 11.8396C88.0255 12.1217 87.9488 12.4652 87.9488 12.87C87.9488 13.2809 88.0224 13.6275 88.1696 13.9096C88.323 14.1917 88.5254 14.4033 88.7768 14.5444C89.0283 14.6793 89.3043 14.7468 89.6048 14.7468Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M95.9312 10.2664C96.5445 10.2664 97.0413 10.4535 97.4216 10.8276C97.8019 11.1956 97.992 11.7292 97.992 12.4284V15.4H97.164V12.548C97.164 12.0451 97.0383 11.6617 96.7868 11.398C96.5353 11.1281 96.1919 10.9932 95.7564 10.9932C95.3148 10.9932 94.9621 11.1312 94.6984 11.4072C94.4408 11.6832 94.312 12.0849 94.312 12.6124V15.4H93.4748V10.3584H94.312V11.076C94.4776 10.8184 94.7015 10.6191 94.9836 10.478C95.2719 10.3369 95.5877 10.2664 95.9312 10.2664Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx("rect", { x: "9", y: "7", width: "26", height: "26", rx: "10", fill: "url(#paint0_angular_1303_2200)" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            fillRule: "evenodd",
-            clipRule: "evenodd",
-            d: "M25.7914 16.5695L25.738 16.3341C25.738 14.2733 24.0609 12.5968 21.9997 12.5968C19.9385 12.5968 18.2617 14.2733 18.2617 16.3341L18.2081 16.5695H15.1387L15.966 24.2826C16.1318 25.8515 17.4549 27.0421 19.0326 27.0421H24.9669C26.5446 27.0421 27.8677 25.8515 28.0334 24.2828L28.8609 16.5695H25.7914ZM19.8331 16.5695L19.8934 16.3341C19.8934 15.1729 20.8383 14.2281 21.9997 14.2281C23.1613 14.2281 24.1063 15.1729 24.1063 16.3341L24.1664 16.5695H19.8331Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx("defs", { children: /* @__PURE__ */ jsxRuntime.jsxs(
-          "radialGradient",
-          {
-            id: "paint0_angular_1303_2200",
-            cx: "0",
-            cy: "0",
-            r: "1",
-            gradientUnits: "userSpaceOnUse",
-            gradientTransform: "translate(22 20) rotate(88.8309) scale(13.0027)",
-            children: [
-              /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.000415415", stopColor: "#F4605E" }),
-              /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.0642377", stopColor: "#E94B80" }),
-              /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.128396", stopColor: "#DE33A4" }),
-              /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.186654", stopColor: "#D41AC8" }),
-              /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.250949", stopColor: "#CB06E5" }),
-              /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.281719", stopColor: "#C902EC" }),
-              /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.316858", stopColor: "#CB04E5" }),
-              /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.371347", stopColor: "#D108D3" }),
-              /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.43351", stopColor: "#D80DBA" }),
-              /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.504024", stopColor: "#E1139E" }),
-              /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.59576", stopColor: "#EC1E7B" }),
-              /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.673288", stopColor: "#F22A65" }),
-              /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.713795", stopColor: "#F5355B" }),
-              /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.754495", stopColor: "#F74452" }),
-              /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.818581", stopColor: "#F75651" }),
-              /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.878478", stopColor: "#F76051" }),
-              /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.938046", stopColor: "#F76551" })
-            ]
-          }
-        ) })
-      ] })
-    }
-  );
-};
-var AppGalleryButton = ({ size = "md", ...props }) => {
-  return /* @__PURE__ */ jsxRuntime.jsx(
-    "a",
-    {
-      "aria-label": "Explore it on AppGallery",
-      href: "#",
-      ...props,
-      className: cx(
-        "rounded-[7px] bg-black ring-1 ring-app-store-badge-border outline-focus-ring ring-inset focus-visible:outline-2 focus-visible:outline-offset-2",
-        props.className
-      ),
-      children: /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: size === "md" ? 133 : 147, height: size === "md" ? 40 : 44, viewBox: "0 0 133 40", fill: "none", children: [
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M45.3962 25.4116H48.8919L47.6404 22.0615C47.4682 21.5986 47.2989 21.0875 47.1319 20.5276C46.9813 21.0229 46.817 21.5286 46.6394 22.0453L45.3962 25.4116ZM49.4893 27.0021H44.8068L43.6607 30.1344H41.6021L46.1874 18.4368H48.133L52.8234 30.1344H50.6599L49.4893 27.0021Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M58.8962 28.0072C59.3026 27.461 59.5058 26.663 59.5058 25.6135C59.5058 24.6396 59.3375 23.933 59.0013 23.4942C58.6647 23.0557 58.2167 22.8364 57.657 22.8364C57.2695 22.8364 56.9117 22.9281 56.5834 23.1109C56.2551 23.2939 55.9429 23.5387 55.6469 23.8455V28.5117C55.8461 28.6085 56.0775 28.6853 56.3413 28.7416C56.605 28.7984 56.8661 28.8266 57.1242 28.8266C57.8994 28.8266 58.4898 28.5533 58.8962 28.0072ZM53.653 23.555C53.653 22.9092 53.6314 22.1986 53.5885 21.4237H55.4613C55.5311 21.7844 55.5797 22.1531 55.6066 22.5297C56.3815 21.6849 57.2695 21.2622 58.2706 21.2622C58.8519 21.2622 59.3901 21.4088 59.8853 21.7021C60.3802 21.9955 60.7799 22.4583 61.0839 23.0906C61.3882 23.7231 61.5402 24.5265 61.5402 25.5005C61.5402 26.5177 61.3666 27.387 61.0194 28.108C60.6722 28.8294 60.1866 29.3754 59.5623 29.747C58.9381 30.1181 58.2167 30.3039 57.3989 30.3039C56.8066 30.3039 56.2226 30.2042 55.6469 30.0053V33.6056L53.653 33.7752V23.555Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M67.9935 28.0072C68.3999 27.461 68.6031 26.663 68.6031 25.6135C68.6031 24.6396 68.4349 23.933 68.0986 23.4942C67.7621 23.0557 67.3141 22.8364 66.7543 22.8364C66.3669 22.8364 66.009 22.9281 65.6807 23.1109C65.3522 23.2939 65.0402 23.5387 64.7442 23.8455V28.5117C64.9434 28.6085 65.1746 28.6853 65.4386 28.7416C65.7021 28.7984 65.9631 28.8266 66.2215 28.8266C66.9964 28.8266 67.5871 28.5533 67.9935 28.0072ZM62.7501 23.555C62.7501 22.9092 62.7285 22.1986 62.6855 21.4237H64.5586C64.6285 21.7844 64.677 22.1531 64.7039 22.5297C65.4789 21.6849 66.3669 21.2622 67.3679 21.2622C67.9493 21.2622 68.4871 21.4088 68.9826 21.7021C69.4775 21.9955 69.8772 22.4583 70.1815 23.0906C70.4852 23.7231 70.6375 24.5265 70.6375 25.5005C70.6375 26.5177 70.4637 27.387 70.1167 28.108C69.7695 28.8294 69.2837 29.3754 68.6597 29.747C68.0351 30.1181 67.314 30.3039 66.4959 30.3039C65.9039 30.3039 65.3199 30.2042 64.7442 30.0053V33.6056L62.7501 33.7752V23.555Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M74.3005 29.5813C73.4391 29.1053 72.7773 28.4229 72.3146 27.5349C71.8514 26.6469 71.6202 25.5974 71.6202 24.3864C71.6202 23.0734 71.8866 21.9578 72.4194 21.0401C72.9522 20.1227 73.6775 19.4337 74.5949 18.9735C75.5127 18.5134 76.5418 18.2833 77.6831 18.2833C78.3557 18.2833 78.9975 18.3574 79.6085 18.5053C80.2191 18.6534 80.7882 18.8564 81.3159 19.1149L80.8071 20.6486C79.7469 20.1428 78.7351 19.8898 77.7719 19.8898C76.9591 19.8898 76.2474 20.0634 75.6367 20.4106C75.0258 20.7578 74.5506 21.2677 74.2117 21.9404C73.8725 22.6132 73.7031 23.4258 73.7031 24.3783C73.7031 25.2128 73.8335 25.9526 74.0943 26.5984C74.3557 27.2442 74.7674 27.7557 75.3298 28.1323C75.8922 28.509 76.6013 28.6973 77.457 28.6973C77.8445 28.6973 78.2319 28.6651 78.6194 28.6005C79.0069 28.536 79.3703 28.4418 79.7093 28.3179V25.9526H77.005V24.4026H81.6469V29.3272C80.9794 29.6392 80.2783 29.8789 79.5439 30.0456C78.809 30.2123 78.0786 30.2957 77.3519 30.2957C76.1786 30.2957 75.1613 30.0579 74.3005 29.5813Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M87.5381 28.5197C87.9522 28.3208 88.2914 28.073 88.5551 27.7771V26.1625C88.0114 26.1034 87.5674 26.0737 87.2231 26.0737C86.3997 26.0737 85.8303 26.2068 85.5159 26.4734C85.2007 26.7394 85.0434 27.0989 85.0434 27.5509C85.0434 27.9818 85.1578 28.3005 85.3866 28.5077C85.6154 28.7149 85.9261 28.8184 86.3189 28.8184C86.717 28.8184 87.1234 28.7189 87.5381 28.5197ZM88.7327 30.1344C88.6626 29.7952 88.6167 29.4106 88.5954 28.98C88.2887 29.3461 87.8893 29.6568 87.3965 29.9125C86.9045 30.168 86.3485 30.2957 85.7295 30.2957C85.229 30.2957 84.773 30.1976 84.361 30.001C83.9498 29.8048 83.6226 29.5087 83.3805 29.113C83.1383 28.7176 83.017 28.2347 83.017 27.6639C83.017 26.8192 83.321 26.145 83.9293 25.6416C84.5375 25.1385 85.5519 24.887 86.9727 24.887C87.5055 24.887 88.033 24.9248 88.5551 25V24.8305C88.5551 24.0609 88.3909 23.5187 88.0626 23.2036C87.7343 22.889 87.2634 22.7316 86.6501 22.7316C86.2247 22.7316 85.7701 22.7935 85.2855 22.9172C84.8013 23.0411 84.3759 23.189 84.0101 23.3612L83.6951 21.9081C84.0503 21.7465 84.5186 21.5986 85.0999 21.464C85.6813 21.3297 86.2946 21.2622 86.9405 21.2622C87.6941 21.2622 88.3343 21.3765 88.8618 21.6052C89.3893 21.834 89.801 22.2271 90.097 22.7838C90.393 23.3411 90.541 24.0906 90.541 25.0323V28.4954C90.541 28.8562 90.5623 29.4027 90.6055 30.1344H88.7327Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M92.0709 28.0434V17.7505L94.0567 17.5891V27.6882C94.0567 28.0597 94.1199 28.3218 94.2463 28.4754C94.3727 28.6285 94.5732 28.7056 94.8479 28.7056C94.9716 28.7056 95.1466 28.676 95.3724 28.6168L95.6066 30.0456C95.418 30.121 95.1882 30.1816 94.9167 30.2272C94.6447 30.2728 94.3876 30.2957 94.1455 30.2957C92.762 30.2957 92.0709 29.5451 92.0709 28.0434Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M97.0356 28.0434V17.7505L99.0215 17.5891V27.6882C99.0215 28.0597 99.0847 28.3218 99.2111 28.4754C99.3378 28.6285 99.5383 28.7056 99.8127 28.7056C99.9365 28.7056 100.111 28.676 100.338 28.6168L100.572 30.0456C100.383 30.121 100.153 30.1816 99.8815 30.2272C99.6095 30.2728 99.3524 30.2957 99.1103 30.2957C97.7271 30.2957 97.0356 29.5451 97.0356 28.0434Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M106.795 24.7659C106.755 24.0716 106.581 23.551 106.269 23.2036C105.957 22.8568 105.539 22.683 105.019 22.683C104.512 22.683 104.091 22.8581 103.755 23.2078C103.419 23.5578 103.197 24.0771 103.096 24.7659H106.795ZM108.739 26.0333H103.04C103.131 27.8579 104 28.7701 105.648 28.7701C106.056 28.7701 106.475 28.7203 106.904 28.6208C107.331 28.521 107.741 28.388 108.133 28.221L108.571 29.5853C107.595 30.0592 106.501 30.2957 105.285 30.2957C104.357 30.2957 103.579 30.121 102.944 29.7711C102.307 29.4213 101.829 28.9181 101.509 28.2613C101.19 27.6051 101.03 26.8138 101.03 25.888C101.03 24.9248 101.199 24.0958 101.539 23.4016C101.877 22.7073 102.349 22.1773 102.955 21.8112C103.56 21.4453 104.259 21.2622 105.051 21.2622C105.875 21.2622 106.56 21.4547 107.112 21.8396C107.664 22.2241 108.072 22.737 108.339 23.3773C108.605 24.018 108.739 24.7255 108.739 25.5005V26.0333Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M110.248 23.6115C110.248 23.1326 110.224 22.4034 110.181 21.4237H112.048C112.08 21.6659 112.109 21.9552 112.141 22.2916C112.171 22.6279 112.189 22.901 112.2 23.1109C112.432 22.7288 112.659 22.4073 112.883 22.1463C113.107 21.8851 113.368 21.6727 113.667 21.5083C113.965 21.3443 114.304 21.2622 114.688 21.2622C114.995 21.2622 115.256 21.2946 115.477 21.3592L115.227 23.0868C115.035 23.0276 114.819 22.9979 114.581 22.9979C114.115 22.9979 113.704 23.1177 113.355 23.3573C113.005 23.5965 112.632 23.9908 112.232 24.5398V30.1344H110.248V23.6115Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M116.597 33.6984C116.307 33.6475 116.067 33.5896 115.88 33.5251L116.243 32.072C116.376 32.1094 116.547 32.1458 116.752 32.1808C116.955 32.216 117.149 32.2333 117.333 32.2333C118.216 32.2333 118.877 31.6653 119.317 30.5299L119.448 30.207L116.235 21.4237H118.373L119.989 26.332C120.251 27.1717 120.421 27.8149 120.496 28.2613C120.648 27.6317 120.824 27.0021 121.029 26.3724L122.669 21.4237H124.677L121.475 30.2475C121.173 31.0816 120.845 31.7541 120.496 32.2656C120.147 32.7768 119.733 33.1562 119.259 33.4039C118.781 33.6512 118.208 33.7752 117.533 33.7752C117.2 33.7752 116.888 33.7499 116.597 33.6984Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M41.5933 7.30106H45.1474L45.0474 8.15946H42.6349V9.82186H44.9098V10.6261H42.6349V12.4677H45.1765L45.089 13.3344H41.5933V7.30106Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M47.5973 10.2552L45.7223 7.30106H46.9055L48.1765 9.472L49.514 7.30106H50.6639L48.8055 10.2176L50.8181 13.3344H49.6181L48.1807 10.9595L46.7181 13.3344H45.5682L47.5973 10.2552Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M54.1973 9.99466C54.4194 9.7936 54.5306 9.50933 54.5306 9.14266C54.5306 8.7704 54.4172 8.50266 54.1911 8.33866C53.9647 8.17466 53.6319 8.0928 53.1932 8.0928H52.6266V10.2344C52.8876 10.276 53.0876 10.2968 53.2266 10.2968C53.6514 10.2968 53.9751 10.1963 54.1973 9.99466ZM51.5847 7.30106H53.2098C53.9735 7.30106 54.5583 7.4568 54.9639 7.76773C55.3695 8.07893 55.5722 8.5288 55.5722 9.1176C55.5722 9.5176 55.4813 9.8672 55.2994 10.1656C55.1173 10.4643 54.8639 10.6936 54.5388 10.8531C54.214 11.0131 53.8402 11.0928 53.418 11.0928C53.1876 11.0928 52.9236 11.0651 52.6266 11.0093V13.3344H51.5847V7.30106Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M56.6015 7.30106H57.6431V12.4427H60.1389L60.0514 13.3344H56.6015V7.30106Z", fill: "white" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M64.4223 12.2989C64.714 12.1032 64.9319 11.8339 65.0764 11.4907C65.221 11.1477 65.2932 10.7552 65.2932 10.3136C65.2932 9.88026 65.2292 9.49439 65.1015 9.15519C64.9735 8.81625 64.7695 8.54639 64.489 8.34479C64.2084 8.14346 63.8474 8.04266 63.4055 8.04266C62.9834 8.04266 62.625 8.14479 62.3306 8.34906C62.0362 8.55306 61.8154 8.82692 61.6682 9.16986C61.521 9.51306 61.4474 9.89145 61.4474 10.3053C61.4474 10.7413 61.5167 11.1317 61.6556 11.476C61.7943 11.8205 62.0068 12.0928 62.2932 12.2928C62.5791 12.4928 62.9332 12.5928 63.3556 12.5928C63.7751 12.5928 64.1306 12.4947 64.4223 12.2989ZM61.7223 13.0387C61.2807 12.7859 60.9431 12.4309 60.7098 11.9739C60.4764 11.5171 60.3599 10.9859 60.3599 10.3803C60.3599 9.74426 60.4839 9.18799 60.7327 8.71146C60.9813 8.23519 61.3396 7.86719 61.8076 7.60719C62.2756 7.34772 62.8277 7.21759 63.4639 7.21759C64.0722 7.21759 64.5959 7.34346 65.0348 7.59466C65.4735 7.84639 65.8084 8.19972 66.0388 8.65519C66.2695 9.11092 66.3847 9.63865 66.3847 10.2387C66.3847 10.8859 66.2591 11.4485 66.0076 11.9261C65.7562 12.4037 65.3981 12.772 64.9327 13.0301C64.4674 13.2885 63.921 13.4177 63.2932 13.4177C62.6876 13.4177 62.1639 13.2915 61.7223 13.0387Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M69.1807 10.1552C69.4333 10.1552 69.657 10.1061 69.8514 10.0072C70.0458 9.9088 70.1973 9.76986 70.3055 9.59066C70.4141 9.41146 70.4682 9.20373 70.4682 8.96773C70.4682 8.66506 70.3722 8.44346 70.1807 8.3032C69.989 8.16293 69.7098 8.0928 69.3431 8.0928H68.589V10.1552H69.1807ZM67.5474 7.30106H69.4349C70.1237 7.30106 70.6453 7.43866 70.9994 7.7136C71.3536 7.98853 71.5306 8.38186 71.5306 8.8928C71.5306 9.21226 71.4666 9.4936 71.3389 9.73653C71.2111 9.97973 71.0528 10.1776 70.864 10.3301C70.6749 10.4829 70.4807 10.5968 70.2807 10.672L72.1349 13.3344H70.9266L69.3557 10.9427H68.589V13.3344H67.5474V7.30106Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M72.9599 7.30106H76.5141L76.4141 8.15946H74.0015V9.82186H76.2765V10.6261H74.0015V12.4677H76.5431L76.4556 13.3344H72.9599V7.30106Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M80.3807 7.30106H81.4223V13.3344H80.3807V7.30106Z", fill: "white" }),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M84.1765 8.172H82.3055L82.3973 7.30106H87.0933L86.9973 8.172H85.218V13.3344H84.1765V8.172Z", fill: "white" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M94.3141 12.2989C94.6055 12.1032 94.8237 11.8339 94.9682 11.4907C95.1125 11.1477 95.1847 10.7552 95.1847 10.3136C95.1847 9.88026 95.1207 9.49439 94.9933 9.15519C94.8653 8.81625 94.661 8.54639 94.3807 8.34479C94.0999 8.14346 93.7389 8.04266 93.2973 8.04266C92.8749 8.04266 92.5167 8.14479 92.2223 8.34906C91.9277 8.55306 91.7069 8.82692 91.5599 9.16986C91.4125 9.51306 91.3389 9.89145 91.3389 10.3053C91.3389 10.7413 91.4082 11.1317 91.5474 11.476C91.6861 11.8205 91.8986 12.0928 92.1847 12.2928C92.4709 12.4928 92.825 12.5928 93.2474 12.5928C93.6666 12.5928 94.0223 12.4947 94.3141 12.2989ZM91.6141 13.0387C91.1722 12.7859 90.8349 12.4309 90.6015 11.9739C90.3682 11.5171 90.2514 10.9859 90.2514 10.3803C90.2514 9.74426 90.3757 9.18799 90.6245 8.71146C90.8727 8.23519 91.2311 7.86719 91.6994 7.60719C92.1674 7.34772 92.7194 7.21759 93.3557 7.21759C93.9639 7.21759 94.4874 7.34346 94.9266 7.59466C95.3653 7.84639 95.6999 8.19972 95.9306 8.65519C96.161 9.11092 96.2765 9.63865 96.2765 10.2387C96.2765 10.8859 96.1506 11.4485 95.8994 11.9261C95.6479 12.4037 95.2895 12.772 94.8245 13.0301C94.3591 13.2885 93.8125 13.4177 93.1847 13.4177C92.5791 13.4177 92.0557 13.2915 91.6141 13.0387Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M97.4389 7.30106H98.6349L101.619 11.976C101.592 11.5317 101.581 11.1219 101.581 10.7469V7.30106H102.547V13.3344H101.389L98.3599 8.58426C98.3903 9.12346 98.4055 9.60106 98.4055 10.0176V13.3344H97.4389V7.30106Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            fillRule: "evenodd",
-            clipRule: "evenodd",
-            d: "M26.9417 7.33329H15.8633C10.6446 7.33329 8.73584 9.24209 8.73584 14.4608V25.5393C8.73584 30.7579 10.6446 32.6666 15.8633 32.6666H26.9382C32.1569 32.6666 34.0692 30.7579 34.0692 25.5393V14.4608C34.0692 9.24209 32.1604 7.33329 26.9417 7.33329",
-            fill: "#C91C2E"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M19.7881 22.0255H20.8041L20.2944 20.8404L19.7881 22.0255ZM19.5379 22.6229L19.2366 23.3125H18.5504L20.0097 20.0021H20.6025L22.0558 23.3125H21.3513L21.0537 22.6229H19.5379ZM30.5787 23.3102H31.2419V20.0021H30.5787V23.3102ZM27.9395 21.8887H29.1616V21.2859H27.9395V20.6078H29.7137V20.0042H27.2766V23.3121H29.7777V22.7088H27.9395V21.8887ZM25.3046 22.2796L24.5526 20.002H24.0043L23.2523 22.2796L22.5206 20.0036H21.8054L22.9598 23.314H23.516L24.2691 21.1395L25.0219 23.314H25.5832L26.7347 20.0036H26.0379L25.3046 22.2796ZM17.5382 21.8979C17.5382 22.4364 17.2707 22.7241 16.7851 22.7241C16.2969 22.7241 16.0281 22.4283 16.0281 21.875V20.004H15.356V21.8979C15.356 22.8296 15.8736 23.3638 16.776 23.3638C17.6872 23.3638 18.2099 22.8194 18.2099 21.8705V20.002H17.5382V21.8979ZM13.7526 20.0021H14.4243V23.3142H13.7526V21.9692H12.235V23.3142H11.563V20.0021H12.235V21.3383H13.7526V20.0021Z",
-            fill: "white"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M21.4023 15.7851C19.0773 15.7851 17.1855 13.8933 17.1855 11.5683H17.7813C17.7813 13.5649 19.4055 15.1894 21.4023 15.1894C23.3991 15.1894 25.0234 13.5649 25.0234 11.5683H25.6191C25.6191 13.8933 23.7274 15.7851 21.4023 15.7851",
-            fill: "white"
-          }
-        )
-      ] })
-    }
-  );
-};
-var sizes = {
+var sizes2 = {
   xs: "size-1.5",
   sm: "size-2",
   md: "size-2.5",
@@ -1171,7 +633,7 @@ var AvatarOnlineIndicator = ({ size, status, className }) => /* @__PURE__ */ jsx
     className: cx(
       "absolute right-0 bottom-0 flex justify-center rounded-full ring-[1.5px] ring-bg-primary",
       status === "online" ? "bg-fg-success-secondary" : "bg-utility-neutral-300",
-      sizes[size],
+      sizes2[size],
       className
     ),
     style: {
@@ -1194,7 +656,7 @@ var AvatarOnlineIndicator = ({ size, status, className }) => /* @__PURE__ */ jsx
   }
 );
 var AvatarCount = ({ count, className }) => /* @__PURE__ */ jsxRuntime.jsx("div", { className: cx("absolute right-0 bottom-0 p-px", className), children: /* @__PURE__ */ jsxRuntime.jsx("div", { className: "flex size-3.5 items-center justify-center rounded-full bg-fg-error-primary text-center text-[10px] leading-[13px] font-bold text-white", children: count }) });
-var sizes2 = {
+var sizes3 = {
   xs: "size-2.5",
   sm: "size-3",
   md: "size-3.5",
@@ -1204,7 +666,7 @@ var sizes2 = {
   "3xl": "size-6",
   "4xl": "size-8"
 };
-var VerifiedTick = ({ size, className }) => /* @__PURE__ */ jsxRuntime.jsxs("svg", { className: cx("z-10 text-utility-blue-500", sizes2[size], className), viewBox: "0 0 10 10", fill: "none", children: [
+var VerifiedTick = ({ size, className }) => /* @__PURE__ */ jsxRuntime.jsxs("svg", { className: cx("z-10 text-utility-blue-500", sizes3[size], className), viewBox: "0 0 10 10", fill: "none", children: [
   /* @__PURE__ */ jsxRuntime.jsx(
     "path",
     {
@@ -1222,7 +684,7 @@ var VerifiedTick = ({ size, className }) => /* @__PURE__ */ jsxRuntime.jsxs("svg
     }
   )
 ] });
-var styles3 = {
+var styles4 = {
   xs: {
     root: "size-6",
     rootWithBorder: "p-px",
@@ -1293,17 +755,17 @@ var Avatar = ({
       );
     }
     if (initials) {
-      return /* @__PURE__ */ jsxRuntime.jsx("span", { className: cx("text-quaternary", styles3[size].initials), children: initials });
+      return /* @__PURE__ */ jsxRuntime.jsx("span", { className: cx("text-quaternary", styles4[size].initials), children: initials });
     }
     if (PlaceholderIcon) {
       return /* @__PURE__ */ jsxRuntime.jsx(
         PlaceholderIcon,
         {
-          className: cx("text-fg-quaternary", styles3[size].icon)
+          className: cx("text-fg-quaternary", styles4[size].icon)
         }
       );
     }
-    return placeholder || /* @__PURE__ */ jsxRuntime.jsx(icons.User01, { className: cx("text-fg-quaternary", styles3[size].icon) });
+    return placeholder || /* @__PURE__ */ jsxRuntime.jsx(icons.User01, { className: cx("text-fg-quaternary", styles4[size].icon) });
   };
   const renderBadgeContent = () => {
     if (status) {
@@ -1336,8 +798,8 @@ var Avatar = ({
         // Focus styles
         focusable && "outline-transparent group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-focus-ring",
         border && "ring-1 ring-secondary_alt",
-        border && styles3[size].rootWithBorder,
-        styles3[size].root,
+        border && styles4[size].rootWithBorder,
+        styles4[size].root,
         className
       ),
       children: [
@@ -1358,7 +820,7 @@ var Avatar = ({
     }
   );
 };
-var styles4 = {
+var styles5 = {
   sm: { title: "text-sm ", subtitle: "text-xs" },
   md: { title: "text-sm ", subtitle: "text-sm" },
   lg: { title: "text-md ", subtitle: "text-md" }
@@ -1381,14 +843,14 @@ var AvatarLabelGroup = ({
           /* @__PURE__ */ jsxRuntime.jsx(
             "p",
             {
-              className: cx("font-semibold text-primary", styles4[props.size].title),
+              className: cx("font-semibold text-primary", styles5[props.size].title),
               children: title
             }
           ),
           /* @__PURE__ */ jsxRuntime.jsx(
             "p",
             {
-              className: cx("truncate text-tertiary", styles4[props.size].subtitle),
+              className: cx("truncate text-tertiary", styles5[props.size].subtitle),
               children: subtitle
             }
           )
@@ -1397,7 +859,7 @@ var AvatarLabelGroup = ({
     }
   );
 };
-var sizes3 = {
+var sizes4 = {
   sm: {
     wh: 8,
     c: 4,
@@ -1410,14 +872,14 @@ var sizes3 = {
   }
 };
 var Dot = ({ size = "md", ...props }) => {
-  return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: sizes3[size].wh, height: sizes3[size].wh, viewBox: `0 0 ${sizes3[size].wh} ${sizes3[size].wh}`, fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: sizes3[size].c, cy: sizes3[size].c, r: sizes3[size].r, fill: "currentColor", stroke: "currentColor" }) });
+  return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: sizes4[size].wh, height: sizes4[size].wh, viewBox: `0 0 ${sizes4[size].wh} ${sizes4[size].wh}`, fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: sizes4[size].c, cy: sizes4[size].c, r: sizes4[size].r, fill: "currentColor", stroke: "currentColor" }) });
 };
 var TagCheckbox = ({ className, isFocused, isSelected, isDisabled, size = "sm" }) => {
   return /* @__PURE__ */ jsxRuntime.jsx(
     "div",
     {
       className: cx(
-        "flex cursor-pointer appearance-none items-center justify-center rounded bg-primary ring-1 ring-primary ring-inset",
+        "relative flex shrink-0 cursor-pointer appearance-none items-center justify-center rounded bg-primary ring-1 ring-primary ring-inset",
         size === "sm" && "size-3.5",
         size === "md" && "size-4",
         size === "lg" && "size-4.5",
@@ -1447,7 +909,7 @@ var TagCheckbox = ({ className, isFocused, isSelected, isDisabled, size = "sm" }
   );
 };
 TagCheckbox.displayName = "TagCheckbox";
-var styles5 = {
+var styles6 = {
   sm: { root: "p-0.5", icon: "size-2.5 stroke-[3.6px]" },
   md: { root: "p-0.5", icon: "size-3 stroke-[2.86px]" },
   lg: { root: "p-0.75", icon: "size-3.5 stroke-3" }
@@ -1460,11 +922,11 @@ var TagCloseX = ({ size = "md", className, ...otherProps }) => {
       "aria-label": "Remove this tag",
       className: cx(
         "flex cursor-pointer rounded-xs text-fg-quaternary outline-transparent transition duration-100 ease-linear hover:bg-primary_hover hover:text-fg-quaternary_hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring disabled:cursor-not-allowed",
-        styles5[size].root,
+        styles6[size].root,
         className
       ),
       ...otherProps,
-      children: /* @__PURE__ */ jsxRuntime.jsx(icons.XClose, { className: cx("transition-inherit-all", styles5[size].icon) })
+      children: /* @__PURE__ */ jsxRuntime.jsx(icons.XClose, { className: cx("transition-inherit-all", styles6[size].icon) })
     }
   );
 };
@@ -1514,20 +976,31 @@ var TagGroup = ({
   if (items2 && children != null && typeof children !== "function") {
     throw new Error("TagGroup accepts `items` with an optional renderer, or composed children.");
   }
-  const tagList = items2 ? /* @__PURE__ */ jsxRuntime.jsx(reactAriaComponents.TagList, { items: items2, children: typeof children === "function" ? children : (item) => /* @__PURE__ */ jsxRuntime.jsx(Tag, { ...item }, item.id) }) : children;
+  const tagList = items2 ? /* @__PURE__ */ jsxRuntime.jsx(TagList, { items: items2, children: typeof children === "function" ? children : (item) => /* @__PURE__ */ jsxRuntime.jsx(Tag, { ...item }, item.id) }) : children;
   return /* @__PURE__ */ jsxRuntime.jsx(TagGroupContext.Provider, { value: { selectionMode, size }, children: /* @__PURE__ */ jsxRuntime.jsx(
     reactAriaComponents.TagGroup,
     {
       "aria-label": label,
       selectionMode,
-      disallowEmptySelection: selectionMode === "single",
       ...otherProps,
       children: tagList
     }
   ) });
 };
-var TagList = reactAriaComponents.TagList;
-var styles6 = {
+var TagList = ({
+  className,
+  ...otherProps
+}) => /* @__PURE__ */ jsxRuntime.jsx(
+  reactAriaComponents.TagList,
+  {
+    ...otherProps,
+    className: (state) => cx(
+      "flex flex-wrap items-center gap-1.5",
+      typeof className === "function" ? className(state) : className
+    )
+  }
+);
+var styles7 = {
   sm: {
     root: {
       base: "px-2 py-0.75 text-xs font-medium",
@@ -1596,28 +1069,28 @@ var Tag = ({
       textValue: typeof content === "string" ? content : void 0,
       className: (state) => cx(
         "flex cursor-default items-center gap-0.75 rounded-md bg-primary text-secondary ring-1 ring-primary outline-focus-ring transition duration-50 ease-linear ring-inset focus-visible:outline-2 focus-visible:outline-offset-2",
-        styles6[context.size].root.base,
+        styles7[context.size].root.base,
         // With avatar
-        avatarSrc && styles6[context.size].root.withAvatar,
+        avatarSrc && styles7[context.size].root.withAvatar,
         // With X button
-        (onClose || state.allowsRemoving) && styles6[context.size].root.withClose,
+        (onClose || state.allowsRemoving) && styles7[context.size].root.withClose,
         // With dot
-        dot && styles6[context.size].root.withDot,
+        dot && styles7[context.size].root.withDot,
         // With count
-        typeof count === "number" && styles6[context.size].root.withCount,
+        typeof count === "number" && styles7[context.size].root.withCount,
         // With checkbox
-        context.selectionMode !== "none" && styles6[context.size].root.withCheckbox,
+        context.selectionMode !== "none" && styles7[context.size].root.withCheckbox,
         // Disabled
         isDisabled && "cursor-not-allowed",
         typeof className === "function" ? className(state) : className
       ),
-      children: ({ isSelected, isDisabled: isDisabled2, allowsRemoving }) => /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
+      children: ({ isSelected, isDisabled: isDisabled2, isFocused, allowsRemoving }) => /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
         /* @__PURE__ */ jsxRuntime.jsxs(
           "div",
           {
             className: cx(
               "flex items-center gap-1",
-              styles6[context.size].content
+              styles7[context.size].content
             ),
             children: [
               context.selectionMode !== "none" && /* @__PURE__ */ jsxRuntime.jsx(
@@ -1625,7 +1098,8 @@ var Tag = ({
                 {
                   size: context.size,
                   isSelected,
-                  isDisabled: isDisabled2
+                  isDisabled: isDisabled2,
+                  isFocused
                 }
               ),
               leadingContent,
@@ -1635,7 +1109,7 @@ var Tag = ({
                 {
                   className: cx(
                     "flex items-center justify-center rounded-xs bg-tertiary text-center",
-                    styles6[context.size].count
+                    styles7[context.size].count
                   ),
                   children: count
                 }
@@ -1654,6 +1128,3645 @@ var Tag = ({
       ] })
     }
   );
+};
+var BoxIllustration = ({ size = "lg", ...otherProps }) => {
+  const Pattern = sizes5[size];
+  return /* @__PURE__ */ jsxRuntime.jsx(Pattern, { ...otherProps });
+};
+var sm = ({
+  className,
+  svgClassName,
+  childrenClassName,
+  children = /* @__PURE__ */ jsxRuntime.jsx(icons.UploadCloud02, { className: "size-6" }),
+  ...otherProps
+}) => {
+  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-31.5 w-38", className), children: [
+    /* @__PURE__ */ jsxRuntime.jsxs("svg", { viewBox: "0 0 152 126", fill: "none", className: cx("size-full stroke-inherit text-inherit", svgClassName), children: [
+      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "76", cy: "60", r: "52", className: "fill-utility-neutral-100" }),
+      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "21", cy: "27", r: "5", className: "fill-utility-neutral-100" }),
+      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "18", cy: "111", r: "7", className: "fill-utility-neutral-100" }),
+      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "145", cy: "43", r: "7", className: "fill-utility-neutral-100" }),
+      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "134", cy: "16", r: "4", className: "fill-utility-neutral-100" }),
+      /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#box-shadow-sm)", children: [
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M76.0006 92.1898L118 73.5312V20.375L76.3298 2L34 20.375V73.5312L76.0006 92.1898Z", className: "fill-utility-neutral-50" }),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M118.5 73.8564L118.203 73.9883L76.2031 92.6465L76.001 92.7373L75.7979 92.6465L33.7969 73.9883L33.5 73.8564V20.0469L33.8008 19.916L76.1309 1.54102L76.3311 1.4541L76.5312 1.54297L118.202 19.918L118.5 20.0488V73.8564Z",
+            className: "stroke-border-secondary_alt"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M76 38.0629V92.2344L34 73.5312V20.375L76 38.0629Z", className: "fill-utility-neutral-200" }),
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M76.0008 38.0938V92.2344L118 73.5312V20.375L76.0008 38.0938Z", fill: "url(#box-gradient-sm)" }),
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M76 38.0938L118 20.375L76.3298 2L34 20.375L76 38.0938Z", className: "fill-utility-neutral-50" }),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M50.0781 13.3943L91.6722 31.4986L92.0523 44.7698L103.759 39.9395L103.405 26.5846L60.4847 8.88196L50.0781 13.3943Z",
+            className: "fill-utility-neutral-200"
+          }
+        )
+      ] }),
+      /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
+        /* @__PURE__ */ jsxRuntime.jsxs(
+          "filter",
+          {
+            id: "box-shadow-sm",
+            x: "19.875",
+            y: "0.908508",
+            width: "112.25",
+            height: "118.626",
+            filterUnits: "userSpaceOnUse",
+            colorInterpolationFilters: "sRGB",
+            children: [
+              /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feMorphology", { radius: "0.984375", operator: "erode", in: "SourceAlpha", result: "box-shadow-sm-effect1" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "1.96875" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "0.984375" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "BackgroundImageFix", result: "box-shadow-sm-effect1" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feMorphology", { radius: "2.625", operator: "erode", in: "SourceAlpha", result: "box-shadow-sm-effect2" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "5.25" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "2.625" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "box-shadow-sm-effect1", result: "box-shadow-sm-effect2" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feMorphology", { radius: "2.625", operator: "erode", in: "SourceAlpha", result: "box-shadow-sm-effect3" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "13.125" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "7.875" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "box-shadow-sm-effect2", result: "box-shadow-sm-effect3" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in: "SourceGraphic", in2: "box-shadow-sm-effect3", result: "shape" })
+            ]
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsxs("linearGradient", { id: "box-gradient-sm", x1: "97", y1: "20.375", x2: "128.011", y2: "74.9366", gradientUnits: "userSpaceOnUse", children: [
+          /* @__PURE__ */ jsxRuntime.jsx("stop", { stopColor: "currentColor", className: "text-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "1", stopColor: "currentColor", className: "text-utility-neutral-200" })
+        ] })
+      ] })
+    ] }),
+    children && /* @__PURE__ */ jsxRuntime.jsx(
+      "span",
+      {
+        className: cx(
+          "absolute inset-x-13 bottom-2 z-10 flex size-12 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
+          childrenClassName
+        ),
+        children
+      }
+    )
+  ] });
+};
+var md = ({
+  className,
+  svgClassName,
+  childrenClassName,
+  children = /* @__PURE__ */ jsxRuntime.jsx(icons.UploadCloud02, { className: "size-7" }),
+  ...otherProps
+}) => {
+  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-37 w-43", className), children: [
+    /* @__PURE__ */ jsxRuntime.jsxs("svg", { viewBox: "0 0 172 148", fill: "none", className: cx("size-full stroke-inherit text-inherit", svgClassName), children: [
+      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "86", cy: "74", r: "64", className: "fill-utility-neutral-100" }),
+      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "20", cy: "30", r: "6", className: "fill-utility-neutral-100" }),
+      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "17", cy: "122", r: "8", className: "fill-utility-neutral-100" }),
+      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "160", cy: "46", r: "8", className: "fill-utility-neutral-100" }),
+      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "149", cy: "19", r: "5", className: "fill-utility-neutral-100" }),
+      /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#box-shadow-md)", children: [
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M86.0007 113.664L138 90.5625V24.75L86.4084 2L34 24.75V90.5625L86.0007 113.664Z", className: "fill-utility-neutral-50" }),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M138.5 90.8877L138.203 91.0195L86.2041 114.12L86.001 114.211L85.7979 114.12L33.7969 91.0195L33.5 90.8877V24.4219L33.8008 24.291L86.209 1.54102L86.4102 1.4541L86.6104 1.54297L138.202 24.293L138.5 24.4238V90.8877Z",
+            className: "stroke-border-secondary_alt"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M86 46.6493V113.719L34 90.5625V24.75L86 46.6493Z", className: "fill-utility-neutral-200" }),
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M86.001 46.6875V113.719L138 90.5625V24.75L86.001 46.6875Z", fill: "url(#box-gradient-md)" }),
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M86 46.6875L138 24.75L86.4084 2L34 24.75L86 46.6875Z", className: "fill-utility-neutral-50" }),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M53.9062 16.1072L105.404 38.5221L105.874 54.9531L120.368 48.9727L119.93 32.438L66.7906 10.5205L53.9062 16.1072Z",
+            className: "fill-utility-neutral-200"
+          }
+        )
+      ] }),
+      /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
+        /* @__PURE__ */ jsxRuntime.jsxs(
+          "filter",
+          {
+            id: "box-shadow-md",
+            x: "16.75",
+            y: "0.908508",
+            width: "138.5",
+            height: "146.349",
+            filterUnits: "userSpaceOnUse",
+            colorInterpolationFilters: "sRGB",
+            children: [
+              /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feMorphology", { radius: "1.21875", operator: "erode", in: "SourceAlpha", result: "box-shadow-md-effect1" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "2.4375" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.21875" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "BackgroundImageFix", result: "box-shadow-md-effect1" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feMorphology", { radius: "3.25", operator: "erode", in: "SourceAlpha", result: "box-shadow-md-effect2" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "6.5" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "3.25" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "box-shadow-md-effect1", result: "box-shadow-md-effect2" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feMorphology", { radius: "3.25", operator: "erode", in: "SourceAlpha", result: "box-shadow-md-effect3" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "16.25" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "9.75" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "box-shadow-md-effect2", result: "box-shadow-md-effect3" }),
+              /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in: "SourceGraphic", in2: "box-shadow-md-effect3", result: "shape" })
+            ]
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsxs("linearGradient", { id: "box-gradient-md", x1: "112", y1: "24.75", x2: "150.395", y2: "92.3024", gradientUnits: "userSpaceOnUse", children: [
+          /* @__PURE__ */ jsxRuntime.jsx("stop", { stopColor: "currentColor", className: "text-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "1", stopColor: "currentColor", className: "text-utility-neutral-200" })
+        ] })
+      ] })
+    ] }),
+    children && /* @__PURE__ */ jsxRuntime.jsx(
+      "span",
+      {
+        className: cx(
+          "absolute bottom-3 left-1/2 z-10 flex size-14 -translate-x-1/2 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
+          childrenClassName
+        ),
+        children
+      }
+    )
+  ] });
+};
+var lg = ({
+  className,
+  svgClassName,
+  childrenClassName,
+  children = /* @__PURE__ */ jsxRuntime.jsx(icons.UploadCloud02, { className: "size-7" }),
+  ...otherProps
+}) => {
+  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-45.25 w-55", className), children: [
+    /* @__PURE__ */ jsxRuntime.jsxs("svg", { viewBox: "0 0 220 181", fill: "none", className: cx("size-full stroke-inherit text-inherit", svgClassName), children: [
+      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "110", cy: "90", r: "80", className: "fill-utility-neutral-100" }),
+      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "26", cy: "30", r: "8", className: "fill-utility-neutral-100" }),
+      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "198", cy: "136", r: "6", className: "fill-utility-neutral-100" }),
+      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "25", cy: "148", r: "10", className: "fill-utility-neutral-100" }),
+      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "210", cy: "56", r: "10", className: "fill-utility-neutral-100" }),
+      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "191", cy: "21", r: "7", className: "fill-utility-neutral-100" }),
+      /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#box-shadow-lg)", children: [
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M110.001 139.432L174 111V30L110.503 2L46 30V111L110.001 139.432Z", className: "fill-utility-neutral-50" }),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M174.5 111.325L174.203 111.457L110.204 139.889L110.001 139.979L109.798 139.889L45.7969 111.457L45.5 111.325V29.6719L45.8008 29.541L110.304 1.54102L110.504 1.4541L110.704 1.54297L174.202 29.543L174.5 29.6738V111.325Z",
+            className: "stroke-border-secondary_alt"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M110 56.9531V139.5L46 111V30.0001L110 56.9531Z", className: "fill-utility-neutral-200" }),
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M110.001 57V139.5L174 111V30L110.001 57Z", fill: "url(#box-gradient-lg)" }),
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M110 57L174 30L110.503 2L46 30L110 57Z", className: "fill-utility-neutral-50" }),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M70.5 19.3627L133.882 46.9503L134.461 67.173L152.299 59.8125L151.759 39.4622L86.3577 12.4868L70.5 19.3627Z",
+            className: "fill-utility-neutral-200"
+          }
+        )
+      ] }),
+      /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
+        /* @__PURE__ */ jsxRuntime.jsxs("filter", { id: "box-shadow-lg", x: "25", y: "0.908508", width: "170", height: "179.618", filterUnits: "userSpaceOnUse", colorInterpolationFilters: "sRGB", children: [
+          /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+          /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
+          /* @__PURE__ */ jsxRuntime.jsx("feMorphology", { radius: "1.5", operator: "erode", in: "SourceAlpha", result: "box-shadow-lg-effect1" }),
+          /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
+          /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
+          /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0" }),
+          /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "BackgroundImageFix", result: "box-shadow-lg-effect1" }),
+          /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
+          /* @__PURE__ */ jsxRuntime.jsx("feMorphology", { radius: "4", operator: "erode", in: "SourceAlpha", result: "box-shadow-lg-effect2" }),
+          /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
+          /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
+          /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0" }),
+          /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "box-shadow-lg-effect1", result: "box-shadow-lg-effect2" }),
+          /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
+          /* @__PURE__ */ jsxRuntime.jsx("feMorphology", { radius: "4", operator: "erode", in: "SourceAlpha", result: "box-shadow-lg-effect3" }),
+          /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
+          /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
+          /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0" }),
+          /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "box-shadow-lg-effect2", result: "box-shadow-lg-effect3" }),
+          /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in: "SourceGraphic", in2: "box-shadow-lg-effect3", result: "shape" })
+        ] }),
+        /* @__PURE__ */ jsxRuntime.jsxs("linearGradient", { id: "box-gradient-lg", x1: "142", y1: "30", x2: "189.255", y2: "113.141", gradientUnits: "userSpaceOnUse", children: [
+          /* @__PURE__ */ jsxRuntime.jsx("stop", { stopColor: "currentColor", className: "text-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "1", stopColor: "currentColor", className: "text-utility-neutral-200" })
+        ] })
+      ] })
+    ] }),
+    children && /* @__PURE__ */ jsxRuntime.jsx(
+      "span",
+      {
+        className: cx(
+          "absolute bottom-5 left-1/2 z-10 flex size-14 -translate-x-1/2 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
+          childrenClassName
+        ),
+        children
+      }
+    )
+  ] });
+};
+var sizes5 = {
+  sm,
+  md,
+  lg
+};
+var CloudIllustration = ({
+  size = "lg",
+  ...otherProps
+}) => {
+  const Pattern = sizes6[size];
+  return /* @__PURE__ */ jsxRuntime.jsx(Pattern, { ...otherProps });
+};
+var sm2 = ({
+  className,
+  svgClassName,
+  childrenClassName,
+  children = /* @__PURE__ */ jsxRuntime.jsx(icons.SearchLg, { className: "size-6" }),
+  ...otherProps
+}) => {
+  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-30 w-38", className), children: [
+    /* @__PURE__ */ jsxRuntime.jsxs(
+      "svg",
+      {
+        viewBox: "0 0 152 120",
+        fill: "none",
+        className: cx("size-full stroke-inherit text-inherit", svgClassName),
+        children: [
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "76", cy: "52", r: "52", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "21", cy: "19", r: "5", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "18", cy: "109", r: "7", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "145", cy: "35", r: "7", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "134", cy: "8", r: "4", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#filter-01-sm)", children: [
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M78.6 16C67.8273 16 58.2978 21.3233 52.4987 29.4829C50.605 29.0363 48.6301 28.8 46.6 28.8C32.4615 28.8 21 40.2615 21 54.4C21 68.5385 32.4615 80 46.6 80L110.6 80C122.971 80 133 69.9712 133 57.6C133 45.2288 122.971 35.2 110.6 35.2C109.721 35.2 108.854 35.2506 108.002 35.349C103.098 23.9677 91.7797 16 78.6 16Z",
+                className: "fill-bg-secondary"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M78.6 15.5C67.7787 15.5 58.1927 20.7893 52.2864 28.9214C50.4555 28.5145 48.5525 28.3 46.6 28.3C32.1854 28.3 20.5 39.9854 20.5 54.4C20.5 68.8146 32.1854 80.5 46.6 80.5L110.6 80.5C123.247 80.5 133.5 70.2473 133.5 57.6C133.5 44.9527 123.247 34.7 110.6 34.7C109.828 34.7 109.065 34.7382 108.313 34.8128C103.256 23.4354 91.8553 15.5 78.6 15.5Z",
+                className: "stroke-border-secondary_alt"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "ellipse",
+              {
+                cx: "46.6",
+                cy: "54.3998",
+                rx: "25.6",
+                ry: "25.6",
+                fill: "url(#cloud-gradient-01-sm)"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "78.6", cy: "48", r: "32", fill: "url(#cloud-gradient-02-sm)" }),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "ellipse",
+              {
+                cx: "110.6",
+                cy: "57.6002",
+                rx: "22.4",
+                ry: "22.4",
+                fill: "url(#cloud-gradient-03-sm)"
+              }
+            )
+          ] }),
+          /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "filter",
+              {
+                id: "filter-01-sm",
+                x: "0",
+                y: "15",
+                width: "154",
+                height: "106",
+                filterUnits: "userSpaceOnUse",
+                colorInterpolationFilters: "sRGB",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "1.5",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect-01-sm"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "BackgroundImageFix",
+                      result: "effect-01-sm"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect-02-sm"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "effect-02-sm", result: "effect-02-sm" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect-03-sm"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "effect-02-sm", result: "effect-03-sm" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in: "SourceGraphic",
+                      in2: "effect-03-sm",
+                      result: "shape"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "cloud-gradient-01-sm",
+                x1: "26.9429",
+                y1: "37.4855",
+                x2: "72.2",
+                y2: "79.9998",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-200"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "0.350715",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "cloud-gradient-02-sm",
+                x1: "54.0286",
+                y1: "26.8571",
+                x2: "110.6",
+                y2: "80",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-200"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "0.350715",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "cloud-gradient-03-sm",
+                x1: "93.4",
+                y1: "42.8002",
+                x2: "133",
+                y2: "80.0002",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-200"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "0.350715",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            )
+          ] })
+        ]
+      }
+    ),
+    children && /* @__PURE__ */ jsxRuntime.jsx(
+      "span",
+      {
+        className: cx(
+          "absolute inset-x-13 bottom-2 z-10 flex size-12 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
+          childrenClassName
+        ),
+        children
+      }
+    )
+  ] });
+};
+var md2 = ({
+  className,
+  svgClassName,
+  childrenClassName,
+  children = /* @__PURE__ */ jsxRuntime.jsx(icons.SearchLg, { className: "size-7" }),
+  ...otherProps
+}) => {
+  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-32 w-43", className), children: [
+    /* @__PURE__ */ jsxRuntime.jsxs(
+      "svg",
+      {
+        viewBox: "0 0 182 137",
+        fill: "none",
+        className: cx("size-full stroke-inherit text-inherit", svgClassName),
+        children: [
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "91", cy: "64", r: "64", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "25", cy: "20", r: "6", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "22", cy: "112", r: "8", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "165", cy: "36", r: "8", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "154", cy: "9", r: "5", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#filter-01-md)", children: [
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M93 16C79.534 16 67.6222 22.6541 60.3733 32.8536C58.0062 32.2954 55.5376 32 53 32C35.3269 32 21 46.3269 21 64C21 81.6731 35.3269 96 53 96H133C148.464 96 161 83.464 161 68C161 52.536 148.464 40 133 40C131.902 40 130.818 40.0633 129.752 40.1863C123.623 25.9596 109.475 16 93 16Z",
+                className: "fill-bg-secondary"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M93 15.5C79.4856 15.5 67.5173 22.1198 60.161 32.2916C57.8566 31.7734 55.4599 31.5 53 31.5C35.0507 31.5 20.5 46.0507 20.5 64C20.5 81.9493 35.0507 96.5 53 96.5H133C148.74 96.5 161.5 83.7401 161.5 68C161.5 52.2599 148.74 39.5 133 39.5C132.009 39.5 131.029 39.5506 130.064 39.6495C123.78 25.427 109.55 15.5 93 15.5Z",
+                stroke: "black",
+                strokeOpacity: "0.08"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "53", cy: "64", r: "32", fill: "url(#cloud-gradient-01-md)" }),
+            /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "93", cy: "56", r: "40", fill: "url(#cloud-gradient-02-md)" }),
+            /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "133", cy: "68", r: "28", fill: "url(#cloud-gradient-03-md)" })
+          ] }),
+          /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "filter",
+              {
+                id: "filter-01-md",
+                x: "0",
+                y: "15",
+                width: "182",
+                height: "122",
+                filterUnits: "userSpaceOnUse",
+                colorInterpolationFilters: "sRGB",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "1.5",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect-01-md"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "BackgroundImageFix",
+                      result: "effect-01-md"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect-02-md"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "effect-01-md", result: "effect-02-md" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect-03-md"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "effect-02-md", result: "effect-03-md" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in: "SourceGraphic",
+                      in2: "effect-03-md",
+                      result: "shape"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "cloud-gradient-01-md",
+                x1: "28.4286",
+                y1: "42.8571",
+                x2: "85",
+                y2: "96",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-200"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "0.350715",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "cloud-gradient-02-md",
+                x1: "62.2857",
+                y1: "29.5714",
+                x2: "133",
+                y2: "95.9999",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-200"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "0.350715",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "cloud-gradient-03-md",
+                x1: "111.5",
+                y1: "49.5",
+                x2: "161",
+                y2: "96",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-200"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "0.350715",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            )
+          ] })
+        ]
+      }
+    ),
+    children && /* @__PURE__ */ jsxRuntime.jsx(
+      "span",
+      {
+        className: cx(
+          "absolute bottom-3 left-1/2 z-10 flex size-14 -translate-x-1/2 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
+          childrenClassName
+        ),
+        children
+      }
+    )
+  ] });
+};
+var lg2 = ({
+  className,
+  svgClassName,
+  childrenClassName,
+  children = /* @__PURE__ */ jsxRuntime.jsx(icons.SearchLg, { className: "size-7" }),
+  ...otherProps
+}) => {
+  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-40 w-55", className), children: [
+    /* @__PURE__ */ jsxRuntime.jsxs(
+      "svg",
+      {
+        viewBox: "0 0 220 160",
+        fill: "none",
+        className: cx("size-full stroke-inherit text-inherit", svgClassName),
+        children: [
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "110", cy: "80", r: "80", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "26", cy: "20", r: "8", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "198", cy: "126", r: "6", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "25", cy: "138", r: "10", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "210", cy: "46", r: "10", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "191", cy: "11", r: "7", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#filter-01-lg)", children: [
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "mask",
+              {
+                id: "path-01-lg",
+                maskUnits: "userSpaceOnUse",
+                x: "23",
+                y: "15",
+                width: "176",
+                height: "102",
+                fill: "black",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx("rect", { fill: "white", x: "23", y: "15", width: "176", height: "102" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "path",
+                    {
+                      fillRule: "evenodd",
+                      clipRule: "evenodd",
+                      d: "M113.486 16C96.7495 16 81.9448 24.2701 72.9354 36.9466C69.9934 36.2528 66.9253 35.8857 63.7714 35.8857C41.8063 35.8857 24 53.692 24 75.6571C24 97.6223 41.8063 115.429 63.7714 115.429H163.2C182.42 115.429 198 99.8481 198 80.6286C198 61.4091 182.42 45.8286 163.2 45.8286C161.835 45.8286 160.488 45.9072 159.164 46.0601C151.546 28.3784 133.961 16 113.486 16Z"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                fillRule: "evenodd",
+                clipRule: "evenodd",
+                d: "M113.486 16C96.7495 16 81.9448 24.2701 72.9354 36.9466C69.9934 36.2528 66.9253 35.8857 63.7714 35.8857C41.8063 35.8857 24 53.692 24 75.6571C24 97.6223 41.8063 115.429 63.7714 115.429H163.2C182.42 115.429 198 99.8481 198 80.6286C198 61.4091 182.42 45.8286 163.2 45.8286C161.835 45.8286 160.488 45.9072 159.164 46.0601C151.546 28.3784 133.961 16 113.486 16Z",
+                className: "fill-bg-secondary"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M72.9354 36.9466L72.7059 37.9199L73.3607 38.0744L73.7505 37.5259L72.9354 36.9466ZM63.7714 115.429V116.429V115.429ZM159.164 46.0601L158.245 46.4558L158.54 47.1389L159.279 47.0535L159.164 46.0601ZM73.7505 37.5259C82.5804 25.102 97.0869 17 113.486 17V15C96.412 15 81.3092 23.4382 72.1203 36.3673L73.7505 37.5259ZM63.7714 36.8857C66.8474 36.8857 69.8386 37.2437 72.7059 37.9199L73.1649 35.9733C70.1483 35.2619 67.0031 34.8857 63.7714 34.8857V36.8857ZM25 75.6571C25 54.2443 42.3586 36.8857 63.7714 36.8857V34.8857C41.254 34.8857 23 53.1397 23 75.6571H25ZM63.7714 114.429C42.3586 114.429 25 97.07 25 75.6571H23C23 98.1746 41.254 116.429 63.7714 116.429V114.429ZM163.2 114.429H63.7714V116.429H163.2V114.429ZM197 80.6286C197 99.2958 181.867 114.429 163.2 114.429V116.429C182.972 116.429 199 100.4 199 80.6286H197ZM163.2 46.8286C181.867 46.8286 197 61.9613 197 80.6286H199C199 60.8568 182.972 44.8286 163.2 44.8286V46.8286ZM159.279 47.0535C160.565 46.905 161.873 46.8286 163.2 46.8286V44.8286C161.796 44.8286 160.411 44.9094 159.049 45.0667L159.279 47.0535ZM113.486 17C133.548 17 150.78 29.1277 158.245 46.4558L160.082 45.6644C152.312 27.6291 134.375 15 113.486 15V17Z",
+                className: "fill-border-secondary_alt",
+                mask: "url(#path-01-lg)"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "circle",
+              {
+                cx: "63.7714",
+                cy: "75.6572",
+                r: "39.7714",
+                fill: "url(#cloud-gradient-01-lg)"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "circle",
+              {
+                cx: "113.486",
+                cy: "65.7143",
+                r: "49.7143",
+                fill: "url(#cloud-gradient-02-lg)"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "circle",
+              {
+                cx: "163.2",
+                cy: "80.6286",
+                r: "34.8",
+                fill: "url(#cloud-gradient-03-lg)"
+              }
+            )
+          ] }),
+          /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "filter",
+              {
+                id: "filter-01-lg",
+                x: "3",
+                y: "15",
+                width: "216",
+                height: "141.429",
+                filterUnits: "userSpaceOnUse",
+                colorInterpolationFilters: "sRGB",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "1.5",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect-01-lg"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "BackgroundImageFix",
+                      result: "effect-01-lg"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect-02-lg"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "effect-01-lg", result: "effect-02-lg" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect-03-lg"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "effect-02-lg", result: "effect-03-lg" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in: "SourceGraphic",
+                      in2: "effect-03-lg",
+                      result: "shape"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "cloud-gradient-01-lg",
+                x1: "33.2326",
+                y1: "49.3796",
+                x2: "103.543",
+                y2: "115.429",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-200"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "0.350715",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "cloud-gradient-02-lg",
+                x1: "75.3122",
+                y1: "32.8673",
+                x2: "163.2",
+                y2: "115.428",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-200"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "0.350715",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "cloud-gradient-03-lg",
+                x1: "136.479",
+                y1: "57.6357",
+                x2: "198",
+                y2: "115.429",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-200"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "0.350715",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            )
+          ] })
+        ]
+      }
+    ),
+    children && /* @__PURE__ */ jsxRuntime.jsx(
+      "span",
+      {
+        className: cx(
+          "absolute bottom-5 left-1/2 z-10 flex size-14 -translate-x-1/2 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
+          childrenClassName
+        ),
+        children
+      }
+    )
+  ] });
+};
+var sizes6 = {
+  sm: sm2,
+  md: md2,
+  lg: lg2
+};
+var CreditCardIllustration = ({
+  size = "lg",
+  ...otherProps
+}) => {
+  const Pattern = sizes7[size];
+  return /* @__PURE__ */ jsxRuntime.jsx(Pattern, { ...otherProps });
+};
+var sm3 = ({
+  className,
+  svgClassName,
+  childrenClassName,
+  children = /* @__PURE__ */ jsxRuntime.jsx(icons.AlertCircle, { className: "size-6" }),
+  ...otherProps
+}) => {
+  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-29.5 w-38", className), children: [
+    /* @__PURE__ */ jsxRuntime.jsxs(
+      "svg",
+      {
+        viewBox: "0 0 152 118",
+        fill: "none",
+        className: cx("size-full stroke-inherit text-inherit", svgClassName),
+        children: [
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "21", cy: "5", r: "5", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "18", cy: "109", r: "7", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "145", cy: "35", r: "7", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "134", cy: "8", r: "4", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "76", cy: "52", r: "52", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#credit-card-shadow-sm)", children: [
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M18 18C18 14.6863 20.6863 12 24 12H127C130.314 12 133 14.6863 133 18V78C133 81.3137 130.314 84 127 84H24C20.6863 84 18 81.3137 18 78V18Z",
+                fill: "url(#credit-card-gradient-sm)"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M127 11.75C130.452 11.75 133.25 14.5482 133.25 18V78C133.25 81.4518 130.452 84.25 127 84.25H24C20.5482 84.25 17.75 81.4518 17.75 78V18C17.75 14.5482 20.5482 11.75 24 11.75H127Z",
+                className: "stroke-border-secondary_alt",
+                strokeWidth: "0.5"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M28 28C28 26.8954 28.8954 26 30 26H46C47.1046 26 48 26.8954 48 28V39C48 40.1046 47.1046 41 46 41H30C28.8954 41 28 40.1046 28 39V28Z",
+                className: "fill-utility-neutral-200"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "circle",
+              {
+                cx: "114.667",
+                cy: "32.3335",
+                r: "8.33333",
+                className: "fill-utility-neutral-300"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "circle",
+              {
+                cx: "104.667",
+                cy: "32.3333",
+                r: "8.33333",
+                className: "fill-utility-neutral-200"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M28 73.6667C28 72.7462 28.7462 72 29.6667 72H46.3333C47.2538 72 48 72.7462 48 73.6667C48 74.5871 47.2538 75.3333 46.3333 75.3333H29.6667C28.7462 75.3333 28 74.5871 28 73.6667Z",
+                className: "fill-utility-neutral-300"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M53 73.6667C53 72.7462 53.7462 72 54.6667 72H71.3333C72.2538 72 73 72.7462 73 73.6667C73 74.5871 72.2538 75.3333 71.3333 75.3333H54.6667C53.7462 75.3333 53 74.5871 53 73.6667Z",
+                className: "fill-utility-neutral-300"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M78 73.6667C78 72.7462 78.7462 72 79.6667 72H96.3333C97.2538 72 98 72.7462 98 73.6667C98 74.5871 97.2538 75.3333 96.3333 75.3333H79.6667C78.7462 75.3333 78 74.5871 78 73.6667Z",
+                className: "fill-utility-neutral-300"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M103 73.6667C103 72.7462 103.746 72 104.667 72H121.333C122.254 72 123 72.7462 123 73.6667C123 74.5871 122.254 75.3333 121.333 75.3333H104.667C103.746 75.3333 103 74.5871 103 73.6667Z",
+                className: "fill-utility-neutral-300"
+              }
+            )
+          ] }),
+          /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "filter",
+              {
+                id: "credit-card-shadow-sm",
+                x: "0.833333",
+                y: "11.5",
+                width: "149.333",
+                height: "106.333",
+                filterUnits: "userSpaceOnUse",
+                colorInterpolationFilters: "sRGB",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "3.33333",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "credit-card-shadow-sm-effect1"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "6.66667" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "3.33333" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.04 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "BackgroundImageFix",
+                      result: "credit-card-shadow-sm-effect1"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "3.33333",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "credit-card-shadow-sm-effect2"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "16.6667" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "10" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.1 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "credit-card-shadow-sm-effect1",
+                      result: "credit-card-shadow-sm-effect2"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in: "SourceGraphic",
+                      in2: "credit-card-shadow-sm-effect2",
+                      result: "shape"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "credit-card-gradient-sm",
+                x1: "22.0049",
+                y1: "83.1477",
+                x2: "19.9135",
+                y2: "17.2505",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-100"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "1",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            )
+          ] })
+        ]
+      }
+    ),
+    children && /* @__PURE__ */ jsxRuntime.jsx(
+      "span",
+      {
+        className: cx(
+          "absolute inset-x-13 bottom-2 z-10 flex size-12 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
+          childrenClassName
+        ),
+        children
+      }
+    )
+  ] });
+};
+var md3 = ({
+  className,
+  svgClassName,
+  childrenClassName,
+  children = /* @__PURE__ */ jsxRuntime.jsx(icons.AlertCircle, { className: "size-7" }),
+  ...otherProps
+}) => {
+  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-35.75 w-45", className), children: [
+    /* @__PURE__ */ jsxRuntime.jsxs(
+      "svg",
+      {
+        viewBox: "0 0 180 143",
+        fill: "none",
+        className: cx("size-full stroke-inherit text-inherit", svgClassName),
+        children: [
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "90", cy: "64", r: "64", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "24", cy: "6", r: "6", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "21", cy: "112", r: "8", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "164", cy: "36", r: "8", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "153", cy: "9", r: "5", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#credit-card-shadow-md)", children: [
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M21 22C21 18.6863 23.6863 16 27 16H153C156.314 16 159 18.6863 159 22V96C159 99.3137 156.314 102 153 102H27C23.6863 102 21 99.3137 21 96V22Z",
+                fill: "url(#credit-card-gradient-md)"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M153 15.75C156.452 15.75 159.25 18.5482 159.25 22V96C159.25 99.4518 156.452 102.25 153 102.25H27C23.5482 102.25 20.75 99.4518 20.75 96V22C20.75 18.5482 23.5482 15.75 27 15.75H153Z",
+                className: "stroke-border-secondary_alt",
+                strokeWidth: "0.5"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M33 38C33 36.8954 33.8954 36 35 36H55C56.1046 36 57 36.8954 57 38V52C57 53.1046 56.1046 54 55 54H35C33.8954 54 33 53.1046 33 52V38Z",
+                className: "fill-utility-neutral-200"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "circle",
+              {
+                cx: "137",
+                cy: "42",
+                r: "10",
+                className: "fill-utility-neutral-300"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "circle",
+              {
+                cx: "125",
+                cy: "42",
+                r: "10",
+                className: "fill-utility-neutral-200"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M33 89C33 87.8954 33.8954 87 35 87H55C56.1046 87 57 87.8954 57 89C57 90.1046 56.1046 91 55 91H35C33.8954 91 33 90.1046 33 89Z",
+                className: "fill-utility-neutral-300"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M63 89C63 87.8954 63.8954 87 65 87H85C86.1046 87 87 87.8954 87 89C87 90.1046 86.1046 91 85 91H65C63.8954 91 63 90.1046 63 89Z",
+                className: "fill-utility-neutral-300"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M93 89C93 87.8954 93.8954 87 95 87H115C116.105 87 117 87.8954 117 89C117 90.1046 116.105 91 115 91H95C93.8954 91 93 90.1046 93 89Z",
+                className: "fill-utility-neutral-300"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M123 89C123 87.8954 123.895 87 125 87H145C146.105 87 147 87.8954 147 89C147 90.1046 146.105 91 145 91H125C123.895 91 123 90.1046 123 89Z",
+                className: "fill-utility-neutral-300"
+              }
+            )
+          ] }),
+          /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "filter",
+              {
+                id: "credit-card-shadow-md",
+                x: "0.5",
+                y: "15.5",
+                width: "179",
+                height: "127",
+                filterUnits: "userSpaceOnUse",
+                colorInterpolationFilters: "sRGB",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "1.5",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "credit-card-shadow-md-effect1"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "BackgroundImageFix",
+                      result: "credit-card-shadow-md-effect1"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "credit-card-shadow-md-effect2"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "credit-card-shadow-md-effect1",
+                      result: "credit-card-shadow-md-effect2"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "credit-card-shadow-md-effect3"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "credit-card-shadow-md-effect2",
+                      result: "credit-card-shadow-md-effect3"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in: "SourceGraphic",
+                      in2: "credit-card-shadow-md-effect3",
+                      result: "shape"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "credit-card-gradient-md",
+                x1: "25.8058",
+                y1: "100.982",
+                x2: "23.3193",
+                y2: "22.2707",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-100"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "1",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            )
+          ] })
+        ]
+      }
+    ),
+    children && /* @__PURE__ */ jsxRuntime.jsx(
+      "span",
+      {
+        className: cx(
+          "absolute bottom-3 left-1/2 z-10 flex size-14 -translate-x-1/2 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
+          childrenClassName
+        ),
+        children
+      }
+    )
+  ] });
+};
+var lg3 = ({
+  className,
+  svgClassName,
+  childrenClassName,
+  children = /* @__PURE__ */ jsxRuntime.jsx(icons.AlertCircle, { className: "size-7" }),
+  ...otherProps
+}) => {
+  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-41.75 w-55", className), children: [
+    /* @__PURE__ */ jsxRuntime.jsxs(
+      "svg",
+      {
+        viewBox: "0 0 220 167",
+        fill: "none",
+        className: cx("size-full stroke-inherit text-inherit", svgClassName),
+        children: [
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "110", cy: "80", r: "80", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "18", cy: "12", r: "8", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "198", cy: "142", r: "6", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "25", cy: "138", r: "10", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "210", cy: "46", r: "10", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "191", cy: "11", r: "7", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#credit-card-shadow-lg)", children: [
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M27 28C27 24.6863 29.6863 22 33 22H187C190.314 22 193 24.6863 193 28V120C193 123.314 190.314 126 187 126H33C29.6863 126 27 123.314 27 120V28Z",
+                fill: "url(#credit-card-gradient-lg)"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M187 21.75C190.452 21.75 193.25 24.5482 193.25 28V120C193.25 123.452 190.452 126.25 187 126.25H33C29.5482 126.25 26.75 123.452 26.75 120V28C26.75 24.5482 29.5482 21.75 33 21.75H187Z",
+                className: "stroke-border-secondary_alt",
+                strokeWidth: "0.5"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M41.0698 48.186C41.0698 47.0815 41.9653 46.186 43.0698 46.186H68.0931C69.1977 46.186 70.0931 47.0815 70.0931 48.186V65.9535C70.0931 67.058 69.1977 67.9535 68.0931 67.9535H43.0698C41.9653 67.9535 41.0698 67.058 41.0698 65.9535V48.186Z",
+                className: "fill-utility-neutral-200"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "circle",
+              {
+                cx: "166.837",
+                cy: "53.4419",
+                r: "12.093",
+                className: "fill-utility-neutral-300"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "circle",
+              {
+                cx: "152.325",
+                cy: "53.4419",
+                r: "12.093",
+                className: "fill-utility-neutral-200"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M41.0698 110.279C41.0698 108.943 42.1527 107.86 43.4884 107.86H67.6745C69.0102 107.86 70.0931 108.943 70.0931 110.279C70.0931 111.615 69.0102 112.698 67.6745 112.698H43.4884C42.1527 112.698 41.0698 111.615 41.0698 110.279Z",
+                className: "fill-utility-neutral-300"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M77.3489 110.279C77.3489 108.943 78.4317 107.86 79.7675 107.86H103.954C105.289 107.86 106.372 108.943 106.372 110.279C106.372 111.615 105.289 112.698 103.954 112.698H79.7675C78.4317 112.698 77.3489 111.615 77.3489 110.279Z",
+                className: "fill-utility-neutral-300"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M113.628 110.279C113.628 108.943 114.711 107.86 116.047 107.86H140.233C141.568 107.86 142.651 108.943 142.651 110.279C142.651 111.615 141.568 112.698 140.233 112.698H116.047C114.711 112.698 113.628 111.615 113.628 110.279Z",
+                className: "fill-utility-neutral-300"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M149.907 110.279C149.907 108.943 150.99 107.86 152.326 107.86H176.512C177.847 107.86 178.93 108.943 178.93 110.279C178.93 111.615 177.847 112.698 176.512 112.698H152.326C150.99 112.698 149.907 111.615 149.907 110.279Z",
+                className: "fill-utility-neutral-300"
+              }
+            )
+          ] }),
+          /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "filter",
+              {
+                id: "credit-card-shadow-lg",
+                x: "6.5",
+                y: "21.5",
+                width: "207",
+                height: "145",
+                filterUnits: "userSpaceOnUse",
+                colorInterpolationFilters: "sRGB",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "1.5",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "credit-card-shadow-lg-effect1"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "BackgroundImageFix",
+                      result: "credit-card-shadow-lg-effect1"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "credit-card-shadow-lg-effect2"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "credit-card-shadow-lg-effect1",
+                      result: "credit-card-shadow-lg-effect2"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "credit-card-shadow-lg-effect3"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "credit-card-shadow-lg-effect2",
+                      result: "credit-card-shadow-lg-effect3"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in: "SourceGraphic",
+                      in2: "credit-card-shadow-lg-effect3",
+                      result: "shape"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "credit-card-gradient-lg",
+                x1: "32.7809",
+                y1: "124.769",
+                x2: "29.758",
+                y2: "29.5842",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-100"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "1",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            )
+          ] })
+        ]
+      }
+    ),
+    children && /* @__PURE__ */ jsxRuntime.jsx(
+      "span",
+      {
+        className: cx(
+          "absolute bottom-5 left-1/2 z-10 flex size-14 -translate-x-1/2 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
+          childrenClassName
+        ),
+        children
+      }
+    )
+  ] });
+};
+var sizes7 = {
+  sm: sm3,
+  md: md3,
+  lg: lg3
+};
+var DocumentsIllustration = ({
+  size = "lg",
+  ...otherProps
+}) => {
+  const Pattern = sizes8[size];
+  return /* @__PURE__ */ jsxRuntime.jsx(Pattern, { ...otherProps });
+};
+var sm4 = ({
+  className,
+  svgClassName,
+  childrenClassName,
+  children = /* @__PURE__ */ jsxRuntime.jsx(icons.UploadCloud02, { className: "size-6" }),
+  ...otherProps
+}) => {
+  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-30 w-40.25", className), children: [
+    /* @__PURE__ */ jsxRuntime.jsxs(
+      "svg",
+      {
+        viewBox: "0 0 161 120",
+        fill: "none",
+        className: cx("size-full stroke-inherit text-inherit", svgClassName),
+        children: [
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "27", cy: "11", r: "5", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "24", cy: "109", r: "7", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "151", cy: "35", r: "7", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "140", cy: "8", r: "4", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "82", cy: "52", r: "52", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#documents-shadow-01-sm)", children: [
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M47.7267 79.1102L80.9652 63.6108C82.634 62.8326 83.356 60.8489 82.5778 59.1801L62.9485 17.0849L49.6564 12.2469L22.4612 24.9282C20.7924 25.7064 20.0704 27.6901 20.8486 29.359L43.296 77.4975C44.0741 79.1663 46.0578 79.8883 47.7267 79.1102Z",
+                fill: "url(#documents-gradient-01-sm)"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M82.8045 59.0745C83.6409 60.8685 82.8648 63.0009 81.071 63.8374L47.8323 79.3368C46.0384 80.1733 43.906 79.3971 43.0694 77.6033L20.622 29.4646L20.5484 29.2952C19.8352 27.5384 20.6177 25.5121 22.3555 24.7017L49.6448 11.9765L63.1313 16.8852L82.8045 59.0745Z",
+                className: "stroke-border-secondary_alt",
+                strokeWidth: "0.5"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M49.6569 12.2471L62.949 17.085L53.884 21.3121L49.6569 12.2471Z",
+                className: "fill-utility-neutral-200"
+              }
+            )
+          ] }),
+          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#documents-shadow-02-sm)", children: [
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M63.6162 67.7831H100.291C102.132 67.7831 103.625 66.2904 103.625 64.4491V18.0022L93.6227 8H63.6162C61.7748 8 60.2821 9.49271 60.2821 11.3341V64.4491C60.2821 66.2904 61.7748 67.7831 63.6162 67.7831Z",
+                fill: "url(#documents-gradient-02-sm)"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M103.875 64.4492C103.875 66.4285 102.27 68.0332 100.291 68.0332H63.6161C61.6368 68.0332 60.0322 66.4285 60.0321 64.4492V11.334L60.037 11.1494C60.1331 9.25583 61.6986 7.75004 63.6161 7.75H93.7264L103.875 17.8984V64.4492Z",
+                className: "stroke-border-secondary_alt",
+                strokeWidth: "0.5"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M93.6226 8L103.625 18.0022H93.6226V8Z",
+                className: "fill-utility-neutral-200"
+              }
+            )
+          ] }),
+          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#documents-shadow-03-sm)", children: [
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M82.4745 63.5909L115.713 79.0903C117.382 79.8685 119.366 79.1465 120.144 77.4777L139.773 35.3825L134.935 22.0903L107.74 9.40903C106.071 8.63085 104.087 9.35286 103.309 11.0217L80.8619 59.1602C80.0837 60.8291 80.8057 62.8128 82.4745 63.5909Z",
+                fill: "url(#documents-gradient-03-sm)"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M120.37 77.5835C119.534 79.3773 117.401 80.1535 115.607 79.317L82.3688 63.8176C80.5749 62.981 79.7988 60.8486 80.6352 59.0547L103.083 10.916L103.165 10.7507C104.053 9.0752 106.108 8.37211 107.846 9.18243L135.135 21.9076L140.044 35.3941L120.37 77.5835Z",
+                className: "stroke-border-secondary_alt",
+                strokeWidth: "0.5"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M134.936 22.0903L139.774 35.3825L130.708 31.1554L134.936 22.0903Z",
+                className: "fill-utility-neutral-200"
+              }
+            )
+          ] }),
+          /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "filter",
+              {
+                id: "documents-shadow-01-sm",
+                x: "-0.560448",
+                y: "8.0199",
+                width: "104.547",
+                height: "112.499",
+                filterUnits: "userSpaceOnUse",
+                colorInterpolationFilters: "sRGB",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "1.5",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect1_dropShadow_1182_1949"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "BackgroundImageFix",
+                      result: "effect1_dropShadow_1182_1949"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect2_dropShadow_1182_1949"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "effect1_dropShadow_1182_1949",
+                      result: "effect2_dropShadow_1182_1949"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect3_dropShadow_1182_1949"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "effect2_dropShadow_1182_1949",
+                      result: "effect3_dropShadow_1182_1949"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in: "SourceGraphic",
+                      in2: "effect3_dropShadow_1182_1949",
+                      result: "shape"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "filter",
+              {
+                id: "documents-shadow-02-sm",
+                x: "39.7821",
+                y: "7.5",
+                width: "84.3428",
+                height: "100.783",
+                filterUnits: "userSpaceOnUse",
+                colorInterpolationFilters: "sRGB",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "1.5",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect1_dropShadow_1182_1949"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "BackgroundImageFix",
+                      result: "effect1_dropShadow_1182_1949"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect2_dropShadow_1182_1949"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "effect1_dropShadow_1182_1949",
+                      result: "effect2_dropShadow_1182_1949"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect3_dropShadow_1182_1949"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "effect2_dropShadow_1182_1949",
+                      result: "effect3_dropShadow_1182_1949"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in: "SourceGraphic",
+                      in2: "effect3_dropShadow_1182_1949",
+                      result: "shape"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "filter",
+              {
+                id: "documents-shadow-03-sm",
+                x: "59.4529",
+                y: "8",
+                width: "104.547",
+                height: "112.499",
+                filterUnits: "userSpaceOnUse",
+                colorInterpolationFilters: "sRGB",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "1.5",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect1_dropShadow_1182_1949"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "BackgroundImageFix",
+                      result: "effect1_dropShadow_1182_1949"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect2_dropShadow_1182_1949"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "effect1_dropShadow_1182_1949",
+                      result: "effect2_dropShadow_1182_1949"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect3_dropShadow_1182_1949"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "effect2_dropShadow_1182_1949",
+                      result: "effect3_dropShadow_1182_1949"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in: "SourceGraphic",
+                      in2: "effect3_dropShadow_1182_1949",
+                      result: "shape"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "documents-gradient-01-sm",
+                x1: "45.7739",
+                y1: "79.2399",
+                x2: "19.2854",
+                y2: "31.4527",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-100"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "1",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "documents-gradient-02-sm",
+                x1: "61.7915",
+                y1: "67.0755",
+                x2: "57.9806",
+                y2: "12.571",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-100"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "1",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "documents-gradient-03-sm",
+                x1: "81.1199",
+                y1: "62.1785",
+                x2: "100.701",
+                y2: "11.17",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-100"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "1",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            )
+          ] })
+        ]
+      }
+    ),
+    children && /* @__PURE__ */ jsxRuntime.jsx(
+      "span",
+      {
+        className: cx(
+          "absolute inset-x-13 bottom-2 z-10 flex size-12 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
+          childrenClassName
+        ),
+        children
+      }
+    )
+  ] });
+};
+var md4 = ({
+  className,
+  svgClassName,
+  childrenClassName,
+  children = /* @__PURE__ */ jsxRuntime.jsx(icons.UploadCloud02, { className: "size-7" }),
+  ...otherProps
+}) => {
+  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-34.25 w-46.25", className), children: [
+    /* @__PURE__ */ jsxRuntime.jsxs(
+      "svg",
+      {
+        viewBox: "0 0 185 137",
+        fill: "none",
+        className: cx("size-full stroke-inherit text-inherit", svgClassName),
+        children: [
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "95", cy: "64", r: "64", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "29", cy: "12", r: "6", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "26", cy: "112", r: "8", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "173", cy: "96", r: "8", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "158", cy: "9", r: "5", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#documents-shadow-01-md)", children: [
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M53.9372 95.3137L93.8147 76.7185C95.8169 75.7848 96.6831 73.4049 95.7495 71.4028L72.1994 20.8995L56.2523 15.0953L23.6252 30.3095C21.6231 31.2431 20.7569 33.6231 21.6905 35.6252L48.6215 93.3789C49.5551 95.3811 51.935 96.2473 53.9372 95.3137Z",
+                fill: "url(#documents-gradient-01-md)"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M95.9762 71.2975C96.9679 73.4247 96.0477 75.9536 93.9206 76.9455L54.043 95.5407C51.9159 96.5326 49.3872 95.612 48.3951 93.485L21.4639 35.7309C20.4719 33.6036 21.3923 31.0749 23.5196 30.0829L56.2405 14.8249L72.3823 20.7001L95.9762 71.2975Z",
+                className: "stroke-border-secondary_alt",
+                strokeWidth: "0.5"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M56.2523 15.0952L72.1994 20.8995L61.3237 25.9709L56.2523 15.0952Z",
+                className: "fill-utility-neutral-200"
+              }
+            )
+          ] }),
+          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#documents-shadow-02-md)", children: [
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M73 81.7241H117C119.209 81.7241 121 79.9333 121 77.7241V22L109 10H73C70.7909 10 69 11.7909 69 14V77.7241C69 79.9333 70.7909 81.7241 73 81.7241Z",
+                fill: "url(#documents-gradient-02-md)"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M121.25 77.7246C121.25 80.0716 119.347 81.9746 117 81.9746H73C70.6529 81.9746 68.7503 80.0716 68.75 77.7246V14C68.75 11.6528 70.6528 9.75 73 9.75H109.104L121.25 21.8965V77.7246Z",
+                className: "stroke-border-secondary_alt",
+                strokeWidth: "0.5"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M109 10L121 22H109V10Z",
+                className: "fill-utility-neutral-200"
+              }
+            )
+          ] }),
+          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#documents-shadow-03-md)", children: [
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M95.6253 76.6946L135.503 95.2898C137.505 96.2234 139.885 95.3572 140.819 93.3551L164.369 42.8518L158.564 26.9047L125.937 11.6905C123.935 10.7569 121.555 11.6231 120.622 13.6252L93.6906 71.3789C92.7569 73.3811 93.6232 75.761 95.6253 76.6946Z",
+                fill: "url(#documents-gradient-03-md)"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M141.045 93.4611C140.053 95.5881 137.524 96.5087 135.397 95.5168L95.5195 76.9216C93.3923 75.9297 92.4721 73.4009 93.4638 71.2737L120.395 13.5196C121.387 11.3923 123.916 10.4719 126.043 11.4639L158.764 26.7219L164.639 42.8637L141.045 93.4611Z",
+                className: "stroke-border-secondary_alt",
+                strokeWidth: "0.5"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M158.564 26.9048L164.369 42.8519L153.493 37.7805L158.564 26.9048Z",
+                className: "fill-utility-neutral-200"
+              }
+            )
+          ] }),
+          /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "filter",
+              {
+                id: "documents-shadow-01-md",
+                x: "0",
+                y: "10.0238",
+                width: "117.44",
+                height: "126.98",
+                filterUnits: "userSpaceOnUse",
+                colorInterpolationFilters: "sRGB",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "1.5",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect1_dropShadow_1182_2009"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "BackgroundImageFix",
+                      result: "effect1_dropShadow_1182_2009"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect2_dropShadow_1182_2009"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "effect1_dropShadow_1182_2009",
+                      result: "effect2_dropShadow_1182_2009"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect3_dropShadow_1182_2009"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "effect2_dropShadow_1182_2009",
+                      result: "effect3_dropShadow_1182_2009"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in: "SourceGraphic",
+                      in2: "effect3_dropShadow_1182_2009",
+                      result: "shape"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "filter",
+              {
+                id: "documents-shadow-02-md",
+                x: "48.5",
+                y: "9.5",
+                width: "93",
+                height: "112.724",
+                filterUnits: "userSpaceOnUse",
+                colorInterpolationFilters: "sRGB",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "1.5",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect1_dropShadow_1182_2009"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "BackgroundImageFix",
+                      result: "effect1_dropShadow_1182_2009"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect2_dropShadow_1182_2009"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "effect1_dropShadow_1182_2009",
+                      result: "effect2_dropShadow_1182_2009"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect3_dropShadow_1182_2009"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "effect2_dropShadow_1182_2009",
+                      result: "effect3_dropShadow_1182_2009"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in: "SourceGraphic",
+                      in2: "effect3_dropShadow_1182_2009",
+                      result: "shape"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "filter",
+              {
+                id: "documents-shadow-03-md",
+                x: "72.0001",
+                y: "10",
+                width: "117.44",
+                height: "126.98",
+                filterUnits: "userSpaceOnUse",
+                colorInterpolationFilters: "sRGB",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "1.5",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect1_dropShadow_1182_2009"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "BackgroundImageFix",
+                      result: "effect1_dropShadow_1182_2009"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect2_dropShadow_1182_2009"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "effect1_dropShadow_1182_2009",
+                      result: "effect2_dropShadow_1182_2009"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect3_dropShadow_1182_2009"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "effect2_dropShadow_1182_2009",
+                      result: "effect3_dropShadow_1182_2009"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in: "SourceGraphic",
+                      in2: "effect3_dropShadow_1182_2009",
+                      result: "shape"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "documents-gradient-01-md",
+                x1: "51.5944",
+                y1: "95.4694",
+                x2: "19.8151",
+                y2: "38.1371",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-100"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "1",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "documents-gradient-02-md",
+                x1: "70.8109",
+                y1: "80.8751",
+                x2: "66.2388",
+                y2: "15.484",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-100"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "1",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "documents-gradient-03-md",
+                x1: "94.0001",
+                y1: "75",
+                x2: "117.492",
+                y2: "13.8032",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-100"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "1",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            )
+          ] })
+        ]
+      }
+    ),
+    children && /* @__PURE__ */ jsxRuntime.jsx(
+      "span",
+      {
+        className: cx(
+          "absolute bottom-3 left-1/2 z-10 flex size-14 -translate-x-1/2 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
+          childrenClassName
+        ),
+        children
+      }
+    )
+  ] });
+};
+var lg4 = ({
+  className,
+  svgClassName,
+  childrenClassName,
+  children = /* @__PURE__ */ jsxRuntime.jsx(icons.UploadCloud02, { className: "size-7" }),
+  ...otherProps
+}) => {
+  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-41.5 w-57.5", className), children: [
+    /* @__PURE__ */ jsxRuntime.jsxs(
+      "svg",
+      {
+        viewBox: "0 0 230 166",
+        fill: "none",
+        className: cx("size-full stroke-inherit text-inherit", svgClassName),
+        children: [
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "118", cy: "80", r: "80", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "34", cy: "20", r: "8", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "206", cy: "126", r: "6", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "33", cy: "138", r: "10", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "218", cy: "38", r: "10", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "199", cy: "11", r: "7", className: "fill-utility-neutral-100" }),
+          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#documents-shadow-01-lg)", children: [
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M64.0781 124.214L116.529 99.7552C119.163 98.5272 120.302 95.3969 119.074 92.7634L88.0986 26.3361L67.1232 18.7017L24.2085 38.7132C21.5751 39.9412 20.4357 43.0715 21.6637 45.7049L57.0863 121.669C58.3143 124.302 61.4446 125.442 64.0781 124.214Z",
+                fill: "url(#documents-gradient-01-lg)"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M119.301 92.6576C120.587 95.4162 119.394 98.6959 116.635 99.9823L64.1844 124.44C61.4258 125.727 58.1461 124.533 56.8597 121.775L21.4374 45.811C20.151 43.0524 21.3447 39.7727 24.1033 38.4864L67.1114 18.4314L67.2087 18.4668L88.1843 26.1006L88.2816 26.136L119.301 92.6576Z",
+                className: "stroke-border-secondary_alt",
+                strokeWidth: "0.5"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M67.123 18.7017L88.0984 26.3361L73.7935 33.0066L67.123 18.7017Z",
+                className: "fill-utility-neutral-200"
+              }
+            )
+          ] }),
+          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#documents-shadow-02-lg)", children: [
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M89.1516 106.339H147.025C149.931 106.339 152.286 103.984 152.286 101.078V27.7837L136.503 12H89.1516C86.2459 12 83.8904 14.3555 83.8904 17.2612V101.078C83.8904 103.984 86.2459 106.339 89.1516 106.339Z",
+                fill: "url(#documents-gradient-02-lg)"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M152.537 101.078C152.537 104.122 150.069 106.59 147.025 106.59H89.1521C86.1083 106.59 83.6404 104.122 83.6404 101.078V17.2617C83.6404 14.2179 86.1083 11.75 89.1521 11.75H136.606L136.679 11.8232L152.464 27.6064L152.537 27.6797V101.078Z",
+                className: "stroke-border-secondary_alt",
+                strokeWidth: "0.5"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M136.503 12L152.286 27.7837H136.503V12Z",
+                className: "fill-utility-neutral-200"
+              }
+            )
+          ] }),
+          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#documents-shadow-03-lg)", children: [
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M118.911 99.724L171.362 124.182C173.996 125.41 177.126 124.271 178.354 121.638L209.329 55.2103L201.695 34.2349L158.78 14.2235C156.147 12.9955 153.017 14.1348 151.789 16.7683L116.366 92.7322C115.138 95.3657 116.277 98.496 118.911 99.724Z",
+                fill: "url(#documents-gradient-03-lg)"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M178.581 121.743C177.295 124.502 174.015 125.696 171.256 124.409L118.805 99.9512C116.047 98.6649 114.853 95.3851 116.139 92.6265L151.562 16.6631C152.848 13.9045 156.128 12.7108 158.886 13.9971L201.894 34.0521L201.93 34.1494L209.565 55.1245L209.6 55.2219L178.581 121.743Z",
+                className: "stroke-border-secondary_alt",
+                strokeWidth: "0.5"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsx(
+              "path",
+              {
+                d: "M201.695 34.2349L209.329 55.2102L195.024 48.5398L201.695 34.2349Z",
+                className: "fill-utility-neutral-200"
+              }
+            )
+          ] }),
+          /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "filter",
+              {
+                id: "documents-shadow-01-lg",
+                x: "-0.559753",
+                y: "12.0312",
+                width: "141.857",
+                height: "154.406",
+                filterUnits: "userSpaceOnUse",
+                colorInterpolationFilters: "sRGB",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "1.5",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect1_dropShadow_1182_2741"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "BackgroundImageFix",
+                      result: "effect1_dropShadow_1182_2741"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect2_dropShadow_1182_2741"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "effect1_dropShadow_1182_2741",
+                      result: "effect2_dropShadow_1182_2741"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect3_dropShadow_1182_2741"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "effect2_dropShadow_1182_2741",
+                      result: "effect3_dropShadow_1182_2741"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in: "SourceGraphic",
+                      in2: "effect3_dropShadow_1182_2741",
+                      result: "shape"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "filter",
+              {
+                id: "documents-shadow-02-lg",
+                x: "63.3904",
+                y: "11.5",
+                width: "109.396",
+                height: "135.339",
+                filterUnits: "userSpaceOnUse",
+                colorInterpolationFilters: "sRGB",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "1.5",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect1_dropShadow_1182_2741"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "BackgroundImageFix",
+                      result: "effect1_dropShadow_1182_2741"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect2_dropShadow_1182_2741"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "effect1_dropShadow_1182_2741",
+                      result: "effect2_dropShadow_1182_2741"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect3_dropShadow_1182_2741"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "effect2_dropShadow_1182_2741",
+                      result: "effect3_dropShadow_1182_2741"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in: "SourceGraphic",
+                      in2: "effect3_dropShadow_1182_2741",
+                      result: "shape"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "filter",
+              {
+                id: "documents-shadow-03-lg",
+                x: "94.1425",
+                y: "12",
+                width: "141.857",
+                height: "154.406",
+                filterUnits: "userSpaceOnUse",
+                colorInterpolationFilters: "sRGB",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "1.5",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect1_dropShadow_1182_2741"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "BackgroundImageFix",
+                      result: "effect1_dropShadow_1182_2741"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect2_dropShadow_1182_2741"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "effect1_dropShadow_1182_2741",
+                      result: "effect2_dropShadow_1182_2741"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      in: "SourceAlpha",
+                      type: "matrix",
+                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
+                      result: "hardAlpha"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feMorphology",
+                    {
+                      radius: "4",
+                      operator: "erode",
+                      in: "SourceAlpha",
+                      result: "effect3_dropShadow_1182_2741"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
+                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feColorMatrix",
+                    {
+                      type: "matrix",
+                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in2: "effect2_dropShadow_1182_2741",
+                      result: "effect3_dropShadow_1182_2741"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "feBlend",
+                    {
+                      mode: "normal",
+                      in: "SourceGraphic",
+                      in2: "effect3_dropShadow_1182_2741",
+                      result: "shape"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "documents-gradient-01-lg",
+                x1: "60.9966",
+                y1: "124.418",
+                x2: "19.197",
+                y2: "49.0089",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-100"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "1",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "documents-gradient-02-lg",
+                x1: "86.2723",
+                y1: "105.223",
+                x2: "80.2585",
+                y2: "19.2131",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-100"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "1",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxRuntime.jsxs(
+              "linearGradient",
+              {
+                id: "documents-gradient-03-lg",
+                x1: "116.773",
+                y1: "97.4951",
+                x2: "147.672",
+                y2: "17.0024",
+                gradientUnits: "userSpaceOnUse",
+                children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-100"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntime.jsx(
+                    "stop",
+                    {
+                      offset: "1",
+                      stopColor: "currentColor",
+                      className: "text-utility-neutral-50"
+                    }
+                  )
+                ]
+              }
+            )
+          ] })
+        ]
+      }
+    ),
+    children && /* @__PURE__ */ jsxRuntime.jsx(
+      "span",
+      {
+        className: cx(
+          "absolute bottom-5 left-1/2 z-10 flex size-14 -translate-x-1/2 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
+          childrenClassName
+        ),
+        children
+      }
+    )
+  ] });
+};
+var sizes8 = {
+  sm: sm4,
+  md: md4,
+  lg: lg4
+};
+var illustrations = {
+  box: BoxIllustration,
+  cloud: CloudIllustration,
+  documents: DocumentsIllustration,
+  "credit-card": CreditCardIllustration
+};
+var Illustration = ({ name, ...props }) => {
+  const Component = illustrations[name];
+  return /* @__PURE__ */ jsxRuntime.jsx(Component, { ...props });
 };
 var IPhoneMockup = ({ image, imageDark, theme, className, ...svgProps }) => {
   const id = React2.useId();
@@ -1858,10 +4971,10 @@ var IPhoneMockup = ({ image, imageDark, theme, className, ...svgProps }) => {
 };
 var GridCheck = (props) => {
   const { size = "md", className } = props;
-  const Pattern = sizes4[size];
+  const Pattern = sizes9[size];
   return /* @__PURE__ */ jsxRuntime.jsx(Pattern, { className });
 };
-var md = (props) => {
+var md5 = (props) => {
   return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: "960", height: "960", viewBox: "0 0 960 960", fill: "none", ...props, children: [
     /* @__PURE__ */ jsxRuntime.jsx("mask", { id: "mask0_4940_405685", style: { maskType: "alpha" }, maskUnits: "userSpaceOnUse", x: "0", y: "0", width: "960", height: "960", children: /* @__PURE__ */ jsxRuntime.jsx("rect", { width: "960", height: "960", fill: "url(#paint0_radial_4940_405685)" }) }),
     /* @__PURE__ */ jsxRuntime.jsxs("g", { mask: "url(#mask0_4940_405685)", children: [
@@ -2668,7 +5781,7 @@ var md = (props) => {
     ] })
   ] });
 };
-var sm = (props) => {
+var sm5 = (props) => {
   return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: "960", height: "960", viewBox: "0 0 960 960", fill: "none", ...props, children: [
     /* @__PURE__ */ jsxRuntime.jsx("mask", { id: "mask0_4940_405682", style: { maskType: "alpha" }, maskUnits: "userSpaceOnUse", x: "0", y: "0", width: "960", height: "960", children: /* @__PURE__ */ jsxRuntime.jsx("rect", { width: "960", height: "960", fill: "url(#paint0_radial_4940_405682)" }) }),
     /* @__PURE__ */ jsxRuntime.jsxs("g", { mask: "url(#mask0_4940_405682)", children: [
@@ -4543,10 +7656,18 @@ var sm = (props) => {
     ] })
   ] });
 };
-var sizes4 = {
-  sm,
-  md
+var sizes9 = {
+  sm: sm5,
+  md: md5
 };
+
+// src/components/icons/CreditCardIcons.tsx
+var CreditCardIcons_exports = {};
+__export(CreditCardIcons_exports, {
+  MastercardIcon: () => MastercardIcon,
+  MastercardIconWhite: () => MastercardIconWhite,
+  PaypassIcon: () => PaypassIcon
+});
 var PaypassIcon = (props) => {
   return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: "20", height: "24", viewBox: "0 0 20 24", fill: "none", ...props, children: [
     /* @__PURE__ */ jsxRuntime.jsx("g", { clipPath: "url(#clip0_1307_7682)", children: /* @__PURE__ */ jsxRuntime.jsx(
@@ -4625,7 +7746,7 @@ var MastercardIcon = (props) => {
     )
   ] });
 };
-var styles7 = sortCx({
+var styles8 = sortCx({
   // Normal
   transparent: {
     root: "bg-black/10 bg-linear-to-br from-white/30 to-transparent backdrop-blur-[6px] before:pointer-events-none before:absolute before:inset-0 before:z-1 before:rounded-[inherit] before:mask-linear-135 before:mask-linear-to-white/20 before:ring-1 before:ring-white/30 before:ring-inset",
@@ -4773,7 +7894,7 @@ var CreditCard = ({
             width: `${originalWidth}px`,
             height: `${originalHeight}px`
           },
-          className: cx("absolute top-0 left-0 flex origin-top-left flex-col justify-between overflow-hidden rounded-2xl p-4", styles7[type].root),
+          className: cx("absolute top-0 left-0 flex origin-top-left flex-col justify-between overflow-hidden rounded-2xl p-4", styles8[type].root),
           children: [
             STRIP_TYPES.includes(type) && /* @__PURE__ */ jsxRuntime.jsx("div", { className: "pointer-events-none absolute inset-x-0 bottom-0 z-0 h-1/2 bg-neutral-800" }),
             VERTICAL_STRIP_TYPES.includes(type) && /* @__PURE__ */ jsxRuntime.jsx("div", { className: "pointer-events-none absolute inset-y-0 right-22 left-0 z-0 bg-neutral-800" }),
@@ -4784,8 +7905,8 @@ var CreditCard = ({
               /* @__PURE__ */ jsxRuntime.jsx("div", { className: "bg-green-500 size-20 rounded-br-full opacity-30 mix-blend-normal" })
             ] }),
             /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "relative flex items-start justify-between px-1 pt-1", children: [
-              /* @__PURE__ */ jsxRuntime.jsx("div", { className: cx("text-md leading-[normal] font-semibold", styles7[type].company), children: company }),
-              /* @__PURE__ */ jsxRuntime.jsx(PaypassIcon, { className: styles7[type].paypassIcon })
+              /* @__PURE__ */ jsxRuntime.jsx("div", { className: cx("text-md leading-[normal] font-semibold", styles8[type].company), children: company }),
+              /* @__PURE__ */ jsxRuntime.jsx(PaypassIcon, { className: styles8[type].paypassIcon })
             ] }),
             /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "relative flex items-end justify-between gap-3", children: [
               /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "flex min-w-0 flex-col gap-2", children: [
@@ -4796,7 +7917,7 @@ var CreditCard = ({
                       style: {
                         wordBreak: "break-word"
                       },
-                      className: cx("text-xs leading-snug font-semibold tracking-[0.6px] uppercase", styles7[type].footerText),
+                      className: cx("text-xs leading-snug font-semibold tracking-[0.6px] uppercase", styles8[type].footerText),
                       children: cardHolder
                     }
                   ),
@@ -4805,794 +7926,24 @@ var CreditCard = ({
                     {
                       className: cx(
                         "ml-auto text-right text-xs leading-[normal] font-semibold tracking-[0.6px] tabular-nums",
-                        styles7[type].footerText
+                        styles8[type].footerText
                       ),
                       children: cardExpiration
                     }
                   )
                 ] }),
-                /* @__PURE__ */ jsxRuntime.jsxs("div", { className: cx("text-md leading-[normal] font-semibold tracking-[1px] tabular-nums", styles7[type].footerText), children: [
+                /* @__PURE__ */ jsxRuntime.jsxs("div", { className: cx("text-md leading-[normal] font-semibold tracking-[1px] tabular-nums", styles8[type].footerText), children: [
                   cardNumber,
                   /* @__PURE__ */ jsxRuntime.jsx("span", { className: "pointer-events-none invisible inline-block w-0 max-w-0 opacity-0", children: "1" })
                 ] })
               ] }),
-              /* @__PURE__ */ jsxRuntime.jsx("div", { className: cx("flex h-8 w-11.5 shrink-0 items-center justify-center rounded", styles7[type].cardTypeRoot), children: CARD_WITH_COLOR_LOGO.includes(type) ? /* @__PURE__ */ jsxRuntime.jsx(MastercardIcon, {}) : /* @__PURE__ */ jsxRuntime.jsx(MastercardIconWhite, {}) })
+              /* @__PURE__ */ jsxRuntime.jsx("div", { className: cx("flex h-8 w-11.5 shrink-0 items-center justify-center rounded", styles8[type].cardTypeRoot), children: CARD_WITH_COLOR_LOGO.includes(type) ? /* @__PURE__ */ jsxRuntime.jsx(MastercardIcon, {}) : /* @__PURE__ */ jsxRuntime.jsx(MastercardIconWhite, {}) })
             ] })
           ]
         }
       )
     }
   );
-};
-var CreditCardIllustration = ({
-  size = "lg",
-  ...otherProps
-}) => {
-  const Pattern = sizes5[size];
-  return /* @__PURE__ */ jsxRuntime.jsx(Pattern, { ...otherProps });
-};
-var sm2 = ({
-  className,
-  svgClassName,
-  childrenClassName,
-  children = /* @__PURE__ */ jsxRuntime.jsx(icons.AlertCircle, { className: "size-6" }),
-  ...otherProps
-}) => {
-  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-29.5 w-38", className), children: [
-    /* @__PURE__ */ jsxRuntime.jsxs(
-      "svg",
-      {
-        viewBox: "0 0 152 118",
-        fill: "none",
-        className: cx("size-full stroke-inherit text-inherit", svgClassName),
-        children: [
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "21", cy: "5", r: "5", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "18", cy: "109", r: "7", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "145", cy: "35", r: "7", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "134", cy: "8", r: "4", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "76", cy: "52", r: "52", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#credit-card-shadow-sm)", children: [
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M18 18C18 14.6863 20.6863 12 24 12H127C130.314 12 133 14.6863 133 18V78C133 81.3137 130.314 84 127 84H24C20.6863 84 18 81.3137 18 78V18Z",
-                fill: "url(#credit-card-gradient-sm)"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M127 11.75C130.452 11.75 133.25 14.5482 133.25 18V78C133.25 81.4518 130.452 84.25 127 84.25H24C20.5482 84.25 17.75 81.4518 17.75 78V18C17.75 14.5482 20.5482 11.75 24 11.75H127Z",
-                className: "stroke-border-secondary_alt",
-                strokeWidth: "0.5"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M28 28C28 26.8954 28.8954 26 30 26H46C47.1046 26 48 26.8954 48 28V39C48 40.1046 47.1046 41 46 41H30C28.8954 41 28 40.1046 28 39V28Z",
-                className: "fill-utility-neutral-200"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "circle",
-              {
-                cx: "114.667",
-                cy: "32.3335",
-                r: "8.33333",
-                className: "fill-utility-neutral-300"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "circle",
-              {
-                cx: "104.667",
-                cy: "32.3333",
-                r: "8.33333",
-                className: "fill-utility-neutral-200"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M28 73.6667C28 72.7462 28.7462 72 29.6667 72H46.3333C47.2538 72 48 72.7462 48 73.6667C48 74.5871 47.2538 75.3333 46.3333 75.3333H29.6667C28.7462 75.3333 28 74.5871 28 73.6667Z",
-                className: "fill-utility-neutral-300"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M53 73.6667C53 72.7462 53.7462 72 54.6667 72H71.3333C72.2538 72 73 72.7462 73 73.6667C73 74.5871 72.2538 75.3333 71.3333 75.3333H54.6667C53.7462 75.3333 53 74.5871 53 73.6667Z",
-                className: "fill-utility-neutral-300"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M78 73.6667C78 72.7462 78.7462 72 79.6667 72H96.3333C97.2538 72 98 72.7462 98 73.6667C98 74.5871 97.2538 75.3333 96.3333 75.3333H79.6667C78.7462 75.3333 78 74.5871 78 73.6667Z",
-                className: "fill-utility-neutral-300"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M103 73.6667C103 72.7462 103.746 72 104.667 72H121.333C122.254 72 123 72.7462 123 73.6667C123 74.5871 122.254 75.3333 121.333 75.3333H104.667C103.746 75.3333 103 74.5871 103 73.6667Z",
-                className: "fill-utility-neutral-300"
-              }
-            )
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "filter",
-              {
-                id: "credit-card-shadow-sm",
-                x: "0.833333",
-                y: "11.5",
-                width: "149.333",
-                height: "106.333",
-                filterUnits: "userSpaceOnUse",
-                colorInterpolationFilters: "sRGB",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "3.33333",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "credit-card-shadow-sm-effect1"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "6.66667" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "3.33333" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.04 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "BackgroundImageFix",
-                      result: "credit-card-shadow-sm-effect1"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "3.33333",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "credit-card-shadow-sm-effect2"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "16.6667" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "10" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.1 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "credit-card-shadow-sm-effect1",
-                      result: "credit-card-shadow-sm-effect2"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in: "SourceGraphic",
-                      in2: "credit-card-shadow-sm-effect2",
-                      result: "shape"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "credit-card-gradient-sm",
-                x1: "22.0049",
-                y1: "83.1477",
-                x2: "19.9135",
-                y2: "17.2505",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-100"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "1",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            )
-          ] })
-        ]
-      }
-    ),
-    children && /* @__PURE__ */ jsxRuntime.jsx(
-      "span",
-      {
-        className: cx(
-          "absolute inset-x-13 bottom-2 z-10 flex size-12 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
-          childrenClassName
-        ),
-        children
-      }
-    )
-  ] });
-};
-var md2 = ({
-  className,
-  svgClassName,
-  childrenClassName,
-  children = /* @__PURE__ */ jsxRuntime.jsx(icons.AlertCircle, { className: "size-7" }),
-  ...otherProps
-}) => {
-  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-35.75 w-45", className), children: [
-    /* @__PURE__ */ jsxRuntime.jsxs(
-      "svg",
-      {
-        viewBox: "0 0 180 143",
-        fill: "none",
-        className: cx("size-full stroke-inherit text-inherit", svgClassName),
-        children: [
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "90", cy: "64", r: "64", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "24", cy: "6", r: "6", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "21", cy: "112", r: "8", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "164", cy: "36", r: "8", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "153", cy: "9", r: "5", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#credit-card-shadow-md)", children: [
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M21 22C21 18.6863 23.6863 16 27 16H153C156.314 16 159 18.6863 159 22V96C159 99.3137 156.314 102 153 102H27C23.6863 102 21 99.3137 21 96V22Z",
-                fill: "url(#credit-card-gradient-md)"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M153 15.75C156.452 15.75 159.25 18.5482 159.25 22V96C159.25 99.4518 156.452 102.25 153 102.25H27C23.5482 102.25 20.75 99.4518 20.75 96V22C20.75 18.5482 23.5482 15.75 27 15.75H153Z",
-                className: "stroke-border-secondary_alt",
-                strokeWidth: "0.5"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M33 38C33 36.8954 33.8954 36 35 36H55C56.1046 36 57 36.8954 57 38V52C57 53.1046 56.1046 54 55 54H35C33.8954 54 33 53.1046 33 52V38Z",
-                className: "fill-utility-neutral-200"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "circle",
-              {
-                cx: "137",
-                cy: "42",
-                r: "10",
-                className: "fill-utility-neutral-300"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "circle",
-              {
-                cx: "125",
-                cy: "42",
-                r: "10",
-                className: "fill-utility-neutral-200"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M33 89C33 87.8954 33.8954 87 35 87H55C56.1046 87 57 87.8954 57 89C57 90.1046 56.1046 91 55 91H35C33.8954 91 33 90.1046 33 89Z",
-                className: "fill-utility-neutral-300"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M63 89C63 87.8954 63.8954 87 65 87H85C86.1046 87 87 87.8954 87 89C87 90.1046 86.1046 91 85 91H65C63.8954 91 63 90.1046 63 89Z",
-                className: "fill-utility-neutral-300"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M93 89C93 87.8954 93.8954 87 95 87H115C116.105 87 117 87.8954 117 89C117 90.1046 116.105 91 115 91H95C93.8954 91 93 90.1046 93 89Z",
-                className: "fill-utility-neutral-300"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M123 89C123 87.8954 123.895 87 125 87H145C146.105 87 147 87.8954 147 89C147 90.1046 146.105 91 145 91H125C123.895 91 123 90.1046 123 89Z",
-                className: "fill-utility-neutral-300"
-              }
-            )
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "filter",
-              {
-                id: "credit-card-shadow-md",
-                x: "0.5",
-                y: "15.5",
-                width: "179",
-                height: "127",
-                filterUnits: "userSpaceOnUse",
-                colorInterpolationFilters: "sRGB",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "1.5",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "credit-card-shadow-md-effect1"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "BackgroundImageFix",
-                      result: "credit-card-shadow-md-effect1"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "credit-card-shadow-md-effect2"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "credit-card-shadow-md-effect1",
-                      result: "credit-card-shadow-md-effect2"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "credit-card-shadow-md-effect3"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "credit-card-shadow-md-effect2",
-                      result: "credit-card-shadow-md-effect3"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in: "SourceGraphic",
-                      in2: "credit-card-shadow-md-effect3",
-                      result: "shape"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "credit-card-gradient-md",
-                x1: "25.8058",
-                y1: "100.982",
-                x2: "23.3193",
-                y2: "22.2707",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-100"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "1",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            )
-          ] })
-        ]
-      }
-    ),
-    children && /* @__PURE__ */ jsxRuntime.jsx(
-      "span",
-      {
-        className: cx(
-          "absolute bottom-3 left-1/2 z-10 flex size-14 -translate-x-1/2 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
-          childrenClassName
-        ),
-        children
-      }
-    )
-  ] });
-};
-var lg = ({
-  className,
-  svgClassName,
-  childrenClassName,
-  children = /* @__PURE__ */ jsxRuntime.jsx(icons.AlertCircle, { className: "size-7" }),
-  ...otherProps
-}) => {
-  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-41.75 w-55", className), children: [
-    /* @__PURE__ */ jsxRuntime.jsxs(
-      "svg",
-      {
-        viewBox: "0 0 220 167",
-        fill: "none",
-        className: cx("size-full stroke-inherit text-inherit", svgClassName),
-        children: [
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "110", cy: "80", r: "80", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "18", cy: "12", r: "8", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "198", cy: "142", r: "6", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "25", cy: "138", r: "10", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "210", cy: "46", r: "10", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "191", cy: "11", r: "7", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#credit-card-shadow-lg)", children: [
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M27 28C27 24.6863 29.6863 22 33 22H187C190.314 22 193 24.6863 193 28V120C193 123.314 190.314 126 187 126H33C29.6863 126 27 123.314 27 120V28Z",
-                fill: "url(#credit-card-gradient-lg)"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M187 21.75C190.452 21.75 193.25 24.5482 193.25 28V120C193.25 123.452 190.452 126.25 187 126.25H33C29.5482 126.25 26.75 123.452 26.75 120V28C26.75 24.5482 29.5482 21.75 33 21.75H187Z",
-                className: "stroke-border-secondary_alt",
-                strokeWidth: "0.5"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M41.0698 48.186C41.0698 47.0815 41.9653 46.186 43.0698 46.186H68.0931C69.1977 46.186 70.0931 47.0815 70.0931 48.186V65.9535C70.0931 67.058 69.1977 67.9535 68.0931 67.9535H43.0698C41.9653 67.9535 41.0698 67.058 41.0698 65.9535V48.186Z",
-                className: "fill-utility-neutral-200"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "circle",
-              {
-                cx: "166.837",
-                cy: "53.4419",
-                r: "12.093",
-                className: "fill-utility-neutral-300"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "circle",
-              {
-                cx: "152.325",
-                cy: "53.4419",
-                r: "12.093",
-                className: "fill-utility-neutral-200"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M41.0698 110.279C41.0698 108.943 42.1527 107.86 43.4884 107.86H67.6745C69.0102 107.86 70.0931 108.943 70.0931 110.279C70.0931 111.615 69.0102 112.698 67.6745 112.698H43.4884C42.1527 112.698 41.0698 111.615 41.0698 110.279Z",
-                className: "fill-utility-neutral-300"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M77.3489 110.279C77.3489 108.943 78.4317 107.86 79.7675 107.86H103.954C105.289 107.86 106.372 108.943 106.372 110.279C106.372 111.615 105.289 112.698 103.954 112.698H79.7675C78.4317 112.698 77.3489 111.615 77.3489 110.279Z",
-                className: "fill-utility-neutral-300"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M113.628 110.279C113.628 108.943 114.711 107.86 116.047 107.86H140.233C141.568 107.86 142.651 108.943 142.651 110.279C142.651 111.615 141.568 112.698 140.233 112.698H116.047C114.711 112.698 113.628 111.615 113.628 110.279Z",
-                className: "fill-utility-neutral-300"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M149.907 110.279C149.907 108.943 150.99 107.86 152.326 107.86H176.512C177.847 107.86 178.93 108.943 178.93 110.279C178.93 111.615 177.847 112.698 176.512 112.698H152.326C150.99 112.698 149.907 111.615 149.907 110.279Z",
-                className: "fill-utility-neutral-300"
-              }
-            )
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "filter",
-              {
-                id: "credit-card-shadow-lg",
-                x: "6.5",
-                y: "21.5",
-                width: "207",
-                height: "145",
-                filterUnits: "userSpaceOnUse",
-                colorInterpolationFilters: "sRGB",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "1.5",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "credit-card-shadow-lg-effect1"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "BackgroundImageFix",
-                      result: "credit-card-shadow-lg-effect1"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "credit-card-shadow-lg-effect2"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "credit-card-shadow-lg-effect1",
-                      result: "credit-card-shadow-lg-effect2"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "credit-card-shadow-lg-effect3"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "credit-card-shadow-lg-effect2",
-                      result: "credit-card-shadow-lg-effect3"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in: "SourceGraphic",
-                      in2: "credit-card-shadow-lg-effect3",
-                      result: "shape"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "credit-card-gradient-lg",
-                x1: "32.7809",
-                y1: "124.769",
-                x2: "29.758",
-                y2: "29.5842",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-100"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "1",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            )
-          ] })
-        ]
-      }
-    ),
-    children && /* @__PURE__ */ jsxRuntime.jsx(
-      "span",
-      {
-        className: cx(
-          "absolute bottom-5 left-1/2 z-10 flex size-14 -translate-x-1/2 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
-          childrenClassName
-        ),
-        children
-      }
-    )
-  ] });
-};
-var sizes5 = {
-  sm: sm2,
-  md: md2,
-  lg
 };
 var PlayIcon = (props) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: "16", height: "16", viewBox: "0 0 16 16", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
@@ -6030,7 +8381,7 @@ var InputBase = ({
   isInvalid,
   isDisabled,
   isRequired,
-  icon: Icon,
+  icon: Icon2,
   placeholder,
   wrapperClassName,
   tooltipClassName,
@@ -6041,7 +8392,7 @@ var InputBase = ({
 }) => {
   const [isPasswordVisible, setIsPasswordVisible] = React2.useState(false);
   const hasTrailingIcon = tooltip || isInvalid;
-  const hasLeadingIcon = Icon;
+  const hasLeadingIcon = Icon2;
   const context = React2.useContext(TextFieldContext);
   const inputSize = context?.size || size;
   const sizes13 = sortCx({
@@ -6097,8 +8448,8 @@ var InputBase = ({
         wrapperClassName
       ),
       children: [
-        Icon && /* @__PURE__ */ jsxRuntime.jsx(
-          Icon,
+        Icon2 && /* @__PURE__ */ jsxRuntime.jsx(
+          Icon2,
           {
             className: cx(
               "pointer-events-none absolute text-fg-quaternary",
@@ -6220,7 +8571,7 @@ TextField.displayName = "TextField";
 var Input = ({
   size = "md",
   placeholder,
-  icon: Icon,
+  icon: Icon2,
   label,
   hint,
   shortcut,
@@ -6260,7 +8611,7 @@ var Input = ({
               groupRef,
               size,
               placeholder,
-              icon: Icon,
+              icon: Icon2,
               shortcut,
               iconClassName,
               inputClassName,
@@ -6505,7 +8856,7 @@ var RadioGroup = ({ children, options, className, size = "sm", ...props }) => {
   const radioChildren = options ? typeof children === "function" ? options.map((option) => children(option)) : options.map((option) => /* @__PURE__ */ jsxRuntime.jsx(RadioButton, { ...option }, option.value)) : children;
   return /* @__PURE__ */ jsxRuntime.jsx(RadioGroupContext.Provider, { value: { size }, children: /* @__PURE__ */ jsxRuntime.jsx(reactAriaComponents.RadioGroup, { ...props, className: cx("flex flex-col gap-4", className), children: radioChildren }) });
 };
-var styles8 = sortCx({
+var styles9 = sortCx({
   default: "hidden",
   bottom: "absolute top-2 left-1/2 -translate-x-1/2 translate-y-full text-md font-medium text-primary",
   "top-floating": "absolute -top-2 left-1/2 -translate-x-1/2 -translate-y-full rounded-lg bg-primary px-2 py-1.5 text-xs font-semibold text-secondary shadow-lg ring-1 ring-secondary_alt"
@@ -6542,7 +8893,7 @@ var Slider = ({ labelPosition = "default", minValue = 0, maxValue = 100, labelFo
                 isFocusVisible && "outline-2 outline-offset-2 outline-focus-ring",
                 isDragging && "cursor-grabbing"
               ),
-              children: /* @__PURE__ */ jsxRuntime.jsx(reactAriaComponents.SliderOutput, { className: cx("whitespace-nowrap", styles8[labelPosition]), children: labelFormatter ? labelFormatter(getThumbValue(index)) : getFormattedValue(getThumbValue(index) / 100) })
+              children: /* @__PURE__ */ jsxRuntime.jsx(reactAriaComponents.SliderOutput, { className: cx("whitespace-nowrap", styles9[labelPosition]), children: labelFormatter ? labelFormatter(getThumbValue(index)) : getFormattedValue(getThumbValue(index) / 100) })
             },
             index
           );
@@ -6571,7 +8922,7 @@ var Popover = (props) => {
     }
   );
 };
-var sizes6 = {
+var sizes10 = {
   sm: {
     root: "py-2 pl-3 pr-2.5 gap-2 *:data-icon:size-4 *:data-icon:stroke-[2.25px]",
     withIcon: "",
@@ -6583,7 +8934,7 @@ var sizes6 = {
   lg: { root: "py-2.5 px-3.5 gap-2 *:data-icon:size-5", withIcon: "", text: "text-md", textContainer: "gap-x-1.5", shortcut: "pr-3" }
 };
 var SelectContext = React2.createContext({ size: "md" });
-var sizes7 = {
+var sizes11 = {
   sm: {
     root: "p-2 pr-2.5 gap-2 *:data-icon:size-4 *:data-icon:stroke-[2.25px]",
     text: "text-sm",
@@ -6613,7 +8964,7 @@ var SelectItem = ({
   avatarUrl,
   supportingText,
   isDisabled,
-  icon: Icon,
+  icon: Icon2,
   className,
   children,
   selectionIndicator = "checkmark",
@@ -6634,7 +8985,7 @@ var SelectItem = ({
         avatarUrl,
         supportingText,
         isDisabled,
-        icon: Icon
+        icon: Icon2
       },
       textValue,
       isDisabled,
@@ -6654,13 +9005,13 @@ var SelectItem = ({
             state.isFocusVisible && "ring-2 ring-focus-ring ring-inset",
             // Icon styles
             "*:data-icon:shrink-0 *:data-icon:text-fg-quaternary",
-            sizes7[size].root
+            sizes11[size].root
           ),
           children: [
             isLeft && selectionIndicator === "checkbox" && /* @__PURE__ */ jsxRuntime.jsx(
               CheckboxBase,
               {
-                size: sizes7[size].checkbox,
+                size: sizes11[size].checkbox,
                 isSelected: state.isSelected,
                 isDisabled: state.isDisabled
               }
@@ -6674,13 +9025,13 @@ var SelectItem = ({
                 alt: label,
                 className: cx(size === "sm" && "size-5")
               }
-            ) : isReactComponent(Icon) ? /* @__PURE__ */ jsxRuntime.jsx(Icon, { "data-icon": true, "aria-hidden": "true" }) : React2.isValidElement(Icon) ? Icon : null,
+            ) : isReactComponent(Icon2) ? /* @__PURE__ */ jsxRuntime.jsx(Icon2, { "data-icon": true, "aria-hidden": "true" }) : React2.isValidElement(Icon2) ? Icon2 : null,
             /* @__PURE__ */ jsxRuntime.jsxs(
               "div",
               {
                 className: cx(
                   "flex w-full min-w-0 flex-1 flex-wrap",
-                  sizes7[size].textContainer
+                  sizes11[size].textContainer
                 ),
                 children: [
                   /* @__PURE__ */ jsxRuntime.jsx(
@@ -6689,7 +9040,7 @@ var SelectItem = ({
                       slot: "label",
                       className: cx(
                         "truncate font-medium whitespace-nowrap text-primary",
-                        sizes7[size].text
+                        sizes11[size].text
                       ),
                       children: label || (typeof children === "function" ? children(state) : children)
                     }
@@ -6700,7 +9051,7 @@ var SelectItem = ({
                       slot: "description",
                       className: cx(
                         "whitespace-nowrap text-tertiary",
-                        sizes7[size].text
+                        sizes11[size].text
                       ),
                       children: supportingText
                     }
@@ -6712,13 +9063,13 @@ var SelectItem = ({
               icons.Check,
               {
                 "aria-hidden": "true",
-                className: cx("ml-auto text-fg-brand-primary", sizes7[size].check)
+                className: cx("ml-auto text-fg-brand-primary", sizes11[size].check)
               }
             ),
             !isLeft && selectionIndicator === "checkbox" && /* @__PURE__ */ jsxRuntime.jsx(
               CheckboxBase,
               {
-                size: sizes7[size].checkbox,
+                size: sizes11[size].checkbox,
                 isSelected: state.isSelected,
                 isDisabled: state.isDisabled,
                 className: "ml-auto"
@@ -6784,7 +9135,7 @@ var ComboBoxValue = ({
         isFocusWithin && "ring-2 ring-brand",
         // Icon styles
         "*:data-icon:shrink-0 *:data-icon:text-fg-quaternary",
-        sizes6[size].root
+        sizes10[size].root
       ),
       children: [
         isReactComponent(IconProp) ? /* @__PURE__ */ jsxRuntime.jsx(
@@ -6808,12 +9159,12 @@ var ComboBoxValue = ({
             {
               className: cx(
                 "absolute top-1/2 z-0 inline-flex w-full -translate-y-1/2 truncate",
-                sizes6[size].textContainer
+                sizes10[size].textContainer
               ),
               "aria-hidden": "true",
               children: [
-                /* @__PURE__ */ jsxRuntime.jsx("p", { className: cx("font-medium text-primary", sizes6[size].text), children: first }),
-                last && /* @__PURE__ */ jsxRuntime.jsx("p", { className: cx("-ml-0.75 text-tertiary", sizes6[size].text), children: last })
+                /* @__PURE__ */ jsxRuntime.jsx("p", { className: cx("font-medium text-primary", sizes10[size].text), children: first }),
+                last && /* @__PURE__ */ jsxRuntime.jsx("p", { className: cx("-ml-0.75 text-tertiary", sizes10[size].text), children: last })
               ]
             }
           ),
@@ -6823,7 +9174,7 @@ var ComboBoxValue = ({
               placeholder,
               className: cx(
                 "z-10 w-full appearance-none bg-transparent text-transparent caret-alpha-black/90 placeholder:text-placeholder focus:outline-hidden disabled:cursor-not-allowed",
-                sizes6[size].text
+                sizes10[size].text
               )
             }
           )
@@ -6833,7 +9184,7 @@ var ComboBoxValue = ({
           {
             className: cx(
               "absolute inset-y-0.5 right-0.5 z-10 hidden items-center rounded-r-[inherit] bg-linear-to-r from-transparent to-bg-primary to-40% pl-8 md:flex",
-              sizes6[size].shortcut,
+              sizes10[size].shortcut,
               shortcutClassName
             ),
             children: /* @__PURE__ */ jsxRuntime.jsx(
@@ -6973,15 +9324,15 @@ var SelectValue = ({
         {
           className: (state) => cx(
             "flex h-max w-full items-center justify-start truncate text-left align-middle",
-            sizes6[size].root,
+            sizes10[size].root,
             // With icon
-            (state.selectedItems[0]?.icon || icon) && sizes6[size].withIcon,
+            (state.selectedItems[0]?.icon || icon) && sizes10[size].withIcon,
             // Icon styles
             "*:data-icon:shrink-0 *:data-icon:text-fg-quaternary"
           ),
           children: (state) => {
             const selectedItem = state.selectedItems[0];
-            const Icon = selectedItem?.icon || icon;
+            const Icon2 = selectedItem?.icon || icon;
             return /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
               selectedItem?.avatarUrl ? /* @__PURE__ */ jsxRuntime.jsx(
                 Avatar,
@@ -6991,13 +9342,13 @@ var SelectValue = ({
                   alt: selectedItem.label,
                   className: cx(size === "sm" && "size-5")
                 }
-              ) : isReactComponent(Icon) ? /* @__PURE__ */ jsxRuntime.jsx(Icon, { "data-icon": true, "aria-hidden": "true" }) : React2.isValidElement(Icon) ? Icon : null,
+              ) : isReactComponent(Icon2) ? /* @__PURE__ */ jsxRuntime.jsx(Icon2, { "data-icon": true, "aria-hidden": "true" }) : React2.isValidElement(Icon2) ? Icon2 : null,
               selectedItem ? /* @__PURE__ */ jsxRuntime.jsxs(
                 "section",
                 {
                   className: cx(
                     "flex w-full truncate",
-                    sizes6[size].textContainer
+                    sizes10[size].textContainer
                   ),
                   children: [
                     /* @__PURE__ */ jsxRuntime.jsx(
@@ -7005,15 +9356,15 @@ var SelectValue = ({
                       {
                         className: cx(
                           "truncate font-medium text-primary",
-                          sizes6[size].text
+                          sizes10[size].text
                         ),
                         children: selectedItem?.label
                       }
                     ),
-                    selectedItem?.supportingText && /* @__PURE__ */ jsxRuntime.jsx("p", { className: cx("text-tertiary", sizes6[size].text), children: selectedItem?.supportingText })
+                    selectedItem?.supportingText && /* @__PURE__ */ jsxRuntime.jsx("p", { className: cx("text-tertiary", sizes10[size].text), children: selectedItem?.supportingText })
                   ]
                 }
-              ) : /* @__PURE__ */ jsxRuntime.jsx("p", { className: cx("text-placeholder", sizes6[size].text), children: placeholder }),
+              ) : /* @__PURE__ */ jsxRuntime.jsx("p", { className: cx("text-placeholder", sizes10[size].text), children: placeholder }),
               /* @__PURE__ */ jsxRuntime.jsx(
                 icons.ChevronDown,
                 {
@@ -7112,7 +9463,7 @@ var iconsSizes = {
   lg: "*:data-icon:size-6",
   xl: "*:data-icon:size-7"
 };
-var styles9 = sortCx({
+var styles10 = sortCx({
   light: {
     base: "rounded-full",
     sizes: {
@@ -7215,7 +9566,7 @@ var styles9 = sortCx({
   }
 });
 var FeaturedIcon = (props) => {
-  const { size = "sm", theme: variant = "light", color = "brand", icon: Icon, decoration, ...otherProps } = props;
+  const { size = "sm", theme: variant = "light", color = "brand", icon: Icon2, decoration, ...otherProps } = props;
   return /* @__PURE__ */ jsxRuntime.jsxs(
     "div",
     {
@@ -7224,14 +9575,14 @@ var FeaturedIcon = (props) => {
       className: cx(
         "relative flex shrink-0 items-center justify-center",
         iconsSizes[size],
-        styles9[variant].base,
-        styles9[variant].sizes[size],
-        styles9[variant].colors[color],
+        styles10[variant].base,
+        styles10[variant].sizes[size],
+        styles10[variant].colors[color],
         props.className
       ),
       children: [
-        isReactComponent(Icon) && /* @__PURE__ */ jsxRuntime.jsx(Icon, { "data-icon": true, className: "z-1" }),
-        React2.isValidElement(Icon) && /* @__PURE__ */ jsxRuntime.jsx("div", { className: "z-1", children: Icon }),
+        isReactComponent(Icon2) && /* @__PURE__ */ jsxRuntime.jsx(Icon2, { "data-icon": true, className: "z-1" }),
+        React2.isValidElement(Icon2) && /* @__PURE__ */ jsxRuntime.jsx("div", { className: "z-1", children: Icon2 }),
         decoration ?? props.children
       ]
     }
@@ -7372,26 +9723,26 @@ var MultiSelectRoot = ({
             {
               className: cx(
                 "flex w-full items-center truncate text-left",
-                sizes6[size].root,
+                sizes10[size].root,
                 "*:data-icon:shrink-0 *:data-icon:text-fg-quaternary"
               ),
               children: [
                 hasSelection ? /* @__PURE__ */ jsxRuntime.jsxs(
                   "span",
                   {
-                    className: cx("flex items-center", sizes6[size].textContainer),
+                    className: cx("flex items-center", sizes10[size].textContainer),
                     children: [
                       /* @__PURE__ */ jsxRuntime.jsx(
                         "span",
                         {
-                          className: cx("font-medium text-primary", sizes6[size].text),
+                          className: cx("font-medium text-primary", sizes10[size].text),
                           children: selectedCountFormatter ? selectedCountFormatter(selectedCount) : `${selectedCount} selected`
                         }
                       ),
-                      supportingText && /* @__PURE__ */ jsxRuntime.jsx("span", { className: cx("text-tertiary", sizes6[size].text), children: supportingText })
+                      supportingText && /* @__PURE__ */ jsxRuntime.jsx("span", { className: cx("text-tertiary", sizes10[size].text), children: supportingText })
                     ]
                   }
-                ) : /* @__PURE__ */ jsxRuntime.jsx("span", { className: cx("text-placeholder", sizes6[size].text), children: placeholder }),
+                ) : /* @__PURE__ */ jsxRuntime.jsx("span", { className: cx("text-placeholder", sizes10[size].text), children: placeholder }),
                 /* @__PURE__ */ jsxRuntime.jsx(
                   icons.ChevronDown,
                   {
@@ -7528,7 +9879,7 @@ var MultiSelect = MultiSelectRoot;
 MultiSelect.Item = SelectItem;
 MultiSelect.Footer = MultiSelectFooter;
 MultiSelect.EmptyState = MultiSelectEmptyState;
-var styles10 = {
+var styles11 = {
   sm: {
     root: "py-2 pl-3 text-sm",
     icon: "size-4 right-2.5 stroke-[2.25px]"
@@ -7570,7 +9921,7 @@ var NativeSelect = ({
           "aria-labelledby": selectId,
           className: cx(
             "appearance-none rounded-lg bg-primary font-medium text-primary shadow-xs ring-1 ring-primary outline-hidden transition duration-100 ease-linear ring-inset placeholder:text-fg-quaternary focus-visible:ring-2 focus-visible:ring-brand disabled:cursor-not-allowed disabled:opacity-50",
-            styles10[size].root,
+            styles11[size].root,
             // Styles when the select is within an `InputGroup`
             "in-data-input-wrapper:flex in-data-input-wrapper:h-full in-data-input-wrapper:gap-1 in-data-input-wrapper:bg-inherit in-data-input-wrapper:px-3 in-data-input-wrapper:py-2 in-data-input-wrapper:font-normal in-data-input-wrapper:text-tertiary in-data-input-wrapper:shadow-none in-data-input-wrapper:ring-transparent in-data-input-wrapper:in-data-[size=sm]:text-sm",
             // Styles for the select when `TextField` is disabled
@@ -7592,7 +9943,7 @@ var NativeSelect = ({
           "aria-hidden": "true",
           className: cx(
             "pointer-events-none absolute text-fg-quaternary",
-            styles10[size].icon,
+            styles11[size].icon,
             // Styles for the icon when the select is within an `InputGroup`
             "in-data-input-wrapper:right-0 in-data-input-wrapper:size-4 in-data-input-wrapper:stroke-[2.625px]",
             // For "trailing" dropdown within `InputGroup`
@@ -8119,7 +10470,7 @@ var InnerTagSelect = ({
               onMouseDown: handleInputMouseDown,
               className: cx(
                 "w-full flex-[1_0_0] appearance-none bg-transparent text-ellipsis text-primary caret-alpha-black/90 outline-hidden placeholder:text-placeholder focus:outline-hidden disabled:cursor-not-allowed",
-                sizes6[size].text
+                sizes10[size].text
               )
             }
           ),
@@ -8130,7 +10481,7 @@ var InnerTagSelect = ({
               className: cx(
                 "absolute inset-y-0.5 right-0.5 z-10 hidden items-center rounded-r-[inherit] bg-linear-to-r from-transparent to-bg-primary to-40% pl-8 md:flex",
                 shortcutClassName,
-                sizes6[size].shortcut
+                sizes10[size].shortcut
               ),
               children: /* @__PURE__ */ jsxRuntime.jsx(
                 "span",
@@ -8154,7 +10505,7 @@ var TagSelectTagsValue = ({
   shortcut,
   placeholder,
   shortcutClassName,
-  icon: Icon = icons.SearchLg,
+  icon: Icon2 = icons.SearchLg,
   // Omit this prop to avoid invalid HTML attribute warning
   isDisabled: _isDisabled,
   ...otherProps
@@ -8171,13 +10522,13 @@ var TagSelectTagsValue = ({
         isFocusWithin && "ring-2 ring-brand",
         // Icon styles
         "*:data-icon:shrink-0 *:data-icon:text-fg-quaternary",
-        sizes6[size].root,
+        sizes10[size].root,
         // Overwrite vertical padding for small size when there are selected items
         // to prevent height jump because the tags are taller than the input text.
         size === "sm" && selectedItemsCount > 0 && "py-1.5"
       ),
       children: ({ isDisabled }) => /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
-        Icon && /* @__PURE__ */ jsxRuntime.jsx(Icon, { "data-icon": true, className: "pointer-events-none" }),
+        Icon2 && /* @__PURE__ */ jsxRuntime.jsx(Icon2, { "data-icon": true, className: "pointer-events-none" }),
         /* @__PURE__ */ jsxRuntime.jsx(reactAria.FocusScope, { contain: false, autoFocus: false, restoreFocus: false, children: /* @__PURE__ */ jsxRuntime.jsx(
           InnerTagSelect,
           {
@@ -8331,7 +10682,7 @@ var ToggleBase = ({ className, isHovered, isDisabled, isFocusVisible, isSelected
     }
   );
 };
-var styles11 = {
+var styles12 = {
   sm: {
     root: "gap-2",
     textWrapper: "",
@@ -8353,7 +10704,7 @@ var Toggle = ({ label, hint, className, size = "sm", slim, ...ariaSwitchProps })
       className: (state) => cx(
         "flex w-max items-start",
         state.isDisabled && "cursor-not-allowed",
-        styles11[size].root,
+        styles12[size].root,
         typeof className === "function" ? className(state) : className
       ),
       children: ({ isSelected, isDisabled, isFocusVisible, isHovered }) => /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
@@ -8369,9 +10720,9 @@ var Toggle = ({ label, hint, className, size = "sm", slim, ...ariaSwitchProps })
             className: slim ? "mt-0.5" : ""
           }
         ),
-        (label || hint) && /* @__PURE__ */ jsxRuntime.jsxs("div", { className: cx("flex flex-col", styles11[size].textWrapper), children: [
-          label && /* @__PURE__ */ jsxRuntime.jsx("p", { className: cx("text-secondary select-none", styles11[size].label), children: label }),
-          hint && /* @__PURE__ */ jsxRuntime.jsx("span", { className: cx("text-tertiary", styles11[size].hint), onClick: (event) => event.stopPropagation(), children: hint })
+        (label || hint) && /* @__PURE__ */ jsxRuntime.jsxs("div", { className: cx("flex flex-col", styles12[size].textWrapper), children: [
+          label && /* @__PURE__ */ jsxRuntime.jsx("p", { className: cx("text-secondary select-none", styles12[size].label), children: label }),
+          hint && /* @__PURE__ */ jsxRuntime.jsx("span", { className: cx("text-tertiary", styles12[size].hint), onClick: (event) => event.stopPropagation(), children: hint })
         ] })
       ] })
     }
@@ -8891,166 +11242,378 @@ var RatingBadge = ({
     )
   ] });
 };
-var baseClasses = {
-  light: {
-    root: "rounded-full ring-1 ring-inset",
-    addon: "rounded-full ring-1 ring-inset"
-  },
-  modern: {
-    root: "rounded-[var(--radius-group)] bg-primary text-secondary shadow-xs ring-1 ring-inset ring-primary hover:bg-secondary",
-    addon: "flex items-center rounded-md bg-primary shadow-xs ring-1 ring-inset ring-primary",
-    icon: "text-utility-neutral-500"
-  }
-};
-var getSizeClasses = (theme, text, icon) => ({
-  leading: {
-    md: {
-      root: cx("py-1 pr-2 pl-1 text-xs font-medium", !text && !icon && "pr-1"),
-      addon: cx(
-        "px-2 py-0.5",
-        theme === "modern" && "gap-1 px-1.5",
-        text && "mr-2"
+var GooglePlayBadge = ({ size = "md", ...props }) => {
+  return /* @__PURE__ */ jsxRuntime.jsx(
+    "a",
+    {
+      "aria-label": "Get it on Google Play",
+      href: "#",
+      ...props,
+      className: cx(
+        "rounded-[7px] bg-black ring-1 ring-app-store-badge-border outline-focus-ring ring-inset focus-visible:outline-2 focus-visible:outline-offset-2",
+        props.className
       ),
-      icon: "ml-1 size-4"
-    },
-    lg: {
-      root: cx("py-1 pr-2 pl-1 text-sm font-medium", !text && !icon && "pr-1"),
-      addon: cx(
-        "px-2.5 py-0.5",
-        theme === "modern" && "gap-1.5 px-2",
-        text && "mr-2"
-      ),
-      icon: "ml-1 size-4"
-    }
-  },
-  trailing: {
-    md: {
-      root: cx(
-        "py-1 pr-1 pl-3 text-xs font-medium",
-        theme === "modern" && "pl-2.5"
-      ),
-      addon: cx(
-        "py-0.5 pr-1.5 pl-2",
-        theme === "modern" && "pr-1.5 pl-2",
-        text && "ml-2"
-      ),
-      icon: "ml-0.5 size-3 stroke-[3px]",
-      dot: "mr-1.5"
-    },
-    lg: {
-      root: "py-1 pr-1 pl-3 text-sm font-medium",
-      addon: cx(
-        "py-0.5 pr-2 pl-2.5",
-        theme === "modern" && "pr-1.5 pl-2",
-        text && "ml-2"
-      ),
-      icon: "ml-1 size-3 stroke-[3px]",
-      dot: "mr-2"
-    }
-  }
-});
-var colorClasses = sortCx({
-  light: {
-    brand: {
-      root: "bg-utility-brand-50 text-utility-brand-700 ring-utility-brand-200 hover:bg-utility-brand-100",
-      addon: "bg-primary text-current ring-utility-brand-200",
-      icon: "text-utility-brand-500"
-    },
-    gray: {
-      root: "bg-utility-neutral-50 text-utility-neutral-700 ring-utility-neutral-200 hover:bg-utility-neutral-100",
-      addon: "bg-primary text-current ring-utility-neutral-200",
-      icon: "text-utility-neutral-500"
-    },
-    error: {
-      root: "bg-utility-red-50 text-utility-red-700 ring-utility-red-200 hover:bg-utility-red-100",
-      addon: "bg-primary text-current ring-utility-red-200",
-      icon: "text-utility-red-500"
-    },
-    warning: {
-      root: "bg-utility-yellow-50 text-utility-yellow-700 ring-utility-yellow-200 hover:bg-utility-yellow-100",
-      addon: "bg-primary text-current ring-utility-yellow-200",
-      icon: "text-utility-yellow-500"
-    },
-    success: {
-      root: "bg-utility-green-50 text-utility-green-700 ring-utility-green-200 hover:bg-utility-green-100",
-      addon: "bg-primary text-current ring-utility-green-200",
-      icon: "text-utility-green-500"
-    }
-  },
-  modern: {
-    brand: {
-      dot: "bg-utility-brand-500 outline-3 -outline-offset-1 outline-utility-brand-100"
-    },
-    gray: {
-      dot: "bg-utility-neutral-500 outline-3 -outline-offset-1 outline-utility-neutral-100"
-    },
-    error: {
-      dot: "bg-utility-red-500 outline-3 -outline-offset-1 outline-utility-red-100"
-    },
-    warning: {
-      dot: "bg-utility-yellow-500 outline-3 -outline-offset-1 outline-utility-yellow-100"
-    },
-    success: {
-      dot: "bg-utility-green-500 outline-3 -outline-offset-1 outline-utility-green-100"
-    }
-  }
-});
-var BadgeGroup = ({
-  children,
-  label,
-  addonText,
-  size = "md",
-  color = "brand",
-  theme = "light",
-  align = "leading",
-  className,
-  iconTrailing: IconTrailing = icons.ArrowRight
-}) => {
-  const content = label ?? children;
-  const colors = colorClasses[theme][color];
-  const sizes13 = getSizeClasses(theme, !!content, !!IconTrailing)[align][size];
-  const rootClasses = cx(
-    "inline-flex w-max cursor-pointer items-center transition duration-100 ease-linear",
-    baseClasses[theme].root,
-    sizes13.root,
-    colors.root,
-    className
-  );
-  const addonClasses = cx(
-    "inline-flex items-center",
-    baseClasses[theme].addon,
-    sizes13.addon,
-    colors.addon
-  );
-  const dotClasses = cx(
-    "inline-block size-2 shrink-0 rounded-full",
-    sizes13.dot,
-    colors.dot
-  );
-  const iconClasses = cx(baseClasses[theme].icon, sizes13.icon, colors.icon);
-  if (align === "trailing") {
-    return /* @__PURE__ */ jsxRuntime.jsxs("div", { className: rootClasses, children: [
-      theme === "modern" && /* @__PURE__ */ jsxRuntime.jsx("span", { className: dotClasses }),
-      content,
-      /* @__PURE__ */ jsxRuntime.jsxs("span", { className: addonClasses, children: [
-        addonText,
-        isReactComponent(IconTrailing) && /* @__PURE__ */ jsxRuntime.jsx(IconTrailing, { className: iconClasses }),
-        React2.isValidElement(IconTrailing) && IconTrailing
+      children: /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: size === "md" ? 135 : 149, height: size === "md" ? 40 : 44, viewBox: "0 0 135 40", fill: "none", children: [
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M68.136 21.7511C65.784 21.7511 63.867 23.5401 63.867 26.0041C63.867 28.4531 65.784 30.2571 68.136 30.2571C70.489 30.2571 72.406 28.4531 72.406 26.0041C72.405 23.5401 70.488 21.7511 68.136 21.7511ZM68.136 28.5831C66.847 28.5831 65.736 27.5201 65.736 26.0051C65.736 24.4741 66.848 23.4271 68.136 23.4271C69.425 23.4271 70.536 24.4741 70.536 26.0051C70.536 27.5191 69.425 28.5831 68.136 28.5831ZM58.822 21.7511C56.47 21.7511 54.553 23.5401 54.553 26.0041C54.553 28.4531 56.47 30.2571 58.822 30.2571C61.175 30.2571 63.092 28.4531 63.092 26.0041C63.092 23.5401 61.175 21.7511 58.822 21.7511ZM58.822 28.5831C57.533 28.5831 56.422 27.5201 56.422 26.0051C56.422 24.4741 57.534 23.4271 58.822 23.4271C60.111 23.4271 61.222 24.4741 61.222 26.0051C61.223 27.5191 60.111 28.5831 58.822 28.5831ZM47.744 23.0571V24.8611H52.062C51.933 25.8761 51.595 26.6171 51.079 27.1321C50.451 27.7601 49.468 28.4531 47.744 28.4531C45.086 28.4531 43.008 26.3101 43.008 23.6521C43.008 20.9941 45.086 18.8511 47.744 18.8511C49.178 18.8511 50.225 19.4151 50.998 20.1401L52.271 18.8671C51.191 17.8361 49.758 17.0471 47.744 17.0471C44.103 17.0471 41.042 20.0111 41.042 23.6521C41.042 27.2931 44.103 30.2571 47.744 30.2571C49.709 30.2571 51.192 29.6121 52.351 28.4041C53.543 27.2121 53.914 25.5361 53.914 24.1831C53.914 23.7651 53.882 23.3781 53.817 23.0561H47.744V23.0571ZM93.052 24.4581C92.698 23.5081 91.618 21.7511 89.411 21.7511C87.22 21.7511 85.399 23.4751 85.399 26.0041C85.399 28.3881 87.204 30.2571 89.62 30.2571C91.569 30.2571 92.697 29.0651 93.165 28.3721L91.715 27.4051C91.232 28.1141 90.571 28.5811 89.62 28.5811C88.67 28.5811 87.993 28.1461 87.558 27.2921L93.245 24.9401L93.052 24.4581ZM87.252 25.8761C87.204 24.2321 88.525 23.3951 89.476 23.3951C90.217 23.3951 90.845 23.7661 91.055 24.2971L87.252 25.8761ZM82.629 30.0001H84.497V17.4991H82.629V30.0001ZM79.567 22.7021H79.503C79.084 22.2021 78.278 21.7511 77.264 21.7511C75.137 21.7511 73.188 23.6201 73.188 26.0211C73.188 28.4051 75.137 30.2581 77.264 30.2581C78.279 30.2581 79.084 29.8071 79.503 29.2921H79.567V29.9041C79.567 31.5311 78.697 32.4011 77.296 32.4011C76.152 32.4011 75.443 31.5801 75.153 30.8871L73.526 31.5641C73.993 32.6911 75.233 34.0771 77.296 34.0771C79.487 34.0771 81.34 32.7881 81.34 29.6461V22.0101H79.568V22.7021H79.567ZM77.425 28.5831C76.136 28.5831 75.057 27.5031 75.057 26.0211C75.057 24.5221 76.136 23.4271 77.425 23.4271C78.697 23.4271 79.696 24.5221 79.696 26.0211C79.696 27.5031 78.697 28.5831 77.425 28.5831ZM101.806 17.4991H97.335V30.0001H99.2V25.2641H101.805C103.873 25.2641 105.907 23.7671 105.907 21.3821C105.907 18.9971 103.874 17.4991 101.806 17.4991ZM101.854 23.5241H99.2V19.2391H101.854C103.249 19.2391 104.041 20.3941 104.041 21.3821C104.041 22.3501 103.249 23.5241 101.854 23.5241ZM113.386 21.7291C112.035 21.7291 110.636 22.3241 110.057 23.6431L111.713 24.3341C112.067 23.6431 112.727 23.4171 113.418 23.4171C114.383 23.4171 115.364 23.9961 115.38 25.0251V25.1541C115.042 24.9611 114.318 24.6721 113.434 24.6721C111.649 24.6721 109.831 25.6531 109.831 27.4861C109.831 29.1591 111.295 30.2361 112.935 30.2361C114.189 30.2361 114.881 29.6731 115.315 29.0131H115.379V29.9781H117.181V25.1851C117.182 22.9671 115.524 21.7291 113.386 21.7291ZM113.16 28.5801C112.55 28.5801 111.697 28.2741 111.697 27.5181C111.697 26.5531 112.759 26.1831 113.676 26.1831C114.495 26.1831 114.882 26.3601 115.38 26.6011C115.235 27.7601 114.238 28.5801 113.16 28.5801ZM123.743 22.0021L121.604 27.4221H121.54L119.32 22.0021H117.31L120.639 29.5771L118.741 33.7911H120.687L125.818 22.0021H123.743ZM106.937 30.0001H108.802V17.4991H106.937V30.0001Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M47.418 10.2429C47.418 11.0809 47.1701 11.7479 46.673 12.2459C46.109 12.8379 45.3731 13.1339 44.4691 13.1339C43.6031 13.1339 42.8661 12.8339 42.2611 12.2339C41.6551 11.6329 41.3521 10.8889 41.3521 10.0009C41.3521 9.11194 41.6551 8.36794 42.2611 7.76794C42.8661 7.16694 43.6031 6.86694 44.4691 6.86694C44.8991 6.86694 45.3101 6.95094 45.7001 7.11794C46.0911 7.28594 46.404 7.50894 46.6381 7.78794L46.111 8.31594C45.714 7.84094 45.167 7.60394 44.468 7.60394C43.836 7.60394 43.29 7.82594 42.829 8.26994C42.368 8.71394 42.1381 9.29094 42.1381 9.99994C42.1381 10.7089 42.368 11.2859 42.829 11.7299C43.29 12.1739 43.836 12.3959 44.468 12.3959C45.138 12.3959 45.6971 12.1729 46.1441 11.7259C46.4341 11.4349 46.602 11.0299 46.647 10.5109H44.468V9.78994H47.375C47.405 9.94694 47.418 10.0979 47.418 10.2429Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M52.0281 7.737H49.2961V9.639H51.7601V10.36H49.2961V12.262H52.0281V13H48.5251V7H52.0281V7.737Z", fill: "white" }),
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M55.279 13H54.508V7.737H52.832V7H56.955V7.737H55.279V13Z", fill: "white" }),
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M59.938 13V7H60.709V13H59.938Z", fill: "white" }),
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M64.1281 13H63.3572V7.737H61.6812V7H65.8042V7.737H64.1281V13Z", fill: "white" }),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M73.6089 12.225C73.0189 12.831 72.2859 13.134 71.4089 13.134C70.5319 13.134 69.7989 12.831 69.2099 12.225C68.6199 11.619 68.3259 10.877 68.3259 9.99999C68.3259 9.12299 68.6199 8.38099 69.2099 7.77499C69.7989 7.16899 70.5319 6.86499 71.4089 6.86499C72.2809 6.86499 73.0129 7.16999 73.6049 7.77899C74.1969 8.38799 74.4929 9.12799 74.4929 9.99999C74.4929 10.877 74.1979 11.619 73.6089 12.225ZM69.7789 11.722C70.2229 12.172 70.7659 12.396 71.4089 12.396C72.0519 12.396 72.5959 12.171 73.0389 11.722C73.4829 11.272 73.7059 10.698 73.7059 9.99999C73.7059 9.30199 73.4829 8.72799 73.0389 8.27799C72.5959 7.82799 72.0519 7.60399 71.4089 7.60399C70.7659 7.60399 70.2229 7.82899 69.7789 8.27799C69.3359 8.72799 69.1129 9.30199 69.1129 9.99999C69.1129 10.698 69.3359 11.272 69.7789 11.722Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M75.5749 13V7H76.513L79.429 11.667H79.4619L79.429 10.511V7H80.1999V13H79.3949L76.344 8.106H76.3109L76.344 9.262V13H75.5749Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M47.418 10.2429C47.418 11.0809 47.1701 11.7479 46.673 12.2459C46.109 12.8379 45.3731 13.1339 44.4691 13.1339C43.6031 13.1339 42.8661 12.8339 42.2611 12.2339C41.6551 11.6329 41.3521 10.8889 41.3521 10.0009C41.3521 9.11194 41.6551 8.36794 42.2611 7.76794C42.8661 7.16694 43.6031 6.86694 44.4691 6.86694C44.8991 6.86694 45.3101 6.95094 45.7001 7.11794C46.0911 7.28594 46.404 7.50894 46.6381 7.78794L46.111 8.31594C45.714 7.84094 45.167 7.60394 44.468 7.60394C43.836 7.60394 43.29 7.82594 42.829 8.26994C42.368 8.71394 42.1381 9.29094 42.1381 9.99994C42.1381 10.7089 42.368 11.2859 42.829 11.7299C43.29 12.1739 43.836 12.3959 44.468 12.3959C45.138 12.3959 45.6971 12.1729 46.1441 11.7259C46.4341 11.4349 46.602 11.0299 46.647 10.5109H44.468V9.78994H47.375C47.405 9.94694 47.418 10.0979 47.418 10.2429Z",
+            stroke: "white",
+            strokeWidth: "0.2",
+            strokeMiterlimit: "10"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M52.0281 7.737H49.2961V9.639H51.7601V10.36H49.2961V12.262H52.0281V13H48.5251V7H52.0281V7.737Z",
+            stroke: "white",
+            strokeWidth: "0.2",
+            strokeMiterlimit: "10"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M55.279 13H54.508V7.737H52.832V7H56.955V7.737H55.279V13Z", stroke: "white", strokeWidth: "0.2", strokeMiterlimit: "10" }),
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M59.938 13V7H60.709V13H59.938Z", stroke: "white", strokeWidth: "0.2", strokeMiterlimit: "10" }),
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M64.1281 13H63.3572V7.737H61.6812V7H65.8042V7.737H64.1281V13Z", stroke: "white", strokeWidth: "0.2", strokeMiterlimit: "10" }),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M73.6089 12.225C73.0189 12.831 72.2859 13.134 71.4089 13.134C70.5319 13.134 69.7989 12.831 69.2099 12.225C68.6199 11.619 68.3259 10.877 68.3259 9.99999C68.3259 9.12299 68.6199 8.38099 69.2099 7.77499C69.7989 7.16899 70.5319 6.86499 71.4089 6.86499C72.2809 6.86499 73.0129 7.16999 73.6049 7.77899C74.1969 8.38799 74.4929 9.12799 74.4929 9.99999C74.4929 10.877 74.1979 11.619 73.6089 12.225ZM69.7789 11.722C70.2229 12.172 70.7659 12.396 71.4089 12.396C72.0519 12.396 72.5959 12.171 73.0389 11.722C73.4829 11.272 73.7059 10.698 73.7059 9.99999C73.7059 9.30199 73.4829 8.72799 73.0389 8.27799C72.5959 7.82799 72.0519 7.60399 71.4089 7.60399C70.7659 7.60399 70.2229 7.82899 69.7789 8.27799C69.3359 8.72799 69.1129 9.30199 69.1129 9.99999C69.1129 10.698 69.3359 11.272 69.7789 11.722Z",
+            stroke: "white",
+            strokeWidth: "0.2",
+            strokeMiterlimit: "10"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M75.5749 13V7H76.513L79.429 11.667H79.4619L79.429 10.511V7H80.1999V13H79.3949L76.344 8.106H76.3109L76.344 9.262V13H75.5749Z",
+            stroke: "white",
+            strokeWidth: "0.2",
+            strokeMiterlimit: "10"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#filter0_ii_1303_2188)", children: [
+          /* @__PURE__ */ jsxRuntime.jsx(
+            "path",
+            {
+              d: "M10.4361 7.53803C10.1451 7.84603 9.97314 8.32403 9.97314 8.94303V31.059C9.97314 31.679 10.1451 32.156 10.4361 32.464L10.5101 32.536L22.8991 20.147V20.001V19.855L10.5101 7.46503L10.4361 7.53803Z",
+              fill: "url(#paint0_linear_1303_2188)"
+            }
+          ),
+          /* @__PURE__ */ jsxRuntime.jsx(
+            "path",
+            {
+              d: "M27.0279 24.278L22.8989 20.147V20.001V19.855L27.0289 15.725L27.1219 15.778L32.0149 18.558C33.4119 19.352 33.4119 20.651 32.0149 21.446L27.1219 24.226L27.0279 24.278Z",
+              fill: "url(#paint1_linear_1303_2188)"
+            }
+          ),
+          /* @__PURE__ */ jsxRuntime.jsx("g", { filter: "url(#filter1_i_1303_2188)", children: /* @__PURE__ */ jsxRuntime.jsx(
+            "path",
+            {
+              d: "M27.122 24.225L22.898 20.001L10.436 32.464C10.896 32.952 11.657 33.012 12.514 32.526L27.122 24.225Z",
+              fill: "url(#paint2_linear_1303_2188)"
+            }
+          ) }),
+          /* @__PURE__ */ jsxRuntime.jsx(
+            "path",
+            {
+              d: "M27.122 15.777L12.514 7.47701C11.657 6.99001 10.896 7.05101 10.436 7.53901L22.899 20.002L27.122 15.777Z",
+              fill: "url(#paint3_linear_1303_2188)"
+            }
+          )
+        ] }),
+        /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
+          /* @__PURE__ */ jsxRuntime.jsxs(
+            "filter",
+            {
+              id: "filter0_ii_1303_2188",
+              x: "9.97314",
+              y: "7.14093",
+              width: "23.0894",
+              height: "25.7207",
+              filterUnits: "userSpaceOnUse",
+              colorInterpolationFilters: "sRGB",
+              children: [
+                /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+                /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in: "SourceGraphic", in2: "BackgroundImageFix", result: "shape" }),
+                /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
+                /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "-0.15" }),
+                /* @__PURE__ */ jsxRuntime.jsx("feComposite", { in2: "hardAlpha", operator: "arithmetic", k2: "-1", k3: "1" }),
+                /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.12 0" }),
+                /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "shape", result: "effect1_innerShadow_1303_2188" }),
+                /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
+                /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "0.15" }),
+                /* @__PURE__ */ jsxRuntime.jsx("feComposite", { in2: "hardAlpha", operator: "arithmetic", k2: "-1", k3: "1" }),
+                /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0" }),
+                /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "effect1_innerShadow_1303_2188", result: "effect2_innerShadow_1303_2188" })
+              ]
+            }
+          ),
+          /* @__PURE__ */ jsxRuntime.jsxs(
+            "filter",
+            {
+              id: "filter1_i_1303_2188",
+              x: "10.436",
+              y: "20.001",
+              width: "16.686",
+              height: "12.8607",
+              filterUnits: "userSpaceOnUse",
+              colorInterpolationFilters: "sRGB",
+              children: [
+                /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
+                /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in: "SourceGraphic", in2: "BackgroundImageFix", result: "shape" }),
+                /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
+                /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "-0.15" }),
+                /* @__PURE__ */ jsxRuntime.jsx("feComposite", { in2: "hardAlpha", operator: "arithmetic", k2: "-1", k3: "1" }),
+                /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.08 0" }),
+                /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "shape", result: "effect1_innerShadow_1303_2188" })
+              ]
+            }
+          ),
+          /* @__PURE__ */ jsxRuntime.jsxs("linearGradient", { id: "paint0_linear_1303_2188", x1: "21.8009", y1: "8.70903", x2: "5.01895", y2: "25.491", gradientUnits: "userSpaceOnUse", children: [
+            /* @__PURE__ */ jsxRuntime.jsx("stop", { stopColor: "#00A0FF" }),
+            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.0066", stopColor: "#00A1FF" }),
+            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.2601", stopColor: "#00BEFF" }),
+            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.5122", stopColor: "#00D2FF" }),
+            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.7604", stopColor: "#00DFFF" }),
+            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "1", stopColor: "#00E3FF" })
+          ] }),
+          /* @__PURE__ */ jsxRuntime.jsxs("linearGradient", { id: "paint1_linear_1303_2188", x1: "33.8334", y1: "20.001", x2: "9.63753", y2: "20.001", gradientUnits: "userSpaceOnUse", children: [
+            /* @__PURE__ */ jsxRuntime.jsx("stop", { stopColor: "#FFE000" }),
+            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.4087", stopColor: "#FFBD00" }),
+            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.7754", stopColor: "#FFA500" }),
+            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "1", stopColor: "#FF9C00" })
+          ] }),
+          /* @__PURE__ */ jsxRuntime.jsxs("linearGradient", { id: "paint2_linear_1303_2188", x1: "24.8281", y1: "22.2949", x2: "2.06964", y2: "45.0534", gradientUnits: "userSpaceOnUse", children: [
+            /* @__PURE__ */ jsxRuntime.jsx("stop", { stopColor: "#FF3A44" }),
+            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "1", stopColor: "#C31162" })
+          ] }),
+          /* @__PURE__ */ jsxRuntime.jsxs("linearGradient", { id: "paint3_linear_1303_2188", x1: "7.29743", y1: "0.176806", x2: "17.4597", y2: "10.3391", gradientUnits: "userSpaceOnUse", children: [
+            /* @__PURE__ */ jsxRuntime.jsx("stop", { stopColor: "#32A071" }),
+            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.0685", stopColor: "#2DA771" }),
+            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.4762", stopColor: "#15CF74" }),
+            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "0.8009", stopColor: "#06E775" }),
+            /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "1", stopColor: "#00F076" })
+          ] })
+        ] })
       ] })
-    ] });
-  }
-  return /* @__PURE__ */ jsxRuntime.jsxs("div", { className: rootClasses, children: [
-    /* @__PURE__ */ jsxRuntime.jsxs("span", { className: addonClasses, children: [
-      theme === "modern" && /* @__PURE__ */ jsxRuntime.jsx("span", { className: dotClasses }),
-      addonText
-    ] }),
-    content,
-    isReactComponent(IconTrailing) && /* @__PURE__ */ jsxRuntime.jsx(IconTrailing, { className: iconClasses }),
-    React2.isValidElement(IconTrailing) && IconTrailing
-  ] });
+    }
+  );
+};
+var AppleAppStoreBadge = ({ size = "md", ...props }) => {
+  return /* @__PURE__ */ jsxRuntime.jsx(
+    "a",
+    {
+      "aria-label": "Download on the App Store",
+      href: "#",
+      ...props,
+      className: cx(
+        "rounded-[7px] bg-black ring-1 ring-app-store-badge-border outline-focus-ring ring-inset focus-visible:outline-2 focus-visible:outline-offset-2",
+        props.className
+      ),
+      children: /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: size === "md" ? 120 : 132, height: size === "md" ? 40 : 44, viewBox: "0 0 120 40", fill: "none", children: [
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M81.5257 19.2009V21.4919H80.0896V22.9944H81.5257V28.0994C81.5257 29.8425 82.3143 30.5398 84.2981 30.5398C84.6468 30.5398 84.9788 30.4983 85.2693 30.4485V28.9626C85.0203 28.9875 84.8626 29.0041 84.5887 29.0041C83.7005 29.0041 83.3104 28.5891 83.3104 27.6428V22.9944H85.2693V21.4919H83.3104V19.2009H81.5257Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M90.3232 30.6643C92.9628 30.6643 94.5815 28.8962 94.5815 25.9661C94.5815 23.0525 92.9545 21.2761 90.3232 21.2761C87.6835 21.2761 86.0566 23.0525 86.0566 25.9661C86.0566 28.8962 87.6752 30.6643 90.3232 30.6643ZM90.3232 29.0789C88.7709 29.0789 87.8994 27.9416 87.8994 25.9661C87.8994 24.0071 88.7709 22.8616 90.3232 22.8616C91.8671 22.8616 92.747 24.0071 92.747 25.9661C92.747 27.9333 91.8671 29.0789 90.3232 29.0789Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M95.9664 30.49H97.7511V25.1526C97.7511 23.8826 98.7056 23.0276 100.059 23.0276C100.374 23.0276 100.905 23.0857 101.055 23.1355V21.3757C100.864 21.3259 100.524 21.301 100.258 21.301C99.0792 21.301 98.0748 21.9485 97.8175 22.8367H97.6846V21.4504H95.9664V30.49Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M105.486 22.7952C106.806 22.7952 107.669 23.7165 107.711 25.136H103.145C103.245 23.7248 104.166 22.7952 105.486 22.7952ZM107.702 28.0496C107.37 28.7551 106.632 29.1453 105.552 29.1453C104.125 29.1453 103.203 28.1409 103.145 26.5554V26.4558H109.529V25.8332C109.529 22.9944 108.009 21.2761 105.494 21.2761C102.946 21.2761 101.327 23.1106 101.327 25.9993C101.327 28.8879 102.913 30.6643 105.503 30.6643C107.57 30.6643 109.014 29.6682 109.421 28.0496H107.702Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M69.8221 27.1518C69.9598 29.3715 71.8095 30.7911 74.5626 30.7911C77.505 30.7911 79.3462 29.3027 79.3462 26.9281C79.3462 25.0612 78.2966 24.0287 75.7499 23.4351L74.382 23.0996C72.7645 22.721 72.1106 22.2134 72.1106 21.3272C72.1106 20.2088 73.1259 19.4775 74.6487 19.4775C76.0941 19.4775 77.0921 20.1916 77.2727 21.3358H79.1483C79.0365 19.2452 77.1953 17.774 74.6745 17.774C71.9644 17.774 70.1576 19.2452 70.1576 21.4563C70.1576 23.2802 71.1815 24.3643 73.427 24.8891L75.0272 25.2763C76.6705 25.6634 77.3932 26.2312 77.3932 27.1776C77.3932 28.2789 76.2575 29.079 74.7089 29.079C73.0484 29.079 71.8955 28.3305 71.7321 27.1518H69.8221Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M51.3348 21.301C50.1063 21.301 49.0437 21.9153 48.4959 22.9446H48.3631V21.4504H46.6448V33.4949H48.4295V29.1204H48.5706C49.0437 30.0749 50.0647 30.6394 51.3514 30.6394C53.6341 30.6394 55.0867 28.8381 55.0867 25.9661C55.0867 23.094 53.6341 21.301 51.3348 21.301ZM50.8284 29.0373C49.3343 29.0373 48.3963 27.8586 48.3963 25.9744C48.3963 24.0818 49.3343 22.9031 50.8367 22.9031C52.3475 22.9031 53.2522 24.0569 53.2522 25.9661C53.2522 27.8835 52.3475 29.0373 50.8284 29.0373Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M61.3316 21.301C60.103 21.301 59.0405 21.9153 58.4927 22.9446H58.3599V21.4504H56.6416V33.4949H58.4263V29.1204H58.5674C59.0405 30.0749 60.0615 30.6394 61.3482 30.6394C63.6309 30.6394 65.0835 28.8381 65.0835 25.9661C65.0835 23.094 63.6309 21.301 61.3316 21.301ZM60.8252 29.0373C59.3311 29.0373 58.3931 27.8586 58.3931 25.9744C58.3931 24.0818 59.3311 22.9031 60.8335 22.9031C62.3443 22.9031 63.249 24.0569 63.249 25.9661C63.249 27.8835 62.3443 29.0373 60.8252 29.0373Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M43.4428 30.49H45.4905L41.008 18.0751H38.9346L34.4521 30.49H36.431L37.5752 27.1948H42.3072L43.4428 30.49ZM39.8724 20.3292H40.0186L41.8168 25.5774H38.0656L39.8724 20.3292Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M35.6514 8.71094V14.7H37.8137C39.5984 14.7 40.6318 13.6001 40.6318 11.6868C40.6318 9.80249 39.5901 8.71094 37.8137 8.71094H35.6514ZM36.5811 9.55762H37.71C38.9509 9.55762 39.6855 10.3462 39.6855 11.6992C39.6855 13.073 38.9634 13.8533 37.71 13.8533H36.5811V9.55762Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M43.7969 14.7871C45.1167 14.7871 45.9261 13.9031 45.9261 12.438C45.9261 10.9812 45.1126 10.093 43.7969 10.093C42.4771 10.093 41.6636 10.9812 41.6636 12.438C41.6636 13.9031 42.4729 14.7871 43.7969 14.7871ZM43.7969 13.9944C43.0208 13.9944 42.585 13.4258 42.585 12.438C42.585 11.4585 43.0208 10.8857 43.7969 10.8857C44.5689 10.8857 45.0088 11.4585 45.0088 12.438C45.0088 13.4216 44.5689 13.9944 43.7969 13.9944Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M52.8182 10.1802H51.9259L51.1207 13.6292H51.0501L50.1205 10.1802H49.2655L48.3358 13.6292H48.2694L47.4601 10.1802H46.5553L47.8004 14.7H48.7176L49.6473 11.3713H49.7179L50.6517 14.7H51.5772L52.8182 10.1802Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M53.8458 14.7H54.7382V12.0562C54.7382 11.3506 55.1574 10.9106 55.8173 10.9106C56.4772 10.9106 56.7926 11.2717 56.7926 11.998V14.7H57.685V11.7739C57.685 10.699 57.1288 10.093 56.1203 10.093C55.4396 10.093 54.9914 10.396 54.7714 10.8982H54.705V10.1802H53.8458V14.7Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M59.0903 14.7H59.9826V8.41626H59.0903V14.7Z", fill: "white" }),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M63.3386 14.7871C64.6584 14.7871 65.4678 13.9031 65.4678 12.438C65.4678 10.9812 64.6543 10.093 63.3386 10.093C62.0188 10.093 61.2053 10.9812 61.2053 12.438C61.2053 13.9031 62.0146 14.7871 63.3386 14.7871ZM63.3386 13.9944C62.5625 13.9944 62.1267 13.4258 62.1267 12.438C62.1267 11.4585 62.5625 10.8857 63.3386 10.8857C64.1106 10.8857 64.5505 11.4585 64.5505 12.438C64.5505 13.4216 64.1106 13.9944 63.3386 13.9944Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M68.1265 14.0234C67.6409 14.0234 67.2881 13.7869 67.2881 13.3801C67.2881 12.9817 67.5704 12.77 68.1929 12.7285L69.2969 12.658V13.0356C69.2969 13.5959 68.7989 14.0234 68.1265 14.0234ZM67.8982 14.7747C68.4917 14.7747 68.9856 14.5173 69.2554 14.0649H69.326V14.7H70.1851V11.6121C70.1851 10.6575 69.5459 10.093 68.4129 10.093C67.3877 10.093 66.6573 10.5911 66.566 11.3672H67.4292C67.5289 11.0476 67.8733 10.865 68.3714 10.865C68.9815 10.865 69.2969 11.1348 69.2969 11.6121V12.0022L68.0726 12.0728C66.9976 12.1392 66.3916 12.6082 66.3916 13.4216C66.3916 14.2476 67.0267 14.7747 67.8982 14.7747Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M73.2132 14.7747C73.8358 14.7747 74.3629 14.48 74.6327 13.9861H74.7032V14.7H75.5582V8.41626H74.6659V10.8982H74.5995C74.3546 10.4001 73.8316 10.1055 73.2132 10.1055C72.0719 10.1055 71.3373 11.0103 71.3373 12.438C71.3373 13.8699 72.0636 14.7747 73.2132 14.7747ZM73.4664 10.9065C74.2135 10.9065 74.6825 11.5 74.6825 12.4421C74.6825 13.3884 74.2176 13.9736 73.4664 13.9736C72.711 13.9736 72.2586 13.3967 72.2586 12.438C72.2586 11.4875 72.7152 10.9065 73.4664 10.9065Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M81.3447 14.7871C82.6645 14.7871 83.4738 13.9031 83.4738 12.438C83.4738 10.9812 82.6604 10.093 81.3447 10.093C80.0249 10.093 79.2114 10.9812 79.2114 12.438C79.2114 13.9031 80.0207 14.7871 81.3447 14.7871ZM81.3447 13.9944C80.5686 13.9944 80.1328 13.4258 80.1328 12.438C80.1328 11.4585 80.5686 10.8857 81.3447 10.8857C82.1166 10.8857 82.5566 11.4585 82.5566 12.438C82.5566 13.4216 82.1166 13.9944 81.3447 13.9944Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M84.655 14.7H85.5474V12.0562C85.5474 11.3506 85.9666 10.9106 86.6265 10.9106C87.2864 10.9106 87.6018 11.2717 87.6018 11.998V14.7H88.4941V11.7739C88.4941 10.699 87.938 10.093 86.9294 10.093C86.2488 10.093 85.8005 10.396 85.5806 10.8982H85.5142V10.1802H84.655V14.7Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M92.6039 9.05542V10.2009H91.8858V10.9521H92.6039V13.5046C92.6039 14.3762 92.9981 14.7249 93.9901 14.7249C94.1644 14.7249 94.3304 14.7041 94.4757 14.6792V13.9363C94.3512 13.9487 94.2723 13.957 94.1353 13.957C93.6913 13.957 93.4962 13.7495 93.4962 13.2764V10.9521H94.4757V10.2009H93.4962V9.05542H92.6039Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M95.6735 14.7H96.5658V12.0603C96.5658 11.3755 96.9726 10.9148 97.703 10.9148C98.3339 10.9148 98.6701 11.28 98.6701 12.0022V14.7H99.5624V11.7822C99.5624 10.7073 98.9689 10.0972 98.006 10.0972C97.3253 10.0972 96.848 10.4001 96.6281 10.9065H96.5575V8.41626H95.6735V14.7Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M102.781 10.8525C103.441 10.8525 103.873 11.3132 103.894 12.0229H101.611C101.661 11.3174 102.122 10.8525 102.781 10.8525ZM103.89 13.4797C103.724 13.8325 103.354 14.0276 102.815 14.0276C102.101 14.0276 101.64 13.5254 101.611 12.7327V12.6829H104.803V12.3716C104.803 10.9521 104.043 10.093 102.786 10.093C101.511 10.093 100.702 11.0103 100.702 12.4546C100.702 13.8989 101.495 14.7871 102.79 14.7871C103.823 14.7871 104.545 14.2891 104.749 13.4797H103.89Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M24.769 20.3008C24.7907 18.6198 25.6934 17.0292 27.1256 16.1488C26.2221 14.8584 24.7088 14.0403 23.1344 13.9911C21.4552 13.8148 19.8272 14.9959 18.9715 14.9959C18.0992 14.9959 16.7817 14.0086 15.363 14.0378C13.5137 14.0975 11.7898 15.1489 10.8901 16.7656C8.95607 20.1141 10.3987 25.0351 12.2513 27.7417C13.1782 29.0671 14.2615 30.5475 15.6789 30.495C17.066 30.4375 17.584 29.6105 19.2583 29.6105C20.9171 29.6105 21.4031 30.495 22.8493 30.4616C24.3377 30.4375 25.2754 29.1304 26.1698 27.7925C26.8358 26.8481 27.3483 25.8044 27.6882 24.7C25.9391 23.9602 24.771 22.2 24.769 20.3008Z",
+            fill: "white"
+          }
+        ),
+        /* @__PURE__ */ jsxRuntime.jsx(
+          "path",
+          {
+            d: "M22.0373 12.2111C22.8489 11.2369 23.2487 9.98469 23.1518 8.72046C21.912 8.85068 20.7668 9.44324 19.9443 10.3801C19.14 11.2954 18.7214 12.5255 18.8006 13.7415C20.0408 13.7542 21.2601 13.1777 22.0373 12.2111Z",
+            fill: "white"
+          }
+        )
+      ] })
+    }
+  );
+};
+var AppStoreBadge = ({
+  variant = "apple",
+  size = "md",
+  ...props
+}) => {
+  const Badge2 = variant === "google" ? GooglePlayBadge : AppleAppStoreBadge;
+  return /* @__PURE__ */ jsxRuntime.jsx(Badge2, { size, ...props });
 };
 
-// src/components/feedback/badges/badge-types.ts
+// src/components/feedback/badge/BadgeTypes.ts
 var badgeTypes = {
   pillColor: "pill-color",
   badgeColor: "color",
@@ -9407,7 +11970,7 @@ var BadgeWithButton = (props) => {
     size = "md",
     color = "gray",
     type = "pill-color",
-    icon: Icon = icons.X,
+    icon: Icon2 = icons.X,
     buttonLabel,
     label,
     children
@@ -9450,7 +12013,7 @@ var BadgeWithButton = (props) => {
               colors.styles[color].addonButton,
               type === "pill-color" ? "rounded-full" : "rounded-xs"
             ),
-            children: /* @__PURE__ */ jsxRuntime.jsx(Icon, { className: "size-3 stroke-[3px] transition-inherit-all" })
+            children: /* @__PURE__ */ jsxRuntime.jsx(Icon2, { className: "size-3 stroke-[3px] transition-inherit-all" })
           }
         )
       ]
@@ -9462,7 +12025,7 @@ var BadgeIcon = (props) => {
     size = "md",
     color = "gray",
     type = "pill-color",
-    icon: Icon
+    icon: Icon2
   } = props;
   const colors = withPillTypes[type];
   const pillSizes = {
@@ -9488,11 +12051,169 @@ var BadgeIcon = (props) => {
         sizes13[type][size],
         colors.styles[color].root
       ),
-      children: /* @__PURE__ */ jsxRuntime.jsx(Icon, { className: cx("size-3 stroke-[3px]", colors.styles[color].addon) })
+      children: /* @__PURE__ */ jsxRuntime.jsx(Icon2, { className: cx("size-3 stroke-[3px]", colors.styles[color].addon) })
     }
   );
 };
-var sizes8 = sortCx({
+var baseClasses = {
+  light: {
+    root: "rounded-full ring-1 ring-inset",
+    addon: "rounded-full ring-1 ring-inset"
+  },
+  modern: {
+    root: "rounded-[var(--radius-group)] bg-primary text-secondary shadow-xs ring-1 ring-inset ring-primary hover:bg-secondary",
+    addon: "flex items-center rounded-md bg-primary shadow-xs ring-1 ring-inset ring-primary",
+    icon: "text-utility-neutral-500"
+  }
+};
+var getSizeClasses = (theme, text, icon) => ({
+  leading: {
+    md: {
+      root: cx("py-1 pr-2 pl-1 text-xs font-medium", !text && !icon && "pr-1"),
+      addon: cx(
+        "px-2 py-0.5",
+        theme === "modern" && "gap-1 px-1.5",
+        text && "mr-2"
+      ),
+      icon: "ml-1 size-4"
+    },
+    lg: {
+      root: cx("py-1 pr-2 pl-1 text-sm font-medium", !text && !icon && "pr-1"),
+      addon: cx(
+        "px-2.5 py-0.5",
+        theme === "modern" && "gap-1.5 px-2",
+        text && "mr-2"
+      ),
+      icon: "ml-1 size-4"
+    }
+  },
+  trailing: {
+    md: {
+      root: cx(
+        "py-1 pr-1 pl-3 text-xs font-medium",
+        theme === "modern" && "pl-2.5"
+      ),
+      addon: cx(
+        "py-0.5 pr-1.5 pl-2",
+        theme === "modern" && "pr-1.5 pl-2",
+        text && "ml-2"
+      ),
+      icon: "ml-0.5 size-3 stroke-[3px]",
+      dot: "mr-1.5"
+    },
+    lg: {
+      root: "py-1 pr-1 pl-3 text-sm font-medium",
+      addon: cx(
+        "py-0.5 pr-2 pl-2.5",
+        theme === "modern" && "pr-1.5 pl-2",
+        text && "ml-2"
+      ),
+      icon: "ml-1 size-3 stroke-[3px]",
+      dot: "mr-2"
+    }
+  }
+});
+var colorClasses = sortCx({
+  light: {
+    brand: {
+      root: "bg-utility-brand-50 text-utility-brand-700 ring-utility-brand-200 hover:bg-utility-brand-100",
+      addon: "bg-primary text-current ring-utility-brand-200",
+      icon: "text-utility-brand-500"
+    },
+    gray: {
+      root: "bg-utility-neutral-50 text-utility-neutral-700 ring-utility-neutral-200 hover:bg-utility-neutral-100",
+      addon: "bg-primary text-current ring-utility-neutral-200",
+      icon: "text-utility-neutral-500"
+    },
+    error: {
+      root: "bg-utility-red-50 text-utility-red-700 ring-utility-red-200 hover:bg-utility-red-100",
+      addon: "bg-primary text-current ring-utility-red-200",
+      icon: "text-utility-red-500"
+    },
+    warning: {
+      root: "bg-utility-yellow-50 text-utility-yellow-700 ring-utility-yellow-200 hover:bg-utility-yellow-100",
+      addon: "bg-primary text-current ring-utility-yellow-200",
+      icon: "text-utility-yellow-500"
+    },
+    success: {
+      root: "bg-utility-green-50 text-utility-green-700 ring-utility-green-200 hover:bg-utility-green-100",
+      addon: "bg-primary text-current ring-utility-green-200",
+      icon: "text-utility-green-500"
+    }
+  },
+  modern: {
+    brand: {
+      dot: "bg-utility-brand-500 outline-3 -outline-offset-1 outline-utility-brand-100"
+    },
+    gray: {
+      dot: "bg-utility-neutral-500 outline-3 -outline-offset-1 outline-utility-neutral-100"
+    },
+    error: {
+      dot: "bg-utility-red-500 outline-3 -outline-offset-1 outline-utility-red-100"
+    },
+    warning: {
+      dot: "bg-utility-yellow-500 outline-3 -outline-offset-1 outline-utility-yellow-100"
+    },
+    success: {
+      dot: "bg-utility-green-500 outline-3 -outline-offset-1 outline-utility-green-100"
+    }
+  }
+});
+var BadgeGroup = ({
+  children,
+  label,
+  addonText,
+  size = "md",
+  color = "brand",
+  theme = "light",
+  align = "leading",
+  className,
+  iconTrailing: IconTrailing = icons.ArrowRight
+}) => {
+  const content = label ?? children;
+  const colors = colorClasses[theme][color];
+  const sizes13 = getSizeClasses(theme, !!content, !!IconTrailing)[align][size];
+  const rootClasses = cx(
+    "inline-flex w-max cursor-pointer items-center transition duration-100 ease-linear",
+    baseClasses[theme].root,
+    sizes13.root,
+    colors.root,
+    className
+  );
+  const addonClasses = cx(
+    "inline-flex items-center",
+    baseClasses[theme].addon,
+    sizes13.addon,
+    colors.addon
+  );
+  const dotClasses = cx(
+    "inline-block size-2 shrink-0 rounded-full",
+    sizes13.dot,
+    colors.dot
+  );
+  const iconClasses = cx(baseClasses[theme].icon, sizes13.icon, colors.icon);
+  if (align === "trailing") {
+    return /* @__PURE__ */ jsxRuntime.jsxs("div", { className: rootClasses, children: [
+      theme === "modern" && /* @__PURE__ */ jsxRuntime.jsx("span", { className: dotClasses }),
+      content,
+      /* @__PURE__ */ jsxRuntime.jsxs("span", { className: addonClasses, children: [
+        addonText,
+        isReactComponent(IconTrailing) && /* @__PURE__ */ jsxRuntime.jsx(IconTrailing, { className: iconClasses }),
+        React2.isValidElement(IconTrailing) && IconTrailing
+      ] })
+    ] });
+  }
+  return /* @__PURE__ */ jsxRuntime.jsxs("div", { className: rootClasses, children: [
+    /* @__PURE__ */ jsxRuntime.jsxs("span", { className: addonClasses, children: [
+      theme === "modern" && /* @__PURE__ */ jsxRuntime.jsx("span", { className: dotClasses }),
+      addonText
+    ] }),
+    content,
+    isReactComponent(IconTrailing) && /* @__PURE__ */ jsxRuntime.jsx(IconTrailing, { className: iconClasses }),
+    React2.isValidElement(IconTrailing) && IconTrailing
+  ] });
+};
+var sizes12 = sortCx({
   xxs: {
     strokeWidth: 6,
     radius: 29,
@@ -9531,7 +12252,7 @@ var sizes8 = sortCx({
 });
 var ProgressBarCircle = ({ value, min = 0, max = 100, size, label, valueFormatter }) => {
   const percentage = Math.round((value - min) * 100 / (max - min));
-  const sizeConfig = sizes8[size];
+  const sizeConfig = sizes12[size];
   const { strokeWidth, radius, valueClass, labelClass } = sizeConfig;
   const diameter = 2 * (radius + strokeWidth / 2);
   const width = diameter;
@@ -9584,7 +12305,7 @@ var ProgressBarCircle = ({ value, min = 0, max = 100, size, label, valueFormatte
 };
 var ProgressBarHalfCircle = ({ value, min = 0, max = 100, size, label, valueFormatter }) => {
   const percentage = Math.round((value - min) * 100 / (max - min));
-  const sizeConfig = sizes8[size];
+  const sizeConfig = sizes12[size];
   const { strokeWidth, radius, valueClass, labelClass, halfCircleTextPosition } = sizeConfig;
   const width = 2 * (radius + strokeWidth / 2);
   const height = radius + strokeWidth;
@@ -9638,7 +12359,7 @@ var DropdownItem = ({
   label,
   children,
   addon,
-  icon: Icon,
+  icon: Icon2,
   avatarUrl,
   unstyled,
   selectionIndicator = "checkmark",
@@ -9717,7 +12438,7 @@ var DropdownItem = ({
             state.hasSubmenu && "pr-1.5"
           ),
           children: [
-            state.selectionMode !== "none" && !avatarUrl && !Icon && /* @__PURE__ */ jsxRuntime.jsx(SelectionIndicator, { ...state, className: "mr-2" }),
+            state.selectionMode !== "none" && !avatarUrl && !Icon2 && /* @__PURE__ */ jsxRuntime.jsx(SelectionIndicator, { ...state, className: "mr-2" }),
             avatarUrl && /* @__PURE__ */ jsxRuntime.jsx("div", { className: "mr-2 flex size-4 items-center justify-center", children: /* @__PURE__ */ jsxRuntime.jsx(
               Avatar,
               {
@@ -9728,8 +12449,8 @@ var DropdownItem = ({
                 className: "size-5"
               }
             ) }),
-            Icon && /* @__PURE__ */ jsxRuntime.jsx(
-              Icon,
+            Icon2 && /* @__PURE__ */ jsxRuntime.jsx(
+              Icon2,
               {
                 "aria-hidden": "true",
                 className: "mr-2 size-4 shrink-0 stroke-[2.25px] text-fg-quaternary"
@@ -9746,7 +12467,7 @@ var DropdownItem = ({
               }
             ),
             addon && /* @__PURE__ */ jsxRuntime.jsx("span", { className: "ml-1 shrink-0 pr-1 text-xs font-medium text-quaternary", children: addon }),
-            state.selectionMode !== "none" && (avatarUrl || Icon) && /* @__PURE__ */ jsxRuntime.jsx(SelectionIndicator, { ...state, className: "ml-1" }),
+            state.selectionMode !== "none" && (avatarUrl || Icon2) && /* @__PURE__ */ jsxRuntime.jsx(SelectionIndicator, { ...state, className: "ml-1" }),
             state.hasSubmenu && /* @__PURE__ */ jsxRuntime.jsx(
               icons.ChevronRight,
               {
@@ -10092,11 +12813,11 @@ var neutralTheme = {
 };
 
 // src/themes/index.ts
-var themes = {
+var themes2 = {
   default: defaultTheme,
   neutral: neutralTheme
 };
-var themeNames = Object.keys(themes);
+var themeNames = Object.keys(themes2);
 
 // src/styles/presets.ts
 var uiStyles = {
@@ -10150,7 +12871,7 @@ var uiDensities = {
 };
 var densityNames = Object.keys(uiDensities);
 var initialState = {
-  theme: themes.default,
+  theme: themes2.default,
   themeId: "default",
   setTheme: () => null,
   colorMode: "system",
@@ -10242,7 +12963,7 @@ function ThemeProvider({
   const [systemMode, setSystemMode] = React2.useState(
     getSystemColorMode
   );
-  const theme = React2.useMemo(() => themes[themeId] ?? themes.default, [themeId]);
+  const theme = React2.useMemo(() => themes2[themeId] ?? themes2.default, [themeId]);
   const resolvedColorMode = React2.useMemo(
     () => colorMode === "system" ? systemMode : colorMode,
     [colorMode, systemMode]
@@ -10279,7 +13000,7 @@ function ThemeProvider({
     }
   }, [initialDensityId, densityCatalog]);
   const setTheme = React2.useCallback((newThemeId) => {
-    if (themes[newThemeId]) {
+    if (themes2[newThemeId]) {
       setThemeId(newThemeId);
     } else {
       console.warn(
@@ -10375,7 +13096,7 @@ var GradientScan = ({ className, ...props }) => /* @__PURE__ */ jsxRuntime.jsx(
     }
   }
 );
-var styles12 = {
+var styles13 = {
   md: { root: "p-2", qr: { width: 96, height: 96 } },
   lg: { root: "p-3", qr: { width: 128, height: 128 } }
 };
@@ -10386,8 +13107,8 @@ var QRCode = ({ size = "md", value, options, className }) => {
     if (!ref.current)
       return;
     const qrCode2 = new QRCodeStyling__default.default({
-      width: styles12[size].qr.width,
-      height: styles12[size].qr.height,
+      width: styles13[size].qr.width,
+      height: styles13[size].qr.height,
       data: value,
       type: "svg",
       ...options
@@ -10400,7 +13121,7 @@ var QRCode = ({ size = "md", value, options, className }) => {
       return;
     qrCode.update(options);
   }, [qrCode, value, options]);
-  return /* @__PURE__ */ jsxRuntime.jsxs("div", { className: cx("relative flex items-center justify-center", styles12[size].root, className), children: [
+  return /* @__PURE__ */ jsxRuntime.jsxs("div", { className: cx("relative flex items-center justify-center", styles13[size].root, className), children: [
     /* @__PURE__ */ jsxRuntime.jsx("div", { ref }),
     /* @__PURE__ */ jsxRuntime.jsx(QRCodeFrameHandle, { className: "absolute top-0 left-0" }),
     /* @__PURE__ */ jsxRuntime.jsx(QRCodeFrameHandle, { className: "absolute top-0 right-0 rotate-90" }),
@@ -10423,7 +13144,7 @@ var Img = (props) => {
 };
 var Cropper = ImageCropper;
 Cropper.Img = Img;
-var styles13 = {
+var styles14 = {
   brand: {
     back: "fill-brand-700",
     front: "fill-brand-600"
@@ -10434,8 +13155,8 @@ var styles13 = {
   }
 };
 var FolderIcon = ({ type = "open", ...props }) => {
-  const Icon = type === "open" ? Open : Closed;
-  return /* @__PURE__ */ jsxRuntime.jsx(Icon, { ...props });
+  const Icon2 = type === "open" ? Open : Closed;
+  return /* @__PURE__ */ jsxRuntime.jsx(Icon2, { ...props });
 };
 var Open = ({ color, ...props }) => /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: "54", height: "48", viewBox: "0 0 54 48", fill: "none", ...props, children: [
   /* @__PURE__ */ jsxRuntime.jsx("mask", { id: "path-1-inside-1_7585_9253", fill: "white", children: /* @__PURE__ */ jsxRuntime.jsx(
@@ -10452,7 +13173,7 @@ var Open = ({ color, ...props }) => /* @__PURE__ */ jsxRuntime.jsxs("svg", { wid
       fillRule: "evenodd",
       clipRule: "evenodd",
       d: "M8 3C3.58172 3 0 6.58172 0 11V19.8V19.954V32.2C0 36.6804 0 38.9206 0.871948 40.6319C1.63893 42.1372 2.86278 43.3611 4.36808 44.1281C6.07937 45 8.31958 45 12.8 45H33.6C38.6405 45 41.1607 45 43.0859 44.0191C44.7794 43.1562 46.1562 41.7794 47.0191 40.0859C48 38.1607 48 35.6405 48 30.6V19.8C48 15.3196 48 13.0794 47.1281 11.3681C46.3611 9.86278 45.1372 8.63893 43.6319 7.87195C41.9206 7 39.6804 7 35.2 7H26.5719C22.7981 7 19.2047 3 15.431 3H8Z",
-      className: styles13[color].back
+      className: styles14[color].back
     }
   ),
   /* @__PURE__ */ jsxRuntime.jsx(
@@ -10468,7 +13189,7 @@ var Open = ({ color, ...props }) => /* @__PURE__ */ jsxRuntime.jsxs("svg", { wid
     "path",
     {
       d: "M17.5186 13.5H38.9209C42.0493 13.5 44.3622 13.5008 46.1436 13.6621C47.8117 13.8132 48.9547 14.101 49.8301 14.6211L50.002 14.7285C51.5379 15.736 52.6468 17.2696 53.126 19.0342L53.2139 19.3906C53.444 20.4383 53.3193 21.6558 52.8359 23.376C52.4731 24.6673 51.9196 26.2056 51.1953 28.127L50.4141 30.1816L47.9746 36.582C46.8989 39.4034 46.3621 40.7917 45.5605 41.7861L45.3965 41.9805C44.6919 42.7738 43.8279 43.4072 42.8633 43.8408L42.4443 44.0137C41.1815 44.4918 39.7026 44.5 36.4814 44.5H15.0791C11.9507 44.5 9.63777 44.4992 7.85645 44.3379C6.18828 44.1868 5.04527 43.899 4.16992 43.3789L3.99805 43.2715C2.46212 42.264 1.35322 40.7304 0.874023 38.9658L0.786133 38.6094C0.555983 37.5617 0.680678 36.3442 1.16406 34.624C1.52693 33.3327 2.0804 31.7944 2.80469 29.873L3.58594 27.8184L6.02539 21.418C7.10105 18.5966 7.63789 17.2083 8.43945 16.2139L8.60352 16.0195C9.30806 15.2262 10.1721 14.5928 11.1367 14.1592L11.5557 13.9863C12.8185 13.5082 14.2974 13.5 17.5186 13.5Z",
-      className: styles13[color].front,
+      className: styles14[color].front,
       stroke: "url(#paint1_linear_7585_9253)"
     }
   ),
@@ -10510,7 +13231,7 @@ var Closed = ({ color, ...props }) => /* @__PURE__ */ jsxRuntime.jsxs("svg", { w
       fillRule: "evenodd",
       clipRule: "evenodd",
       d: "M8 3C3.58172 3 0 6.58172 0 11V19.8V19.954V32.2C0 36.6804 0 38.9206 0.871948 40.6319C1.63893 42.1372 2.86278 43.3611 4.36808 44.1281C6.07937 45 8.31958 45 12.8 45H35.2C39.6804 45 41.9206 45 43.6319 44.1281C45.1372 43.3611 46.3611 42.1372 47.1281 40.6319C48 38.9206 48 36.6804 48 32.2V19.8C48 15.3196 48 13.0794 47.1281 11.3681C46.3611 9.86278 45.1372 8.63893 43.6319 7.87195C41.9206 7 39.6804 7 35.2 7H26.5719C22.7981 7 19.2047 3 15.431 3H8Z",
-      className: styles13[color].back
+      className: styles14[color].back
     }
   ),
   /* @__PURE__ */ jsxRuntime.jsx(
@@ -10522,7 +13243,7 @@ var Closed = ({ color, ...props }) => /* @__PURE__ */ jsxRuntime.jsxs("svg", { w
     }
   ),
   /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M3 14C3 11.7909 4.79086 10 7 10H41C43.2091 10 45 11.7909 45 14V38C45 40.2091 43.2091 42 41 42H7C4.79086 42 3 40.2091 3 38V14Z", fill: "white" }),
-  /* @__PURE__ */ jsxRuntime.jsx("rect", { x: "0.5", y: "13.5", width: "47", height: "31", rx: "7.5", className: styles13[color].front, stroke: "url(#paint1_linear_7585_9241)" }),
+  /* @__PURE__ */ jsxRuntime.jsx("rect", { x: "0.5", y: "13.5", width: "47", height: "31", rx: "7.5", className: styles14[color].front, stroke: "url(#paint1_linear_7585_9241)" }),
   /* @__PURE__ */ jsxRuntime.jsx("rect", { opacity: "0.2", y: "13", width: "48", height: "32", rx: "8", fill: "url(#paint2_linear_7585_9241)" }),
   /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
     /* @__PURE__ */ jsxRuntime.jsxs("linearGradient", { id: "paint0_linear_7585_9241", x1: "24", y1: "3", x2: "24", y2: "45", gradientUnits: "userSpaceOnUse", children: [
@@ -10833,6 +13554,27 @@ var UntitledLogo = (props) => {
     }
   );
 };
+
+// src/components/icons/integration-icons/index.tsx
+var integration_icons_exports = {};
+__export(integration_icons_exports, {
+  BoltIcon: () => BoltIcon_default,
+  ChatGPTIcon: () => ChatgptIcon_default,
+  ClaudeIcon: () => ClaudeIcon_default,
+  CursorIcon: () => CursorIcon_default,
+  FigmaIcon: () => FigmaIcon_default,
+  GeminiIcon: () => GeminiIcon_default,
+  GitHubIcon: () => GithubIcon_default,
+  GrokIcon: () => GrokIcon_default,
+  LovableIcon: () => LovableIcon_default,
+  NextjsIcon: () => NextjsIcon_default,
+  PerplexityIcon: () => PerplexityIcon_default,
+  ReactIcon: () => ReactIcon_default,
+  ReplitIcon: () => ReplitIcon_default,
+  TailwindCSSIcon: () => TailwindCssIcon_default,
+  V0Icon: () => V0Icon_default,
+  ViteIcon: () => ViteIcon_default
+});
 var BoltIcon = ({ grayscale, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: "20", height: "20", viewBox: "0 0 20 20", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
     "path",
@@ -11567,6 +14309,67 @@ var ViteIcon = ({ grayscale, ...props }) => {
   ] });
 };
 var ViteIcon_default = ViteIcon;
+
+// src/components/icons/payment-icons/index.tsx
+var payment_icons_exports = {};
+__export(payment_icons_exports, {
+  AffirmIcon: () => AffirmIcon_default,
+  AfterpayIcon: () => AfterpayIcon_default,
+  AlipayIcon: () => AlipayIcon_default,
+  AmazonIcon: () => AmazonIcon_default,
+  AmexIcon: () => AmexIcon_default,
+  ApplePayIcon: () => ApplePayIcon_default,
+  AydenIcon: () => AydenIcon_default,
+  BancontactIcon: () => BancontactIcon_default,
+  BinancePayIcon: () => BinancePayIcon_default,
+  BitcoinCashIcon: () => BitcoinCashIcon_default,
+  BitcoinIcon: () => BitcoinIcon_default,
+  BitpayIcon: () => BitpayIcon_default,
+  BraintreeIcon: () => BraintreeIcon_default,
+  CashAppPayIcon: () => CashAppPayIcon_default,
+  CitadeleIcon: () => CitadeleIcon_default,
+  CoinbaseIcon: () => CoinbaseIcon_default,
+  DinersClubIcon: () => DinersClubIcon_default,
+  DiscoverIcon: () => DiscoverIcon_default,
+  EloIcon: () => EloIcon_default,
+  EtheriumIcon: () => EtheriumIcon_default,
+  ForbrugsforeningenIcon: () => ForbrugsforeningenIcon_default,
+  GiropayIcon: () => GiropayIcon_default,
+  GooglePayIcon: () => GooglePayIcon_default,
+  IdealIcon: () => IdealIcon_default,
+  InteracIcon: () => InteracIcon_default,
+  JCBIcon: () => JcbIcon_default,
+  KlarnaIcon: () => KlarnaIcon_default,
+  LightcoinIcon: () => LightcoinIcon_default,
+  MaestroIcon: () => MaestroIcon_default,
+  MastercardIcon: () => MastercardIcon_default,
+  PayPalIcon: () => PaypalIcon_default,
+  PayoneerIcon: () => PayoneerIcon_default,
+  PaysafeIcon: () => PaysafeIcon_default,
+  QiwiIcon: () => QiwiIcon_default,
+  RazorpayIcon: () => RazorpayIcon_default,
+  RevolutIcon: () => RevolutIcon_default,
+  RuPayIcon: () => RuPayIcon_default,
+  SEPAIcon: () => SepaIcon_default,
+  SamsungPayIcon: () => SamsungPayIcon_default,
+  ShopPayIcon: () => ShopPayIcon_default,
+  ShopeePayIcon: () => ShopeePayIcon_default,
+  SkrillIcon: () => SkrillIcon_default,
+  SofortIcon: () => SofortIcon_default,
+  StripeIcon: () => StripeIcon_default,
+  UPIIcon: () => UpiIcon_default,
+  UnionPayIcon: () => UnionPayIcon_default,
+  VenmoIcon: () => VenmoIcon_default,
+  VerifoneIcon: () => VerifoneIcon_default,
+  VisaIcon: () => VisaIcon_default,
+  WeChatIcon: () => WeChatIcon_default,
+  WeChatPayIcon: () => WeChatPayIcon_default,
+  WebmoneyIcon: () => WebmoneyIcon_default,
+  WiseIcon: () => WiseIcon_default,
+  YandexIcon: () => YandexIcon_default,
+  ZelleIcon: () => ZelleIcon_default,
+  ZipPayIcon: () => ZipPayIcon_default
+});
 var AffirmIcon = (props) => {
   return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: "34", height: "24", viewBox: "0 0 34 24", fill: "none", ...props, children: [
     /* @__PURE__ */ jsxRuntime.jsx(
@@ -14036,6 +16839,33 @@ var ZipPayIcon = (props) => {
   ] });
 };
 var ZipPayIcon_default = ZipPayIcon;
+
+// src/components/icons/social-icons/index.tsx
+var social_icons_exports = {};
+__export(social_icons_exports, {
+  AngelList: () => AngelList_default,
+  Apple: () => Apple_default,
+  Clubhouse: () => Clubhouse_default,
+  Discord: () => Discord_default,
+  Dribbble: () => Dribbble_default,
+  Facebook: () => Facebook_default,
+  Figma: () => Figma_default,
+  GitHub: () => Github_default,
+  Google: () => Google_default,
+  Instagram: () => Instagram_default,
+  Layers: () => Layers_default,
+  LinkedIn: () => Linkedin_default,
+  Pinterest: () => Pinterest_default,
+  Reddit: () => Reddit_default,
+  Signal: () => Signal_default,
+  Snapchat: () => Snapchat_default,
+  Telegram: () => Telegram_default,
+  TikTok: () => Tiktok_default,
+  Tumblr: () => Tumblr_default,
+  Twitter: () => Twitter_default,
+  X: () => X_default,
+  YouTube: () => Youtube_default
+});
 var AngelList = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
     "path",
@@ -14055,7 +16885,7 @@ var Apple = ({ size = 24, ...props }) => {
     }
   ) });
 };
-var apple_default = Apple;
+var Apple_default = Apple;
 var Clubhouse = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: [
     /* @__PURE__ */ jsxRuntime.jsx(
@@ -14074,7 +16904,7 @@ var Clubhouse = ({ size = 24, ...props }) => {
     )
   ] });
 };
-var clubhouse_default = Clubhouse;
+var Clubhouse_default = Clubhouse;
 var Discord = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: [
     /* @__PURE__ */ jsxRuntime.jsx(
@@ -14102,7 +16932,7 @@ var Discord = ({ size = 24, ...props }) => {
     )
   ] });
 };
-var discord_default = Discord;
+var Discord_default = Discord;
 var Dribbble = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
     "path",
@@ -14114,7 +16944,7 @@ var Dribbble = ({ size = 24, ...props }) => {
     }
   ) });
 };
-var dribbble_default = Dribbble;
+var Dribbble_default = Dribbble;
 var Facebook = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
     "path",
@@ -14124,7 +16954,7 @@ var Facebook = ({ size = 24, ...props }) => {
     }
   ) });
 };
-var facebook_default = Facebook;
+var Facebook_default = Facebook;
 var Figma = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
     "path",
@@ -14136,7 +16966,7 @@ var Figma = ({ size = 24, ...props }) => {
     }
   ) });
 };
-var figma_default = Figma;
+var Figma_default = Figma;
 var GitHub = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
     "path",
@@ -14148,7 +16978,7 @@ var GitHub = ({ size = 24, ...props }) => {
     }
   ) });
 };
-var github_default = GitHub;
+var Github_default = GitHub;
 var Google = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
     "path",
@@ -14160,7 +16990,7 @@ var Google = ({ size = 24, ...props }) => {
     }
   ) });
 };
-var google_default = Google;
+var Google_default = Google;
 var Instagram = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: [
     /* @__PURE__ */ jsxRuntime.jsx(
@@ -14186,7 +17016,7 @@ var Instagram = ({ size = 24, ...props }) => {
     )
   ] });
 };
-var instagram_default = Instagram;
+var Instagram_default = Instagram;
 var Layers = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: [
     /* @__PURE__ */ jsxRuntime.jsxs("g", { clipPath: "url(#clip0_7441_94320)", children: [
@@ -14218,7 +17048,7 @@ var Layers = ({ size = 24, ...props }) => {
     /* @__PURE__ */ jsxRuntime.jsx("defs", { children: /* @__PURE__ */ jsxRuntime.jsx("clipPath", { id: "clip0_7441_94320", children: /* @__PURE__ */ jsxRuntime.jsx("rect", { width: "24", height: "24", fill: "white" }) }) })
   ] });
 };
-var layers_default = Layers;
+var Layers_default = Layers;
 var LinkedIn = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
     "path",
@@ -14228,7 +17058,7 @@ var LinkedIn = ({ size = 24, ...props }) => {
     }
   ) });
 };
-var linkedin_default = LinkedIn;
+var Linkedin_default = LinkedIn;
 var Pinterest = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
     "path",
@@ -14238,7 +17068,7 @@ var Pinterest = ({ size = 24, ...props }) => {
     }
   ) });
 };
-var pinterest_default = Pinterest;
+var Pinterest_default = Pinterest;
 var Reddit = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
     "path",
@@ -14250,7 +17080,7 @@ var Reddit = ({ size = 24, ...props }) => {
     }
   ) });
 };
-var reddit_default = Reddit;
+var Reddit_default = Reddit;
 var Signal = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
     "path",
@@ -14260,7 +17090,7 @@ var Signal = ({ size = 24, ...props }) => {
     }
   ) });
 };
-var signal_default = Signal;
+var Signal_default = Signal;
 var Snapchat = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
     "path",
@@ -14270,7 +17100,7 @@ var Snapchat = ({ size = 24, ...props }) => {
     }
   ) });
 };
-var snapchat_default = Snapchat;
+var Snapchat_default = Snapchat;
 var Telegram = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
     "path",
@@ -14282,7 +17112,7 @@ var Telegram = ({ size = 24, ...props }) => {
     }
   ) });
 };
-var telegram_default = Telegram;
+var Telegram_default = Telegram;
 var TikTok = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
     "path",
@@ -14292,7 +17122,7 @@ var TikTok = ({ size = 24, ...props }) => {
     }
   ) });
 };
-var tiktok_default = TikTok;
+var Tiktok_default = TikTok;
 var Tumblr = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
     "path",
@@ -14302,7 +17132,7 @@ var Tumblr = ({ size = 24, ...props }) => {
     }
   ) });
 };
-var tumblr_default = Tumblr;
+var Tumblr_default = Tumblr;
 var Twitter = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
     "path",
@@ -14312,7 +17142,7 @@ var Twitter = ({ size = 24, ...props }) => {
     }
   ) });
 };
-var twitter_default = Twitter;
+var Twitter_default = Twitter;
 var X = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: size, height: size, viewBox: "0 0 24 22", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
     "path",
@@ -14324,7 +17154,7 @@ var X = ({ size = 24, ...props }) => {
     }
   ) });
 };
-var x_default = X;
+var X_default = X;
 var YouTube = ({ size = 24, ...props }) => {
   return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
     "path",
@@ -14334,7 +17164,39 @@ var YouTube = ({ size = 24, ...props }) => {
     }
   ) });
 };
-var youtube_default = YouTube;
+var Youtube_default = YouTube;
+var iconComponents = {
+  Dot,
+  FolderIcon,
+  ...SocialLogos_exports,
+  UntitledLogo,
+  UntitledLogoMinimal,
+  ...social_icons_exports,
+  ...CreditCardIcons_exports,
+  ...payment_icons_exports,
+  ...integration_icons_exports,
+  CreditCardMastercardIcon: MastercardIcon
+};
+var namesFrom = (collection) => Object.keys(collection);
+({
+  core: ["Dot", "FolderIcon"],
+  logos: [...namesFrom(SocialLogos_exports), "UntitledLogo", "UntitledLogoMinimal"],
+  social: namesFrom(social_icons_exports),
+  payments: [
+    ...namesFrom(payment_icons_exports),
+    "PaypassIcon",
+    "MastercardIconWhite",
+    "CreditCardMastercardIcon"
+  ],
+  integrations: namesFrom(integration_icons_exports)
+});
+Object.keys(iconComponents).sort();
+var Icon = ({ name, colorful, ...props }) => {
+  const Component = iconComponents[name];
+  const iconProps = name === "FolderIcon" ? { ...props, color: props.color === "gray" ? "gray" : "brand" } : props;
+  const logoProps = name in SocialLogos_exports ? { colorful } : {};
+  return /* @__PURE__ */ jsxRuntime.jsx(Component, { ...iconProps, ...logoProps });
+};
 var Step1CheckEmail = () => {
   return /* @__PURE__ */ jsxRuntime.jsx("section", { className: "flex min-h-screen flex-1 overflow-hidden bg-primary px-4 py-12 md:px-8 md:pt-24", children: /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "mx-auto flex w-full max-w-90 flex-col gap-8", children: [
     /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "flex flex-col items-center gap-6 text-center", children: [
@@ -14413,241 +17275,6 @@ var Step1ForgotPassword = () => {
       }
     ) })
   ] }) });
-};
-var GoogleLogo = ({ colorful, ...props }) => {
-  return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", ...props, children: [
-    /* @__PURE__ */ jsxRuntime.jsx(
-      "path",
-      {
-        d: "M23.766 12.2764C23.766 11.4607 23.6999 10.6406 23.5588 9.83807H12.24V14.4591H18.7217C18.4528 15.9494 17.5885 17.2678 16.323 18.1056V21.1039H20.19C22.4608 19.0139 23.766 15.9274 23.766 12.2764Z",
-        fill: colorful ? "#4285F4" : "currentColor"
-      }
-    ),
-    /* @__PURE__ */ jsxRuntime.jsx(
-      "path",
-      {
-        d: "M12.24 24.0008C15.4764 24.0008 18.2058 22.9382 20.1944 21.1039L16.3274 18.1055C15.2516 18.8375 13.8626 19.252 12.2444 19.252C9.11376 19.252 6.45934 17.1399 5.50693 14.3003H1.51648V17.3912C3.55359 21.4434 7.70278 24.0008 12.24 24.0008Z",
-        fill: colorful ? "#34A853" : "currentColor"
-      }
-    ),
-    /* @__PURE__ */ jsxRuntime.jsx(
-      "path",
-      {
-        d: "M5.50253 14.3003C4.99987 12.8099 4.99987 11.1961 5.50253 9.70575V6.61481H1.51649C-0.18551 10.0056 -0.18551 14.0004 1.51649 17.3912L5.50253 14.3003Z",
-        fill: colorful ? "#FBBC04" : "currentColor"
-      }
-    ),
-    /* @__PURE__ */ jsxRuntime.jsx(
-      "path",
-      {
-        d: "M12.24 4.74966C13.9508 4.7232 15.6043 5.36697 16.8433 6.54867L20.2694 3.12262C18.1 1.0855 15.2207 -0.034466 12.24 0.000808666C7.70277 0.000808666 3.55359 2.55822 1.51648 6.61481L5.50252 9.70575C6.45052 6.86173 9.10935 4.74966 12.24 4.74966Z",
-        fill: colorful ? "#EA4335" : "currentColor"
-      }
-    )
-  ] });
-};
-var FigmaLogo = ({ colorful, ...props }) => {
-  return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", ...props, children: [
-    /* @__PURE__ */ jsxRuntime.jsx(
-      "path",
-      {
-        d: "M8.00006 24.0001C10.2081 24.0001 12.0001 22.208 12.0001 20V16H8.00006C5.79205 16 4 17.792 4 20C4 22.208 5.79205 24.0001 8.00006 24.0001Z",
-        fill: colorful ? "#24CB71" : "currentColor"
-      }
-    ),
-    /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M4 12C4 9.79203 5.79205 8 8.00006 8H12.0001V16H8.00006C5.79205 16.0001 4 14.208 4 12Z", fill: colorful ? "#874FFF" : "currentColor" }),
-    /* @__PURE__ */ jsxRuntime.jsx(
-      "path",
-      {
-        d: "M4 4.00003C4 1.79203 5.79205 0 8.00006 0H12.0001V7.99997H8.00006C5.79205 7.99997 4 6.20803 4 4.00003Z",
-        fill: colorful ? "#FF3737" : "currentColor"
-      }
-    ),
-    /* @__PURE__ */ jsxRuntime.jsx(
-      "path",
-      {
-        d: "M12 0H16.0001C18.2081 0 20.0001 1.79203 20.0001 4.00003C20.0001 6.20803 18.2081 7.99997 16.0001 7.99997H12V0Z",
-        fill: colorful ? "#FF7237" : "currentColor"
-      }
-    ),
-    /* @__PURE__ */ jsxRuntime.jsx(
-      "path",
-      {
-        d: "M20.0001 12C20.0001 14.208 18.2081 16.0001 16.0001 16.0001C13.792 16.0001 12 14.208 12 12C12 9.79203 13.792 8 16.0001 8C18.2081 8 20.0001 9.79203 20.0001 12Z",
-        fill: colorful ? "#00B6FF" : "currentColor"
-      }
-    )
-  ] });
-};
-var FigmaLogoOutlined = (props) => {
-  return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
-    "path",
-    {
-      fillRule: "evenodd",
-      clipRule: "evenodd",
-      d: "M8.25 2C7.51349 2 6.81155 2.28629 6.29747 2.78895C5.78414 3.29087 5.5 3.96677 5.5 4.66667C5.5 5.36657 5.78414 6.04247 6.29747 6.54438C6.81155 7.04705 7.51349 7.33333 8.25 7.33333H11V2H8.25ZM13 2V7.33333H15.75C16.1142 7.33333 16.4744 7.26316 16.8097 7.12736C17.145 6.99157 17.4482 6.79311 17.7025 6.54438C17.9569 6.29571 18.1574 6.00171 18.2938 5.67977C18.4301 5.35788 18.5 5.0137 18.5 4.66667C18.5 4.31964 18.4301 3.97545 18.2938 3.65356C18.1574 3.33162 17.9569 3.03763 17.7025 2.78895C17.4482 2.54022 17.145 2.34177 16.8097 2.20598C16.4744 2.07017 16.1142 2 15.75 2H13ZM18.6884 8.33334C18.8324 8.22191 18.9702 8.10211 19.1008 7.9744C19.5429 7.54211 19.8948 7.02769 20.1353 6.45991C20.3759 5.89208 20.5 5.28266 20.5 4.66667C20.5 4.05067 20.3759 3.44126 20.1353 2.87342C19.8948 2.30564 19.5429 1.79122 19.1008 1.35894C18.6587 0.926696 18.1351 0.584984 17.5605 0.352241C16.9858 0.119512 16.3707 0 15.75 0H8.25C6.99738 0 5.79167 0.486331 4.89923 1.35894C4.00603 2.23228 3.5 3.42165 3.5 4.66667C3.5 5.91169 4.00603 7.10105 4.89923 7.9744C5.03021 8.10247 5.16794 8.22222 5.31158 8.33333C5.16794 8.44445 5.03021 8.5642 4.89923 8.69227C4.00603 9.56562 3.5 10.755 3.5 12C3.5 13.245 4.00603 14.4344 4.89923 15.3077C5.03022 15.4358 5.16795 15.5556 5.31159 15.6667C5.16795 15.7778 5.03022 15.8975 4.89923 16.0256C4.00603 16.899 3.5 18.0883 3.5 19.3333C3.5 20.5784 4.00603 21.7677 4.89923 22.6411C5.79167 23.5137 6.99738 24 8.25 24C9.5026 24 10.7083 23.5137 11.6008 22.6411C12.494 21.7677 13 20.5784 13 19.3333V15.8051C13.2922 16.0089 13.6073 16.1799 13.9395 16.3144C14.5142 16.5472 15.1293 16.6667 15.75 16.6667C16.3707 16.6667 16.9858 16.5472 17.5605 16.3144C18.1351 16.0817 18.6587 15.74 19.1008 15.3077C19.5429 14.8754 19.8948 14.361 20.1353 13.7932C20.3759 13.2254 20.5 12.616 20.5 12C20.5 11.384 20.3759 10.7746 20.1353 10.2068C19.8948 9.63898 19.5429 9.12456 19.1008 8.69227C18.9702 8.56456 18.8324 8.44476 18.6884 8.33334ZM11 14.6667V9.33333H8.25C7.51349 9.33333 6.81155 9.61962 6.29747 10.1223C5.78414 10.6242 5.5 11.3001 5.5 12C5.5 12.6999 5.78414 13.3758 6.29747 13.8777C6.81155 14.3804 7.51349 14.6667 8.25 14.6667H11ZM11 16.6667H8.25C7.51349 16.6667 6.81155 16.953 6.29747 17.4556C5.78414 17.9575 5.5 18.6334 5.5 19.3333C5.5 20.0332 5.78414 20.7091 6.29747 21.2111C6.81155 21.7137 7.51349 22 8.25 22C8.98651 22 9.6884 21.7137 10.2025 21.2111C10.7159 20.7091 11 20.0332 11 19.3333V16.6667ZM15.75 9.33333C15.3858 9.33333 15.0256 9.4035 14.6903 9.53931C14.355 9.6751 14.0518 9.87356 13.7975 10.1223C13.5431 10.371 13.3426 10.665 13.2062 10.9869C13.0699 11.3088 13 11.653 13 12C13 12.347 13.0699 12.6912 13.2062 13.0131C13.3426 13.335 13.5431 13.629 13.7975 13.8777C14.0518 14.1264 14.355 14.3249 14.6903 14.4607C15.0256 14.5965 15.3858 14.6667 15.75 14.6667C16.1142 14.6667 16.4744 14.5965 16.8097 14.4607C17.145 14.3249 17.4482 14.1264 17.7025 13.8777C17.9569 13.629 18.1574 13.335 18.2938 13.0131C18.4301 12.6912 18.5 12.347 18.5 12C18.5 11.653 18.4301 11.3088 18.2938 10.9869C18.1574 10.665 17.9569 10.371 17.7025 10.1223C17.4482 9.87356 17.145 9.6751 16.8097 9.53931C16.4744 9.4035 16.1142 9.33333 15.75 9.33333Z",
-      fill: "currentColor"
-    }
-  ) });
-};
-var DribbleLogo = ({ colorful, ...props }) => {
-  return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", ...props, children: [
-    /* @__PURE__ */ jsxRuntime.jsx(
-      "path",
-      {
-        d: "M12 23.625C18.4203 23.625 23.625 18.4203 23.625 12C23.625 5.57969 18.4203 0.375 12 0.375C5.57969 0.375 0.375 5.57969 0.375 12C0.375 18.4203 5.57969 23.625 12 23.625Z",
-        fill: colorful ? "#EA4C89" : "none"
-      }
-    ),
-    /* @__PURE__ */ jsxRuntime.jsx(
-      "path",
-      {
-        fillRule: "evenodd",
-        clipRule: "evenodd",
-        d: "M12 0C5.37527 0 0 5.37527 0 12C0 18.6248 5.37527 24 12 24C18.6117 24 24 18.6248 24 12C24 5.37527 18.6117 0 12 0ZM19.9262 5.53145C21.3579 7.27549 22.217 9.50107 22.243 11.9089C21.9046 11.8439 18.5206 11.154 15.1106 11.5835C15.0325 11.4143 14.9675 11.2321 14.8894 11.0499C14.6811 10.5554 14.4469 10.0477 14.2126 9.56618C17.9869 8.0304 19.705 5.81779 19.9262 5.53145ZM12 1.77007C14.603 1.77007 16.9848 2.74621 18.7939 4.34707C18.6117 4.60738 17.0629 6.67679 13.4186 8.04338C11.7397 4.95878 9.87855 2.43384 9.5922 2.04338C10.3601 1.86117 11.1671 1.77007 12 1.77007ZM7.63995 2.73319C7.91325 3.09761 9.73538 5.63558 11.4404 8.65508C6.65076 9.9306 2.42083 9.90458 1.96529 9.90458C2.62907 6.72885 4.77657 4.08676 7.63995 2.73319ZM1.74404 12.0131C1.74404 11.9089 1.74404 11.8048 1.74404 11.7007C2.18655 11.7136 7.15835 11.7787 12.2733 10.243C12.5727 10.8156 12.846 11.4013 13.1063 11.9869C12.9761 12.026 12.8329 12.0651 12.7028 12.1041C7.41865 13.8091 4.60738 18.4685 4.3731 18.859C2.7462 17.0499 1.74404 14.6421 1.74404 12.0131ZM12 22.256C9.6312 22.256 7.44469 21.449 5.71367 20.0954C5.89588 19.718 7.97827 15.7094 13.757 13.692C13.783 13.679 13.7961 13.679 13.8221 13.666C15.2668 17.4013 15.8525 20.5379 16.0087 21.436C14.7722 21.9696 13.4186 22.256 12 22.256ZM17.7136 20.4989C17.6096 19.8742 17.0629 16.8807 15.7223 13.1974C18.9371 12.6898 21.7484 13.5228 22.0998 13.6399C21.6573 16.4902 20.0173 18.9501 17.7136 20.4989Z",
-        fill: colorful ? "#C32361" : "currentColor"
-      }
-    )
-  ] });
-};
-var FacebookLogo = ({ colorful, ...props }) => {
-  return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
-    "path",
-    {
-      d: "M24 12C24 5.37258 18.6274 0 12 0C5.37258 0 0 5.37258 0 12C0 17.9895 4.3882 22.954 10.125 23.8542V15.4688H7.07812V12H10.125V9.35625C10.125 6.34875 11.9166 4.6875 14.6576 4.6875C15.9701 4.6875 17.3438 4.92188 17.3438 4.92188V7.875H15.8306C14.34 7.875 13.875 8.80008 13.875 9.75V12H17.2031L16.6711 15.4688H13.875V23.8542C19.6118 22.954 24 17.9895 24 12Z",
-      fill: colorful ? "#1877F2" : "currentColor"
-    }
-  ) });
-};
-var AppleLogo = (props) => {
-  return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
-    "path",
-    {
-      d: "M20.8426 17.1449C20.5099 17.9135 20.1161 18.6211 19.6598 19.2715C19.0379 20.1583 18.5286 20.7721 18.1362 21.113C17.5278 21.6724 16.876 21.959 16.178 21.9753C15.6769 21.9753 15.0726 21.8327 14.3691 21.5434C13.6634 21.2555 13.0148 21.113 12.4218 21.113C11.7998 21.113 11.1328 21.2555 10.4193 21.5434C9.70475 21.8327 9.1291 21.9834 8.68898 21.9984C8.01963 22.0269 7.35246 21.7322 6.6865 21.113C6.26145 20.7422 5.7298 20.1067 5.09291 19.2063C4.40957 18.2449 3.84778 17.13 3.40766 15.8589C2.9363 14.486 2.70001 13.1565 2.70001 11.8694C2.70001 10.3951 3.01859 9.12345 3.65671 8.05784C4.15821 7.20191 4.82539 6.52672 5.66041 6.03105C6.49543 5.53539 7.39768 5.2828 8.36931 5.26664C8.90096 5.26664 9.59815 5.43109 10.4645 5.75429C11.3285 6.07858 11.8832 6.24303 12.1264 6.24303C12.3083 6.24303 12.9245 6.05074 13.9692 5.66738C14.9571 5.31186 15.7909 5.16466 16.474 5.22264C18.3249 5.37202 19.7155 6.10167 20.6403 7.41619C18.9849 8.4192 18.1661 9.82403 18.1824 11.6262C18.1973 13.03 18.7065 14.1981 19.7074 15.1256C20.1609 15.5561 20.6675 15.8888 21.231 16.1251C21.1088 16.4795 20.9798 16.819 20.8426 17.1449ZM16.5976 0.440369C16.5976 1.54062 16.1956 2.56792 15.3944 3.51878C14.4275 4.64917 13.258 5.30236 11.9898 5.19929C11.9737 5.06729 11.9643 4.92837 11.9643 4.78239C11.9643 3.72615 12.4241 2.59576 13.2407 1.67152C13.6483 1.20356 14.1668 0.814453 14.7955 0.504058C15.4229 0.198295 16.0164 0.0292007 16.5745 0.000244141C16.5908 0.147331 16.5976 0.294426 16.5976 0.440355V0.440369Z",
-      fill: "currentColor"
-    }
-  ) });
-};
-var TwitterLogo = (props) => {
-  return /* @__PURE__ */ jsxRuntime.jsx("svg", { width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", ...props, children: /* @__PURE__ */ jsxRuntime.jsx(
-    "path",
-    {
-      fillRule: "evenodd",
-      clipRule: "evenodd",
-      d: "M15.9455 23L10.396 15.0901L3.44886 23H0.509766L9.09209 13.2311L0.509766 1H8.05571L13.286 8.45502L19.8393 1H22.7784L14.5943 10.3165L23.4914 23H15.9455ZM19.2185 20.77H17.2398L4.71811 3.23H6.6971L11.7121 10.2532L12.5793 11.4719L19.2185 20.77Z",
-      fill: "currentColor"
-    }
-  ) });
-};
-var styles14 = sortCx({
-  common: {
-    root: "group disabled:stroke-fg-disabled disabled:text-fg-disabled disabled:*:text-fg-disabled relative inline-flex h-max cursor-pointer items-center justify-center font-semibold whitespace-nowrap outline-focus-ring transition duration-100 ease-linear before:absolute focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed",
-    icon: "pointer-events-none shrink-0 transition-inherit-all"
-  },
-  sizes: {
-    md: {
-      root: "gap-2 rounded-lg px-3.5 py-2.5 text-sm before:rounded-[var(--radius-control-inner)] data-icon-only:p-3",
-      icon: "size-4"
-    },
-    lg: {
-      root: "gap-2.5 rounded-lg px-4 py-2.5 text-md before:rounded-[var(--radius-control-inner)] data-icon-only:p-3",
-      icon: "size-5"
-    }
-  },
-  colors: {
-    gray: {
-      root: "bg-primary text-secondary shadow-xs-skeuomorphic ring-1 ring-primary ring-inset hover:bg-primary_hover hover:text-secondary_hover",
-      icon: "text-fg-quaternary group-hover:text-fg-quaternary_hover"
-    },
-    black: {
-      root: "bg-black text-white shadow-xs-skeuomorphic ring-1 ring-transparent ring-inset before:absolute before:inset-px before:border before:border-white/12 before:mask-b-from-0%",
-      icon: ""
-    },
-    facebook: {
-      root: "bg-[#1877F2] text-white shadow-xs-skeuomorphic ring-1 ring-transparent ring-inset before:absolute before:inset-px before:border before:border-white/12 before:mask-b-from-0% hover:bg-[#0C63D4]",
-      icon: ""
-    },
-    dribble: {
-      root: "bg-[#EA4C89] text-white shadow-xs-skeuomorphic ring-1 ring-transparent ring-inset before:absolute before:inset-px before:border before:border-white/12 before:mask-b-from-0% hover:bg-[#E62872]",
-      icon: ""
-    }
-  }
-});
-var SocialButton = ({
-  size = "lg",
-  theme = "brand",
-  social,
-  className,
-  children,
-  disabled,
-  ...otherProps
-}) => {
-  const href = "href" in otherProps ? otherProps.href : void 0;
-  const Component = href ? reactAriaComponents.Link : reactAriaComponents.Button;
-  const isIconOnly = !children;
-  const socialToColor = {
-    google: "gray",
-    facebook: "facebook",
-    apple: "black",
-    twitter: "black",
-    figma: "black",
-    dribble: "dribble"
-  };
-  const colorStyles = theme === "brand" ? styles14.colors[socialToColor[social]] : styles14.colors.gray;
-  const logos = {
-    google: GoogleLogo,
-    facebook: FacebookLogo,
-    apple: AppleLogo,
-    twitter: TwitterLogo,
-    figma: theme === "gray" ? FigmaLogoOutlined : FigmaLogo,
-    dribble: DribbleLogo
-  };
-  const Logo = logos[social];
-  let props = {};
-  if (href) {
-    props = {
-      ...otherProps,
-      href: disabled ? void 0 : href,
-      // Since anchor elements do not support the `disabled` attribute and state,
-      // we need to specify `data-rac` and `data-disabled` in order to be able
-      // to use the `disabled:` selector in classes.
-      ...disabled ? { "data-rac": true, "data-disabled": true } : {}
-    };
-  } else {
-    props = {
-      ...otherProps,
-      type: otherProps.type || "button",
-      isDisabled: disabled
-    };
-  }
-  return /* @__PURE__ */ jsxRuntime.jsxs(
-    Component,
-    {
-      isDisabled: disabled,
-      ...props,
-      "data-icon-only": isIconOnly ? true : void 0,
-      className: cx(
-        styles14.common.root,
-        styles14.sizes[size].root,
-        colorStyles.root,
-        className
-      ),
-      children: [
-        /* @__PURE__ */ jsxRuntime.jsx(
-          Logo,
-          {
-            className: cx(
-              styles14.common.icon,
-              styles14.sizes[size].icon,
-              theme === "gray" ? colorStyles.icon : theme === "brand" && (social === "facebook" || social === "apple" || social === "twitter") ? "text-white" : theme === "color" && (social === "apple" || social === "twitter") ? "text-alpha-black" : ""
-            ),
-            colorful: theme === "brand" && (social === "google" || social === "figma") || theme === "color" && (social === "google" || social === "facebook" || social === "figma" || social === "dribble") || void 0
-          }
-        ),
-        children
-      ]
-    }
-  );
 };
 var LoginCardCombined = () => {
   return /* @__PURE__ */ jsxRuntime.jsx("section", { className: "min-h-screen bg-primary px-4 py-12 sm:bg-secondary md:px-8 md:pt-24", children: /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "flex w-full flex-col gap-6 bg-primary sm:mx-auto sm:max-w-110 sm:rounded-2xl sm:px-10 sm:py-8 sm:shadow-sm", children: [
@@ -15132,7 +17759,7 @@ var ContentLargeImage01 = () => {
               color: "secondary",
               size: "md",
               className: "text-fg-quaternary",
-              iconLeading: x_default
+              iconLeading: X_default
             }
           ),
           /* @__PURE__ */ jsxRuntime.jsx(
@@ -15141,7 +17768,7 @@ var ContentLargeImage01 = () => {
               color: "secondary",
               size: "md",
               className: "text-fg-quaternary",
-              iconLeading: facebook_default
+              iconLeading: Facebook_default
             }
           ),
           /* @__PURE__ */ jsxRuntime.jsx(
@@ -15150,7 +17777,7 @@ var ContentLargeImage01 = () => {
               color: "secondary",
               size: "md",
               className: "text-fg-quaternary",
-              iconLeading: linkedin_default
+              iconLeading: Linkedin_default
             }
           )
         ] })
@@ -15841,7 +18468,7 @@ var FooterLarge01Brand = () => {
 };
 var NavMenuItemLink = ({
   href,
-  icon: Icon,
+  icon: Icon2,
   iconClassName,
   title,
   badge,
@@ -15858,8 +18485,8 @@ var NavMenuItemLink = ({
       className
     ),
     children: [
-      React2.isValidElement(Icon) && Icon,
-      isReactComponent(Icon) && /* @__PURE__ */ jsxRuntime.jsx(Icon, { className: cx("size-5 shrink-0 text-fg-brand-primary", iconClassName) }),
+      React2.isValidElement(Icon2) && Icon2,
+      isReactComponent(Icon2) && /* @__PURE__ */ jsxRuntime.jsx(Icon2, { className: cx("size-5 shrink-0 text-fg-brand-primary", iconClassName) }),
       /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "flex flex-col gap-3", children: [
         /* @__PURE__ */ jsxRuntime.jsxs("div", { className: cx("flex flex-col gap-1", textContainerClassName), children: [
           /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "flex max-h-5 items-center gap-1.5", children: [
@@ -15913,10 +18540,10 @@ var items = [
 ];
 var DropdownMenuFeatureCard = () => {
   return /* @__PURE__ */ jsxRuntime.jsx("div", { className: "px-3 pb-2 md:max-w-160 md:p-0", children: /* @__PURE__ */ jsxRuntime.jsxs("nav", { className: "flex flex-col overflow-hidden rounded-xl bg-primary shadow-xs ring-1 ring-secondary_alt md:w-max md:flex-row md:rounded-2xl md:shadow-lg", children: [
-    /* @__PURE__ */ jsxRuntime.jsx("ul", { className: "flex flex-1 flex-col gap-0.5 pt-2 pb-3 md:p-2", children: items.map(({ title, subtitle, href, Icon }) => /* @__PURE__ */ jsxRuntime.jsx("li", { children: /* @__PURE__ */ jsxRuntime.jsx(
+    /* @__PURE__ */ jsxRuntime.jsx("ul", { className: "flex flex-1 flex-col gap-0.5 pt-2 pb-3 md:p-2", children: items.map(({ title, subtitle, href, Icon: Icon2 }) => /* @__PURE__ */ jsxRuntime.jsx("li", { children: /* @__PURE__ */ jsxRuntime.jsx(
       NavMenuItemLink,
       {
-        icon: Icon,
+        icon: Icon2,
         title,
         subtitle,
         href
@@ -16205,15 +18832,15 @@ var teamMembers = [
     avatarUrl: "https://www.untitledui.com/images/avatars/amelie-laurent?fm=webp&q=80",
     socials: [
       {
-        icon: x_default,
+        icon: X_default,
         href: "https://x.com/"
       },
       {
-        icon: linkedin_default,
+        icon: Linkedin_default,
         href: "https://www.linkedin.com/"
       },
       {
-        icon: dribbble_default,
+        icon: Dribbble_default,
         href: "https://dribbble.com/"
       }
     ]
@@ -16225,15 +18852,15 @@ var teamMembers = [
     avatarUrl: "https://www.untitledui.com/images/avatars/nikolas-gibbons?fm=webp&q=80",
     socials: [
       {
-        icon: x_default,
+        icon: X_default,
         href: "https://x.com/"
       },
       {
-        icon: linkedin_default,
+        icon: Linkedin_default,
         href: "https://www.linkedin.com/"
       },
       {
-        icon: dribbble_default,
+        icon: Dribbble_default,
         href: "https://dribbble.com/"
       }
     ]
@@ -16245,15 +18872,15 @@ var teamMembers = [
     avatarUrl: "https://www.untitledui.com/images/avatars/sienna-hewitt?fm=webp&q=80",
     socials: [
       {
-        icon: x_default,
+        icon: X_default,
         href: "https://x.com/"
       },
       {
-        icon: linkedin_default,
+        icon: Linkedin_default,
         href: "https://www.linkedin.com/"
       },
       {
-        icon: dribbble_default,
+        icon: Dribbble_default,
         href: "https://dribbble.com/"
       }
     ]
@@ -16265,15 +18892,15 @@ var teamMembers = [
     avatarUrl: "https://www.untitledui.com/images/avatars/lily-rose-chedjou?fm=webp&q=80",
     socials: [
       {
-        icon: x_default,
+        icon: X_default,
         href: "https://x.com/"
       },
       {
-        icon: linkedin_default,
+        icon: Linkedin_default,
         href: "https://www.linkedin.com/"
       },
       {
-        icon: dribbble_default,
+        icon: Dribbble_default,
         href: "https://dribbble.com/"
       }
     ]
@@ -16285,15 +18912,15 @@ var teamMembers = [
     avatarUrl: "https://www.untitledui.com/images/avatars/zahra-christensen?fm=webp&q=80",
     socials: [
       {
-        icon: x_default,
+        icon: X_default,
         href: "https://x.com/"
       },
       {
-        icon: linkedin_default,
+        icon: Linkedin_default,
         href: "https://www.linkedin.com/"
       },
       {
-        icon: dribbble_default,
+        icon: Dribbble_default,
         href: "https://dribbble.com/"
       }
     ]
@@ -16305,15 +18932,15 @@ var teamMembers = [
     avatarUrl: "https://www.untitledui.com/images/avatars/caitlyn-king?fm=webp&q=80",
     socials: [
       {
-        icon: x_default,
+        icon: X_default,
         href: "https://x.com/"
       },
       {
-        icon: linkedin_default,
+        icon: Linkedin_default,
         href: "https://www.linkedin.com/"
       },
       {
-        icon: dribbble_default,
+        icon: Dribbble_default,
         href: "https://dribbble.com/"
       }
     ]
@@ -16325,15 +18952,15 @@ var teamMembers = [
     avatarUrl: "https://www.untitledui.com/images/avatars/zaid-schwartz?fm=webp&q=80",
     socials: [
       {
-        icon: x_default,
+        icon: X_default,
         href: "https://x.com/"
       },
       {
-        icon: linkedin_default,
+        icon: Linkedin_default,
         href: "https://www.linkedin.com/"
       },
       {
-        icon: dribbble_default,
+        icon: Dribbble_default,
         href: "https://dribbble.com/"
       }
     ]
@@ -16345,15 +18972,15 @@ var teamMembers = [
     avatarUrl: "https://www.untitledui.com/images/avatars/marco-kelly?fm=webp&q=80",
     socials: [
       {
-        icon: x_default,
+        icon: X_default,
         href: "https://x.com/"
       },
       {
-        icon: linkedin_default,
+        icon: Linkedin_default,
         href: "https://www.linkedin.com/"
       },
       {
-        icon: dribbble_default,
+        icon: Dribbble_default,
         href: "https://dribbble.com/"
       }
     ]
@@ -16415,32 +19042,6 @@ var TestimonialCardBrand = () => {
     ] }) })
   ] }) }) });
 };
-var sizes9 = {
-  xs: { root: "size-7", icon: "size-4" },
-  sm: { root: "size-9", icon: "size-5" },
-  md: { root: "size-10", icon: "size-5" },
-  lg: { root: "size-11", icon: "size-6" }
-};
-var themes2 = {
-  light: "text-fg-quaternary hover:bg-primary_hover hover:text-fg-quaternary_hover focus-visible:outline-2 focus-visible:outline-offset-2 outline-focus-ring",
-  dark: "text-fg-white/70 hover:text-fg-white hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-2 outline-focus-ring"
-};
-var CloseButton = ({ label, className, size = "sm", theme = "light", ...otherProps }) => {
-  return /* @__PURE__ */ jsxRuntime.jsx(
-    reactAriaComponents.Button,
-    {
-      ...otherProps,
-      "aria-label": label || "Close",
-      className: (state) => cx(
-        "flex cursor-pointer items-center justify-center rounded-lg p-2 transition duration-100 ease-linear focus:outline-hidden",
-        sizes9[size].root,
-        themes2[theme],
-        typeof className === "function" ? className(state) : className
-      ),
-      children: /* @__PURE__ */ jsxRuntime.jsx(icons.X, { "aria-hidden": "true", className: cx("shrink-0 transition-inherit-all", sizes9[size].icon) })
-    }
-  );
-};
 var CountdownUnit = ({ value, label }) => /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "flex items-center gap-1.5", children: [
   /* @__PURE__ */ jsxRuntime.jsx("div", { className: "flex min-w-7 items-center justify-center rounded-md p-1 ring-1 ring-utility-brand-500_alt ring-inset", children: /* @__PURE__ */ jsxRuntime.jsx("p", { className: "min-w-0 flex-1 text-center text-xs font-medium text-primary_on-brand", children: value }) }),
   /* @__PURE__ */ jsxRuntime.jsx("p", { className: "text-sm text-tertiary_on-brand", children: label })
@@ -16460,2880 +19061,10 @@ var BannerCountdownBrand = () => {
     /* @__PURE__ */ jsxRuntime.jsx("div", { className: "absolute top-2 right-2 flex shrink-0 items-center justify-center md:top-1/2 md:right-2 md:-translate-y-1/2", children: /* @__PURE__ */ jsxRuntime.jsx(CloseButton, { size: "sm", theme: "dark", label: "Dismiss" }) })
   ] });
 };
-var BoxIllustration = ({ size = "lg", ...otherProps }) => {
-  const Pattern = sizes10[size];
-  return /* @__PURE__ */ jsxRuntime.jsx(Pattern, { ...otherProps });
-};
-var sm3 = ({
-  className,
-  svgClassName,
-  childrenClassName,
-  children = /* @__PURE__ */ jsxRuntime.jsx(icons.UploadCloud02, { className: "size-6" }),
-  ...otherProps
-}) => {
-  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-31.5 w-38", className), children: [
-    /* @__PURE__ */ jsxRuntime.jsxs("svg", { viewBox: "0 0 152 126", fill: "none", className: cx("size-full stroke-inherit text-inherit", svgClassName), children: [
-      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "76", cy: "60", r: "52", className: "fill-utility-neutral-100" }),
-      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "21", cy: "27", r: "5", className: "fill-utility-neutral-100" }),
-      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "18", cy: "111", r: "7", className: "fill-utility-neutral-100" }),
-      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "145", cy: "43", r: "7", className: "fill-utility-neutral-100" }),
-      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "134", cy: "16", r: "4", className: "fill-utility-neutral-100" }),
-      /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#box-shadow-sm)", children: [
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M76.0006 92.1898L118 73.5312V20.375L76.3298 2L34 20.375V73.5312L76.0006 92.1898Z", className: "fill-utility-neutral-50" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M118.5 73.8564L118.203 73.9883L76.2031 92.6465L76.001 92.7373L75.7979 92.6465L33.7969 73.9883L33.5 73.8564V20.0469L33.8008 19.916L76.1309 1.54102L76.3311 1.4541L76.5312 1.54297L118.202 19.918L118.5 20.0488V73.8564Z",
-            className: "stroke-border-secondary_alt"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M76 38.0629V92.2344L34 73.5312V20.375L76 38.0629Z", className: "fill-utility-neutral-200" }),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M76.0008 38.0938V92.2344L118 73.5312V20.375L76.0008 38.0938Z", fill: "url(#box-gradient-sm)" }),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M76 38.0938L118 20.375L76.3298 2L34 20.375L76 38.0938Z", className: "fill-utility-neutral-50" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M50.0781 13.3943L91.6722 31.4986L92.0523 44.7698L103.759 39.9395L103.405 26.5846L60.4847 8.88196L50.0781 13.3943Z",
-            className: "fill-utility-neutral-200"
-          }
-        )
-      ] }),
-      /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
-        /* @__PURE__ */ jsxRuntime.jsxs(
-          "filter",
-          {
-            id: "box-shadow-sm",
-            x: "19.875",
-            y: "0.908508",
-            width: "112.25",
-            height: "118.626",
-            filterUnits: "userSpaceOnUse",
-            colorInterpolationFilters: "sRGB",
-            children: [
-              /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feMorphology", { radius: "0.984375", operator: "erode", in: "SourceAlpha", result: "box-shadow-sm-effect1" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "1.96875" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "0.984375" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "BackgroundImageFix", result: "box-shadow-sm-effect1" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feMorphology", { radius: "2.625", operator: "erode", in: "SourceAlpha", result: "box-shadow-sm-effect2" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "5.25" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "2.625" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "box-shadow-sm-effect1", result: "box-shadow-sm-effect2" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feMorphology", { radius: "2.625", operator: "erode", in: "SourceAlpha", result: "box-shadow-sm-effect3" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "13.125" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "7.875" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "box-shadow-sm-effect2", result: "box-shadow-sm-effect3" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in: "SourceGraphic", in2: "box-shadow-sm-effect3", result: "shape" })
-            ]
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsxs("linearGradient", { id: "box-gradient-sm", x1: "97", y1: "20.375", x2: "128.011", y2: "74.9366", gradientUnits: "userSpaceOnUse", children: [
-          /* @__PURE__ */ jsxRuntime.jsx("stop", { stopColor: "currentColor", className: "text-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "1", stopColor: "currentColor", className: "text-utility-neutral-200" })
-        ] })
-      ] })
-    ] }),
-    children && /* @__PURE__ */ jsxRuntime.jsx(
-      "span",
-      {
-        className: cx(
-          "absolute inset-x-13 bottom-2 z-10 flex size-12 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
-          childrenClassName
-        ),
-        children
-      }
-    )
-  ] });
-};
-var md3 = ({
-  className,
-  svgClassName,
-  childrenClassName,
-  children = /* @__PURE__ */ jsxRuntime.jsx(icons.UploadCloud02, { className: "size-7" }),
-  ...otherProps
-}) => {
-  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-37 w-43", className), children: [
-    /* @__PURE__ */ jsxRuntime.jsxs("svg", { viewBox: "0 0 172 148", fill: "none", className: cx("size-full stroke-inherit text-inherit", svgClassName), children: [
-      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "86", cy: "74", r: "64", className: "fill-utility-neutral-100" }),
-      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "20", cy: "30", r: "6", className: "fill-utility-neutral-100" }),
-      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "17", cy: "122", r: "8", className: "fill-utility-neutral-100" }),
-      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "160", cy: "46", r: "8", className: "fill-utility-neutral-100" }),
-      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "149", cy: "19", r: "5", className: "fill-utility-neutral-100" }),
-      /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#box-shadow-md)", children: [
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M86.0007 113.664L138 90.5625V24.75L86.4084 2L34 24.75V90.5625L86.0007 113.664Z", className: "fill-utility-neutral-50" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M138.5 90.8877L138.203 91.0195L86.2041 114.12L86.001 114.211L85.7979 114.12L33.7969 91.0195L33.5 90.8877V24.4219L33.8008 24.291L86.209 1.54102L86.4102 1.4541L86.6104 1.54297L138.202 24.293L138.5 24.4238V90.8877Z",
-            className: "stroke-border-secondary_alt"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M86 46.6493V113.719L34 90.5625V24.75L86 46.6493Z", className: "fill-utility-neutral-200" }),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M86.001 46.6875V113.719L138 90.5625V24.75L86.001 46.6875Z", fill: "url(#box-gradient-md)" }),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M86 46.6875L138 24.75L86.4084 2L34 24.75L86 46.6875Z", className: "fill-utility-neutral-50" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M53.9062 16.1072L105.404 38.5221L105.874 54.9531L120.368 48.9727L119.93 32.438L66.7906 10.5205L53.9062 16.1072Z",
-            className: "fill-utility-neutral-200"
-          }
-        )
-      ] }),
-      /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
-        /* @__PURE__ */ jsxRuntime.jsxs(
-          "filter",
-          {
-            id: "box-shadow-md",
-            x: "16.75",
-            y: "0.908508",
-            width: "138.5",
-            height: "146.349",
-            filterUnits: "userSpaceOnUse",
-            colorInterpolationFilters: "sRGB",
-            children: [
-              /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feMorphology", { radius: "1.21875", operator: "erode", in: "SourceAlpha", result: "box-shadow-md-effect1" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "2.4375" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.21875" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "BackgroundImageFix", result: "box-shadow-md-effect1" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feMorphology", { radius: "3.25", operator: "erode", in: "SourceAlpha", result: "box-shadow-md-effect2" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "6.5" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "3.25" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "box-shadow-md-effect1", result: "box-shadow-md-effect2" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feMorphology", { radius: "3.25", operator: "erode", in: "SourceAlpha", result: "box-shadow-md-effect3" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "16.25" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "9.75" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "box-shadow-md-effect2", result: "box-shadow-md-effect3" }),
-              /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in: "SourceGraphic", in2: "box-shadow-md-effect3", result: "shape" })
-            ]
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsxs("linearGradient", { id: "box-gradient-md", x1: "112", y1: "24.75", x2: "150.395", y2: "92.3024", gradientUnits: "userSpaceOnUse", children: [
-          /* @__PURE__ */ jsxRuntime.jsx("stop", { stopColor: "currentColor", className: "text-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "1", stopColor: "currentColor", className: "text-utility-neutral-200" })
-        ] })
-      ] })
-    ] }),
-    children && /* @__PURE__ */ jsxRuntime.jsx(
-      "span",
-      {
-        className: cx(
-          "absolute bottom-3 left-1/2 z-10 flex size-14 -translate-x-1/2 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
-          childrenClassName
-        ),
-        children
-      }
-    )
-  ] });
-};
-var lg2 = ({
-  className,
-  svgClassName,
-  childrenClassName,
-  children = /* @__PURE__ */ jsxRuntime.jsx(icons.UploadCloud02, { className: "size-7" }),
-  ...otherProps
-}) => {
-  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-45.25 w-55", className), children: [
-    /* @__PURE__ */ jsxRuntime.jsxs("svg", { viewBox: "0 0 220 181", fill: "none", className: cx("size-full stroke-inherit text-inherit", svgClassName), children: [
-      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "110", cy: "90", r: "80", className: "fill-utility-neutral-100" }),
-      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "26", cy: "30", r: "8", className: "fill-utility-neutral-100" }),
-      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "198", cy: "136", r: "6", className: "fill-utility-neutral-100" }),
-      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "25", cy: "148", r: "10", className: "fill-utility-neutral-100" }),
-      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "210", cy: "56", r: "10", className: "fill-utility-neutral-100" }),
-      /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "191", cy: "21", r: "7", className: "fill-utility-neutral-100" }),
-      /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#box-shadow-lg)", children: [
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M110.001 139.432L174 111V30L110.503 2L46 30V111L110.001 139.432Z", className: "fill-utility-neutral-50" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M174.5 111.325L174.203 111.457L110.204 139.889L110.001 139.979L109.798 139.889L45.7969 111.457L45.5 111.325V29.6719L45.8008 29.541L110.304 1.54102L110.504 1.4541L110.704 1.54297L174.202 29.543L174.5 29.6738V111.325Z",
-            className: "stroke-border-secondary_alt"
-          }
-        ),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M110 56.9531V139.5L46 111V30.0001L110 56.9531Z", className: "fill-utility-neutral-200" }),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M110.001 57V139.5L174 111V30L110.001 57Z", fill: "url(#box-gradient-lg)" }),
-        /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M110 57L174 30L110.503 2L46 30L110 57Z", className: "fill-utility-neutral-50" }),
-        /* @__PURE__ */ jsxRuntime.jsx(
-          "path",
-          {
-            d: "M70.5 19.3627L133.882 46.9503L134.461 67.173L152.299 59.8125L151.759 39.4622L86.3577 12.4868L70.5 19.3627Z",
-            className: "fill-utility-neutral-200"
-          }
-        )
-      ] }),
-      /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
-        /* @__PURE__ */ jsxRuntime.jsxs("filter", { id: "box-shadow-lg", x: "25", y: "0.908508", width: "170", height: "179.618", filterUnits: "userSpaceOnUse", colorInterpolationFilters: "sRGB", children: [
-          /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-          /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
-          /* @__PURE__ */ jsxRuntime.jsx("feMorphology", { radius: "1.5", operator: "erode", in: "SourceAlpha", result: "box-shadow-lg-effect1" }),
-          /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
-          /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
-          /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0" }),
-          /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "BackgroundImageFix", result: "box-shadow-lg-effect1" }),
-          /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
-          /* @__PURE__ */ jsxRuntime.jsx("feMorphology", { radius: "4", operator: "erode", in: "SourceAlpha", result: "box-shadow-lg-effect2" }),
-          /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
-          /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
-          /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0" }),
-          /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "box-shadow-lg-effect1", result: "box-shadow-lg-effect2" }),
-          /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { in: "SourceAlpha", type: "matrix", values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0", result: "hardAlpha" }),
-          /* @__PURE__ */ jsxRuntime.jsx("feMorphology", { radius: "4", operator: "erode", in: "SourceAlpha", result: "box-shadow-lg-effect3" }),
-          /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
-          /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
-          /* @__PURE__ */ jsxRuntime.jsx("feColorMatrix", { type: "matrix", values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0" }),
-          /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "box-shadow-lg-effect2", result: "box-shadow-lg-effect3" }),
-          /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in: "SourceGraphic", in2: "box-shadow-lg-effect3", result: "shape" })
-        ] }),
-        /* @__PURE__ */ jsxRuntime.jsxs("linearGradient", { id: "box-gradient-lg", x1: "142", y1: "30", x2: "189.255", y2: "113.141", gradientUnits: "userSpaceOnUse", children: [
-          /* @__PURE__ */ jsxRuntime.jsx("stop", { stopColor: "currentColor", className: "text-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("stop", { offset: "1", stopColor: "currentColor", className: "text-utility-neutral-200" })
-        ] })
-      ] })
-    ] }),
-    children && /* @__PURE__ */ jsxRuntime.jsx(
-      "span",
-      {
-        className: cx(
-          "absolute bottom-5 left-1/2 z-10 flex size-14 -translate-x-1/2 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
-          childrenClassName
-        ),
-        children
-      }
-    )
-  ] });
-};
-var sizes10 = {
-  sm: sm3,
-  md: md3,
-  lg: lg2
-};
-var CloudIllustration = ({
-  size = "lg",
-  ...otherProps
-}) => {
-  const Pattern = sizes11[size];
-  return /* @__PURE__ */ jsxRuntime.jsx(Pattern, { ...otherProps });
-};
-var sm4 = ({
-  className,
-  svgClassName,
-  childrenClassName,
-  children = /* @__PURE__ */ jsxRuntime.jsx(icons.SearchLg, { className: "size-6" }),
-  ...otherProps
-}) => {
-  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-30 w-38", className), children: [
-    /* @__PURE__ */ jsxRuntime.jsxs(
-      "svg",
-      {
-        viewBox: "0 0 152 120",
-        fill: "none",
-        className: cx("size-full stroke-inherit text-inherit", svgClassName),
-        children: [
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "76", cy: "52", r: "52", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "21", cy: "19", r: "5", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "18", cy: "109", r: "7", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "145", cy: "35", r: "7", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "134", cy: "8", r: "4", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#filter-01-sm)", children: [
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M78.6 16C67.8273 16 58.2978 21.3233 52.4987 29.4829C50.605 29.0363 48.6301 28.8 46.6 28.8C32.4615 28.8 21 40.2615 21 54.4C21 68.5385 32.4615 80 46.6 80L110.6 80C122.971 80 133 69.9712 133 57.6C133 45.2288 122.971 35.2 110.6 35.2C109.721 35.2 108.854 35.2506 108.002 35.349C103.098 23.9677 91.7797 16 78.6 16Z",
-                className: "fill-bg-secondary"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M78.6 15.5C67.7787 15.5 58.1927 20.7893 52.2864 28.9214C50.4555 28.5145 48.5525 28.3 46.6 28.3C32.1854 28.3 20.5 39.9854 20.5 54.4C20.5 68.8146 32.1854 80.5 46.6 80.5L110.6 80.5C123.247 80.5 133.5 70.2473 133.5 57.6C133.5 44.9527 123.247 34.7 110.6 34.7C109.828 34.7 109.065 34.7382 108.313 34.8128C103.256 23.4354 91.8553 15.5 78.6 15.5Z",
-                className: "stroke-border-secondary_alt"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "ellipse",
-              {
-                cx: "46.6",
-                cy: "54.3998",
-                rx: "25.6",
-                ry: "25.6",
-                fill: "url(#cloud-gradient-01-sm)"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "78.6", cy: "48", r: "32", fill: "url(#cloud-gradient-02-sm)" }),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "ellipse",
-              {
-                cx: "110.6",
-                cy: "57.6002",
-                rx: "22.4",
-                ry: "22.4",
-                fill: "url(#cloud-gradient-03-sm)"
-              }
-            )
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "filter",
-              {
-                id: "filter-01-sm",
-                x: "0",
-                y: "15",
-                width: "154",
-                height: "106",
-                filterUnits: "userSpaceOnUse",
-                colorInterpolationFilters: "sRGB",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "1.5",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect-01-sm"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "BackgroundImageFix",
-                      result: "effect-01-sm"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect-02-sm"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "effect-02-sm", result: "effect-02-sm" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect-03-sm"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "effect-02-sm", result: "effect-03-sm" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in: "SourceGraphic",
-                      in2: "effect-03-sm",
-                      result: "shape"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "cloud-gradient-01-sm",
-                x1: "26.9429",
-                y1: "37.4855",
-                x2: "72.2",
-                y2: "79.9998",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-200"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "0.350715",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "cloud-gradient-02-sm",
-                x1: "54.0286",
-                y1: "26.8571",
-                x2: "110.6",
-                y2: "80",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-200"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "0.350715",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "cloud-gradient-03-sm",
-                x1: "93.4",
-                y1: "42.8002",
-                x2: "133",
-                y2: "80.0002",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-200"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "0.350715",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            )
-          ] })
-        ]
-      }
-    ),
-    children && /* @__PURE__ */ jsxRuntime.jsx(
-      "span",
-      {
-        className: cx(
-          "absolute inset-x-13 bottom-2 z-10 flex size-12 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
-          childrenClassName
-        ),
-        children
-      }
-    )
-  ] });
-};
-var md4 = ({
-  className,
-  svgClassName,
-  childrenClassName,
-  children = /* @__PURE__ */ jsxRuntime.jsx(icons.SearchLg, { className: "size-7" }),
-  ...otherProps
-}) => {
-  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-32 w-43", className), children: [
-    /* @__PURE__ */ jsxRuntime.jsxs(
-      "svg",
-      {
-        viewBox: "0 0 182 137",
-        fill: "none",
-        className: cx("size-full stroke-inherit text-inherit", svgClassName),
-        children: [
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "91", cy: "64", r: "64", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "25", cy: "20", r: "6", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "22", cy: "112", r: "8", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "165", cy: "36", r: "8", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "154", cy: "9", r: "5", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#filter-01-md)", children: [
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M93 16C79.534 16 67.6222 22.6541 60.3733 32.8536C58.0062 32.2954 55.5376 32 53 32C35.3269 32 21 46.3269 21 64C21 81.6731 35.3269 96 53 96H133C148.464 96 161 83.464 161 68C161 52.536 148.464 40 133 40C131.902 40 130.818 40.0633 129.752 40.1863C123.623 25.9596 109.475 16 93 16Z",
-                className: "fill-bg-secondary"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M93 15.5C79.4856 15.5 67.5173 22.1198 60.161 32.2916C57.8566 31.7734 55.4599 31.5 53 31.5C35.0507 31.5 20.5 46.0507 20.5 64C20.5 81.9493 35.0507 96.5 53 96.5H133C148.74 96.5 161.5 83.7401 161.5 68C161.5 52.2599 148.74 39.5 133 39.5C132.009 39.5 131.029 39.5506 130.064 39.6495C123.78 25.427 109.55 15.5 93 15.5Z",
-                stroke: "black",
-                strokeOpacity: "0.08"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "53", cy: "64", r: "32", fill: "url(#cloud-gradient-01-md)" }),
-            /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "93", cy: "56", r: "40", fill: "url(#cloud-gradient-02-md)" }),
-            /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "133", cy: "68", r: "28", fill: "url(#cloud-gradient-03-md)" })
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "filter",
-              {
-                id: "filter-01-md",
-                x: "0",
-                y: "15",
-                width: "182",
-                height: "122",
-                filterUnits: "userSpaceOnUse",
-                colorInterpolationFilters: "sRGB",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "1.5",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect-01-md"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "BackgroundImageFix",
-                      result: "effect-01-md"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect-02-md"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "effect-01-md", result: "effect-02-md" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect-03-md"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "effect-02-md", result: "effect-03-md" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in: "SourceGraphic",
-                      in2: "effect-03-md",
-                      result: "shape"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "cloud-gradient-01-md",
-                x1: "28.4286",
-                y1: "42.8571",
-                x2: "85",
-                y2: "96",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-200"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "0.350715",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "cloud-gradient-02-md",
-                x1: "62.2857",
-                y1: "29.5714",
-                x2: "133",
-                y2: "95.9999",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-200"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "0.350715",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "cloud-gradient-03-md",
-                x1: "111.5",
-                y1: "49.5",
-                x2: "161",
-                y2: "96",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-200"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "0.350715",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            )
-          ] })
-        ]
-      }
-    ),
-    children && /* @__PURE__ */ jsxRuntime.jsx(
-      "span",
-      {
-        className: cx(
-          "absolute bottom-3 left-1/2 z-10 flex size-14 -translate-x-1/2 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
-          childrenClassName
-        ),
-        children
-      }
-    )
-  ] });
-};
-var lg3 = ({
-  className,
-  svgClassName,
-  childrenClassName,
-  children = /* @__PURE__ */ jsxRuntime.jsx(icons.SearchLg, { className: "size-7" }),
-  ...otherProps
-}) => {
-  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-40 w-55", className), children: [
-    /* @__PURE__ */ jsxRuntime.jsxs(
-      "svg",
-      {
-        viewBox: "0 0 220 160",
-        fill: "none",
-        className: cx("size-full stroke-inherit text-inherit", svgClassName),
-        children: [
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "110", cy: "80", r: "80", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "26", cy: "20", r: "8", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "198", cy: "126", r: "6", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "25", cy: "138", r: "10", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "210", cy: "46", r: "10", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "191", cy: "11", r: "7", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#filter-01-lg)", children: [
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "mask",
-              {
-                id: "path-01-lg",
-                maskUnits: "userSpaceOnUse",
-                x: "23",
-                y: "15",
-                width: "176",
-                height: "102",
-                fill: "black",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx("rect", { fill: "white", x: "23", y: "15", width: "176", height: "102" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "path",
-                    {
-                      fillRule: "evenodd",
-                      clipRule: "evenodd",
-                      d: "M113.486 16C96.7495 16 81.9448 24.2701 72.9354 36.9466C69.9934 36.2528 66.9253 35.8857 63.7714 35.8857C41.8063 35.8857 24 53.692 24 75.6571C24 97.6223 41.8063 115.429 63.7714 115.429H163.2C182.42 115.429 198 99.8481 198 80.6286C198 61.4091 182.42 45.8286 163.2 45.8286C161.835 45.8286 160.488 45.9072 159.164 46.0601C151.546 28.3784 133.961 16 113.486 16Z"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                fillRule: "evenodd",
-                clipRule: "evenodd",
-                d: "M113.486 16C96.7495 16 81.9448 24.2701 72.9354 36.9466C69.9934 36.2528 66.9253 35.8857 63.7714 35.8857C41.8063 35.8857 24 53.692 24 75.6571C24 97.6223 41.8063 115.429 63.7714 115.429H163.2C182.42 115.429 198 99.8481 198 80.6286C198 61.4091 182.42 45.8286 163.2 45.8286C161.835 45.8286 160.488 45.9072 159.164 46.0601C151.546 28.3784 133.961 16 113.486 16Z",
-                className: "fill-bg-secondary"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M72.9354 36.9466L72.7059 37.9199L73.3607 38.0744L73.7505 37.5259L72.9354 36.9466ZM63.7714 115.429V116.429V115.429ZM159.164 46.0601L158.245 46.4558L158.54 47.1389L159.279 47.0535L159.164 46.0601ZM73.7505 37.5259C82.5804 25.102 97.0869 17 113.486 17V15C96.412 15 81.3092 23.4382 72.1203 36.3673L73.7505 37.5259ZM63.7714 36.8857C66.8474 36.8857 69.8386 37.2437 72.7059 37.9199L73.1649 35.9733C70.1483 35.2619 67.0031 34.8857 63.7714 34.8857V36.8857ZM25 75.6571C25 54.2443 42.3586 36.8857 63.7714 36.8857V34.8857C41.254 34.8857 23 53.1397 23 75.6571H25ZM63.7714 114.429C42.3586 114.429 25 97.07 25 75.6571H23C23 98.1746 41.254 116.429 63.7714 116.429V114.429ZM163.2 114.429H63.7714V116.429H163.2V114.429ZM197 80.6286C197 99.2958 181.867 114.429 163.2 114.429V116.429C182.972 116.429 199 100.4 199 80.6286H197ZM163.2 46.8286C181.867 46.8286 197 61.9613 197 80.6286H199C199 60.8568 182.972 44.8286 163.2 44.8286V46.8286ZM159.279 47.0535C160.565 46.905 161.873 46.8286 163.2 46.8286V44.8286C161.796 44.8286 160.411 44.9094 159.049 45.0667L159.279 47.0535ZM113.486 17C133.548 17 150.78 29.1277 158.245 46.4558L160.082 45.6644C152.312 27.6291 134.375 15 113.486 15V17Z",
-                className: "fill-border-secondary_alt",
-                mask: "url(#path-01-lg)"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "circle",
-              {
-                cx: "63.7714",
-                cy: "75.6572",
-                r: "39.7714",
-                fill: "url(#cloud-gradient-01-lg)"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "circle",
-              {
-                cx: "113.486",
-                cy: "65.7143",
-                r: "49.7143",
-                fill: "url(#cloud-gradient-02-lg)"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "circle",
-              {
-                cx: "163.2",
-                cy: "80.6286",
-                r: "34.8",
-                fill: "url(#cloud-gradient-03-lg)"
-              }
-            )
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "filter",
-              {
-                id: "filter-01-lg",
-                x: "3",
-                y: "15",
-                width: "216",
-                height: "141.429",
-                filterUnits: "userSpaceOnUse",
-                colorInterpolationFilters: "sRGB",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "1.5",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect-01-lg"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "BackgroundImageFix",
-                      result: "effect-01-lg"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect-02-lg"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "effect-01-lg", result: "effect-02-lg" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect-03-lg"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feBlend", { mode: "normal", in2: "effect-02-lg", result: "effect-03-lg" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in: "SourceGraphic",
-                      in2: "effect-03-lg",
-                      result: "shape"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "cloud-gradient-01-lg",
-                x1: "33.2326",
-                y1: "49.3796",
-                x2: "103.543",
-                y2: "115.429",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-200"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "0.350715",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "cloud-gradient-02-lg",
-                x1: "75.3122",
-                y1: "32.8673",
-                x2: "163.2",
-                y2: "115.428",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-200"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "0.350715",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "cloud-gradient-03-lg",
-                x1: "136.479",
-                y1: "57.6357",
-                x2: "198",
-                y2: "115.429",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-200"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "0.350715",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            )
-          ] })
-        ]
-      }
-    ),
-    children && /* @__PURE__ */ jsxRuntime.jsx(
-      "span",
-      {
-        className: cx(
-          "absolute bottom-5 left-1/2 z-10 flex size-14 -translate-x-1/2 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
-          childrenClassName
-        ),
-        children
-      }
-    )
-  ] });
-};
-var sizes11 = {
-  sm: sm4,
-  md: md4,
-  lg: lg3
-};
-var DocumentsIllustration = ({
-  size = "lg",
-  ...otherProps
-}) => {
-  const Pattern = sizes12[size];
-  return /* @__PURE__ */ jsxRuntime.jsx(Pattern, { ...otherProps });
-};
-var sm5 = ({
-  className,
-  svgClassName,
-  childrenClassName,
-  children = /* @__PURE__ */ jsxRuntime.jsx(icons.UploadCloud02, { className: "size-6" }),
-  ...otherProps
-}) => {
-  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-30 w-40.25", className), children: [
-    /* @__PURE__ */ jsxRuntime.jsxs(
-      "svg",
-      {
-        viewBox: "0 0 161 120",
-        fill: "none",
-        className: cx("size-full stroke-inherit text-inherit", svgClassName),
-        children: [
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "27", cy: "11", r: "5", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "24", cy: "109", r: "7", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "151", cy: "35", r: "7", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "140", cy: "8", r: "4", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "82", cy: "52", r: "52", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#documents-shadow-01-sm)", children: [
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M47.7267 79.1102L80.9652 63.6108C82.634 62.8326 83.356 60.8489 82.5778 59.1801L62.9485 17.0849L49.6564 12.2469L22.4612 24.9282C20.7924 25.7064 20.0704 27.6901 20.8486 29.359L43.296 77.4975C44.0741 79.1663 46.0578 79.8883 47.7267 79.1102Z",
-                fill: "url(#documents-gradient-01-sm)"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M82.8045 59.0745C83.6409 60.8685 82.8648 63.0009 81.071 63.8374L47.8323 79.3368C46.0384 80.1733 43.906 79.3971 43.0694 77.6033L20.622 29.4646L20.5484 29.2952C19.8352 27.5384 20.6177 25.5121 22.3555 24.7017L49.6448 11.9765L63.1313 16.8852L82.8045 59.0745Z",
-                className: "stroke-border-secondary_alt",
-                strokeWidth: "0.5"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M49.6569 12.2471L62.949 17.085L53.884 21.3121L49.6569 12.2471Z",
-                className: "fill-utility-neutral-200"
-              }
-            )
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#documents-shadow-02-sm)", children: [
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M63.6162 67.7831H100.291C102.132 67.7831 103.625 66.2904 103.625 64.4491V18.0022L93.6227 8H63.6162C61.7748 8 60.2821 9.49271 60.2821 11.3341V64.4491C60.2821 66.2904 61.7748 67.7831 63.6162 67.7831Z",
-                fill: "url(#documents-gradient-02-sm)"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M103.875 64.4492C103.875 66.4285 102.27 68.0332 100.291 68.0332H63.6161C61.6368 68.0332 60.0322 66.4285 60.0321 64.4492V11.334L60.037 11.1494C60.1331 9.25583 61.6986 7.75004 63.6161 7.75H93.7264L103.875 17.8984V64.4492Z",
-                className: "stroke-border-secondary_alt",
-                strokeWidth: "0.5"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M93.6226 8L103.625 18.0022H93.6226V8Z",
-                className: "fill-utility-neutral-200"
-              }
-            )
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#documents-shadow-03-sm)", children: [
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M82.4745 63.5909L115.713 79.0903C117.382 79.8685 119.366 79.1465 120.144 77.4777L139.773 35.3825L134.935 22.0903L107.74 9.40903C106.071 8.63085 104.087 9.35286 103.309 11.0217L80.8619 59.1602C80.0837 60.8291 80.8057 62.8128 82.4745 63.5909Z",
-                fill: "url(#documents-gradient-03-sm)"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M120.37 77.5835C119.534 79.3773 117.401 80.1535 115.607 79.317L82.3688 63.8176C80.5749 62.981 79.7988 60.8486 80.6352 59.0547L103.083 10.916L103.165 10.7507C104.053 9.0752 106.108 8.37211 107.846 9.18243L135.135 21.9076L140.044 35.3941L120.37 77.5835Z",
-                className: "stroke-border-secondary_alt",
-                strokeWidth: "0.5"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M134.936 22.0903L139.774 35.3825L130.708 31.1554L134.936 22.0903Z",
-                className: "fill-utility-neutral-200"
-              }
-            )
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "filter",
-              {
-                id: "documents-shadow-01-sm",
-                x: "-0.560448",
-                y: "8.0199",
-                width: "104.547",
-                height: "112.499",
-                filterUnits: "userSpaceOnUse",
-                colorInterpolationFilters: "sRGB",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "1.5",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect1_dropShadow_1182_1949"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "BackgroundImageFix",
-                      result: "effect1_dropShadow_1182_1949"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect2_dropShadow_1182_1949"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "effect1_dropShadow_1182_1949",
-                      result: "effect2_dropShadow_1182_1949"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect3_dropShadow_1182_1949"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "effect2_dropShadow_1182_1949",
-                      result: "effect3_dropShadow_1182_1949"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in: "SourceGraphic",
-                      in2: "effect3_dropShadow_1182_1949",
-                      result: "shape"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "filter",
-              {
-                id: "documents-shadow-02-sm",
-                x: "39.7821",
-                y: "7.5",
-                width: "84.3428",
-                height: "100.783",
-                filterUnits: "userSpaceOnUse",
-                colorInterpolationFilters: "sRGB",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "1.5",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect1_dropShadow_1182_1949"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "BackgroundImageFix",
-                      result: "effect1_dropShadow_1182_1949"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect2_dropShadow_1182_1949"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "effect1_dropShadow_1182_1949",
-                      result: "effect2_dropShadow_1182_1949"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect3_dropShadow_1182_1949"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "effect2_dropShadow_1182_1949",
-                      result: "effect3_dropShadow_1182_1949"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in: "SourceGraphic",
-                      in2: "effect3_dropShadow_1182_1949",
-                      result: "shape"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "filter",
-              {
-                id: "documents-shadow-03-sm",
-                x: "59.4529",
-                y: "8",
-                width: "104.547",
-                height: "112.499",
-                filterUnits: "userSpaceOnUse",
-                colorInterpolationFilters: "sRGB",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "1.5",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect1_dropShadow_1182_1949"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "BackgroundImageFix",
-                      result: "effect1_dropShadow_1182_1949"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect2_dropShadow_1182_1949"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "effect1_dropShadow_1182_1949",
-                      result: "effect2_dropShadow_1182_1949"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect3_dropShadow_1182_1949"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "effect2_dropShadow_1182_1949",
-                      result: "effect3_dropShadow_1182_1949"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in: "SourceGraphic",
-                      in2: "effect3_dropShadow_1182_1949",
-                      result: "shape"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "documents-gradient-01-sm",
-                x1: "45.7739",
-                y1: "79.2399",
-                x2: "19.2854",
-                y2: "31.4527",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-100"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "1",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "documents-gradient-02-sm",
-                x1: "61.7915",
-                y1: "67.0755",
-                x2: "57.9806",
-                y2: "12.571",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-100"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "1",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "documents-gradient-03-sm",
-                x1: "81.1199",
-                y1: "62.1785",
-                x2: "100.701",
-                y2: "11.17",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-100"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "1",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            )
-          ] })
-        ]
-      }
-    ),
-    children && /* @__PURE__ */ jsxRuntime.jsx(
-      "span",
-      {
-        className: cx(
-          "absolute inset-x-13 bottom-2 z-10 flex size-12 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
-          childrenClassName
-        ),
-        children
-      }
-    )
-  ] });
-};
-var md5 = ({
-  className,
-  svgClassName,
-  childrenClassName,
-  children = /* @__PURE__ */ jsxRuntime.jsx(icons.UploadCloud02, { className: "size-7" }),
-  ...otherProps
-}) => {
-  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-34.25 w-46.25", className), children: [
-    /* @__PURE__ */ jsxRuntime.jsxs(
-      "svg",
-      {
-        viewBox: "0 0 185 137",
-        fill: "none",
-        className: cx("size-full stroke-inherit text-inherit", svgClassName),
-        children: [
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "95", cy: "64", r: "64", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "29", cy: "12", r: "6", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "26", cy: "112", r: "8", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "173", cy: "96", r: "8", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "158", cy: "9", r: "5", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#documents-shadow-01-md)", children: [
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M53.9372 95.3137L93.8147 76.7185C95.8169 75.7848 96.6831 73.4049 95.7495 71.4028L72.1994 20.8995L56.2523 15.0953L23.6252 30.3095C21.6231 31.2431 20.7569 33.6231 21.6905 35.6252L48.6215 93.3789C49.5551 95.3811 51.935 96.2473 53.9372 95.3137Z",
-                fill: "url(#documents-gradient-01-md)"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M95.9762 71.2975C96.9679 73.4247 96.0477 75.9536 93.9206 76.9455L54.043 95.5407C51.9159 96.5326 49.3872 95.612 48.3951 93.485L21.4639 35.7309C20.4719 33.6036 21.3923 31.0749 23.5196 30.0829L56.2405 14.8249L72.3823 20.7001L95.9762 71.2975Z",
-                className: "stroke-border-secondary_alt",
-                strokeWidth: "0.5"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M56.2523 15.0952L72.1994 20.8995L61.3237 25.9709L56.2523 15.0952Z",
-                className: "fill-utility-neutral-200"
-              }
-            )
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#documents-shadow-02-md)", children: [
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M73 81.7241H117C119.209 81.7241 121 79.9333 121 77.7241V22L109 10H73C70.7909 10 69 11.7909 69 14V77.7241C69 79.9333 70.7909 81.7241 73 81.7241Z",
-                fill: "url(#documents-gradient-02-md)"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M121.25 77.7246C121.25 80.0716 119.347 81.9746 117 81.9746H73C70.6529 81.9746 68.7503 80.0716 68.75 77.7246V14C68.75 11.6528 70.6528 9.75 73 9.75H109.104L121.25 21.8965V77.7246Z",
-                className: "stroke-border-secondary_alt",
-                strokeWidth: "0.5"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M109 10L121 22H109V10Z",
-                className: "fill-utility-neutral-200"
-              }
-            )
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#documents-shadow-03-md)", children: [
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M95.6253 76.6946L135.503 95.2898C137.505 96.2234 139.885 95.3572 140.819 93.3551L164.369 42.8518L158.564 26.9047L125.937 11.6905C123.935 10.7569 121.555 11.6231 120.622 13.6252L93.6906 71.3789C92.7569 73.3811 93.6232 75.761 95.6253 76.6946Z",
-                fill: "url(#documents-gradient-03-md)"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M141.045 93.4611C140.053 95.5881 137.524 96.5087 135.397 95.5168L95.5195 76.9216C93.3923 75.9297 92.4721 73.4009 93.4638 71.2737L120.395 13.5196C121.387 11.3923 123.916 10.4719 126.043 11.4639L158.764 26.7219L164.639 42.8637L141.045 93.4611Z",
-                className: "stroke-border-secondary_alt",
-                strokeWidth: "0.5"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M158.564 26.9048L164.369 42.8519L153.493 37.7805L158.564 26.9048Z",
-                className: "fill-utility-neutral-200"
-              }
-            )
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "filter",
-              {
-                id: "documents-shadow-01-md",
-                x: "0",
-                y: "10.0238",
-                width: "117.44",
-                height: "126.98",
-                filterUnits: "userSpaceOnUse",
-                colorInterpolationFilters: "sRGB",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "1.5",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect1_dropShadow_1182_2009"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "BackgroundImageFix",
-                      result: "effect1_dropShadow_1182_2009"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect2_dropShadow_1182_2009"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "effect1_dropShadow_1182_2009",
-                      result: "effect2_dropShadow_1182_2009"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect3_dropShadow_1182_2009"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "effect2_dropShadow_1182_2009",
-                      result: "effect3_dropShadow_1182_2009"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in: "SourceGraphic",
-                      in2: "effect3_dropShadow_1182_2009",
-                      result: "shape"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "filter",
-              {
-                id: "documents-shadow-02-md",
-                x: "48.5",
-                y: "9.5",
-                width: "93",
-                height: "112.724",
-                filterUnits: "userSpaceOnUse",
-                colorInterpolationFilters: "sRGB",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "1.5",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect1_dropShadow_1182_2009"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "BackgroundImageFix",
-                      result: "effect1_dropShadow_1182_2009"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect2_dropShadow_1182_2009"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "effect1_dropShadow_1182_2009",
-                      result: "effect2_dropShadow_1182_2009"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect3_dropShadow_1182_2009"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "effect2_dropShadow_1182_2009",
-                      result: "effect3_dropShadow_1182_2009"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in: "SourceGraphic",
-                      in2: "effect3_dropShadow_1182_2009",
-                      result: "shape"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "filter",
-              {
-                id: "documents-shadow-03-md",
-                x: "72.0001",
-                y: "10",
-                width: "117.44",
-                height: "126.98",
-                filterUnits: "userSpaceOnUse",
-                colorInterpolationFilters: "sRGB",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "1.5",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect1_dropShadow_1182_2009"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "BackgroundImageFix",
-                      result: "effect1_dropShadow_1182_2009"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect2_dropShadow_1182_2009"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "effect1_dropShadow_1182_2009",
-                      result: "effect2_dropShadow_1182_2009"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect3_dropShadow_1182_2009"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "effect2_dropShadow_1182_2009",
-                      result: "effect3_dropShadow_1182_2009"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in: "SourceGraphic",
-                      in2: "effect3_dropShadow_1182_2009",
-                      result: "shape"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "documents-gradient-01-md",
-                x1: "51.5944",
-                y1: "95.4694",
-                x2: "19.8151",
-                y2: "38.1371",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-100"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "1",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "documents-gradient-02-md",
-                x1: "70.8109",
-                y1: "80.8751",
-                x2: "66.2388",
-                y2: "15.484",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-100"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "1",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "documents-gradient-03-md",
-                x1: "94.0001",
-                y1: "75",
-                x2: "117.492",
-                y2: "13.8032",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-100"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "1",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            )
-          ] })
-        ]
-      }
-    ),
-    children && /* @__PURE__ */ jsxRuntime.jsx(
-      "span",
-      {
-        className: cx(
-          "absolute bottom-3 left-1/2 z-10 flex size-14 -translate-x-1/2 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
-          childrenClassName
-        ),
-        children
-      }
-    )
-  ] });
-};
-var lg4 = ({
-  className,
-  svgClassName,
-  childrenClassName,
-  children = /* @__PURE__ */ jsxRuntime.jsx(icons.UploadCloud02, { className: "size-7" }),
-  ...otherProps
-}) => {
-  return /* @__PURE__ */ jsxRuntime.jsxs("div", { ...otherProps, className: cx("relative h-41.5 w-57.5", className), children: [
-    /* @__PURE__ */ jsxRuntime.jsxs(
-      "svg",
-      {
-        viewBox: "0 0 230 166",
-        fill: "none",
-        className: cx("size-full stroke-inherit text-inherit", svgClassName),
-        children: [
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "118", cy: "80", r: "80", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "34", cy: "20", r: "8", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "206", cy: "126", r: "6", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "33", cy: "138", r: "10", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "218", cy: "38", r: "10", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "199", cy: "11", r: "7", className: "fill-utility-neutral-100" }),
-          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#documents-shadow-01-lg)", children: [
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M64.0781 124.214L116.529 99.7552C119.163 98.5272 120.302 95.3969 119.074 92.7634L88.0986 26.3361L67.1232 18.7017L24.2085 38.7132C21.5751 39.9412 20.4357 43.0715 21.6637 45.7049L57.0863 121.669C58.3143 124.302 61.4446 125.442 64.0781 124.214Z",
-                fill: "url(#documents-gradient-01-lg)"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M119.301 92.6576C120.587 95.4162 119.394 98.6959 116.635 99.9823L64.1844 124.44C61.4258 125.727 58.1461 124.533 56.8597 121.775L21.4374 45.811C20.151 43.0524 21.3447 39.7727 24.1033 38.4864L67.1114 18.4314L67.2087 18.4668L88.1843 26.1006L88.2816 26.136L119.301 92.6576Z",
-                className: "stroke-border-secondary_alt",
-                strokeWidth: "0.5"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M67.123 18.7017L88.0984 26.3361L73.7935 33.0066L67.123 18.7017Z",
-                className: "fill-utility-neutral-200"
-              }
-            )
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#documents-shadow-02-lg)", children: [
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M89.1516 106.339H147.025C149.931 106.339 152.286 103.984 152.286 101.078V27.7837L136.503 12H89.1516C86.2459 12 83.8904 14.3555 83.8904 17.2612V101.078C83.8904 103.984 86.2459 106.339 89.1516 106.339Z",
-                fill: "url(#documents-gradient-02-lg)"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M152.537 101.078C152.537 104.122 150.069 106.59 147.025 106.59H89.1521C86.1083 106.59 83.6404 104.122 83.6404 101.078V17.2617C83.6404 14.2179 86.1083 11.75 89.1521 11.75H136.606L136.679 11.8232L152.464 27.6064L152.537 27.6797V101.078Z",
-                className: "stroke-border-secondary_alt",
-                strokeWidth: "0.5"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M136.503 12L152.286 27.7837H136.503V12Z",
-                className: "fill-utility-neutral-200"
-              }
-            )
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsxs("g", { filter: "url(#documents-shadow-03-lg)", children: [
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M118.911 99.724L171.362 124.182C173.996 125.41 177.126 124.271 178.354 121.638L209.329 55.2103L201.695 34.2349L158.78 14.2235C156.147 12.9955 153.017 14.1348 151.789 16.7683L116.366 92.7322C115.138 95.3657 116.277 98.496 118.911 99.724Z",
-                fill: "url(#documents-gradient-03-lg)"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M178.581 121.743C177.295 124.502 174.015 125.696 171.256 124.409L118.805 99.9512C116.047 98.6649 114.853 95.3851 116.139 92.6265L151.562 16.6631C152.848 13.9045 156.128 12.7108 158.886 13.9971L201.894 34.0521L201.93 34.1494L209.565 55.1245L209.6 55.2219L178.581 121.743Z",
-                className: "stroke-border-secondary_alt",
-                strokeWidth: "0.5"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsx(
-              "path",
-              {
-                d: "M201.695 34.2349L209.329 55.2102L195.024 48.5398L201.695 34.2349Z",
-                className: "fill-utility-neutral-200"
-              }
-            )
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "filter",
-              {
-                id: "documents-shadow-01-lg",
-                x: "-0.559753",
-                y: "12.0312",
-                width: "141.857",
-                height: "154.406",
-                filterUnits: "userSpaceOnUse",
-                colorInterpolationFilters: "sRGB",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "1.5",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect1_dropShadow_1182_2741"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "BackgroundImageFix",
-                      result: "effect1_dropShadow_1182_2741"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect2_dropShadow_1182_2741"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "effect1_dropShadow_1182_2741",
-                      result: "effect2_dropShadow_1182_2741"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect3_dropShadow_1182_2741"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "effect2_dropShadow_1182_2741",
-                      result: "effect3_dropShadow_1182_2741"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in: "SourceGraphic",
-                      in2: "effect3_dropShadow_1182_2741",
-                      result: "shape"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "filter",
-              {
-                id: "documents-shadow-02-lg",
-                x: "63.3904",
-                y: "11.5",
-                width: "109.396",
-                height: "135.339",
-                filterUnits: "userSpaceOnUse",
-                colorInterpolationFilters: "sRGB",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "1.5",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect1_dropShadow_1182_2741"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "BackgroundImageFix",
-                      result: "effect1_dropShadow_1182_2741"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect2_dropShadow_1182_2741"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "effect1_dropShadow_1182_2741",
-                      result: "effect2_dropShadow_1182_2741"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect3_dropShadow_1182_2741"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "effect2_dropShadow_1182_2741",
-                      result: "effect3_dropShadow_1182_2741"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in: "SourceGraphic",
-                      in2: "effect3_dropShadow_1182_2741",
-                      result: "shape"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "filter",
-              {
-                id: "documents-shadow-03-lg",
-                x: "94.1425",
-                y: "12",
-                width: "141.857",
-                height: "154.406",
-                filterUnits: "userSpaceOnUse",
-                colorInterpolationFilters: "sRGB",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx("feFlood", { floodOpacity: "0", result: "BackgroundImageFix" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "1.5",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect1_dropShadow_1182_2741"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "3" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "1.5" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.04 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "BackgroundImageFix",
-                      result: "effect1_dropShadow_1182_2741"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect2_dropShadow_1182_2741"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "8" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "4" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.03 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "effect1_dropShadow_1182_2741",
-                      result: "effect2_dropShadow_1182_2741"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      in: "SourceAlpha",
-                      type: "matrix",
-                      values: "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0",
-                      result: "hardAlpha"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feMorphology",
-                    {
-                      radius: "4",
-                      operator: "erode",
-                      in: "SourceAlpha",
-                      result: "effect3_dropShadow_1182_2741"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx("feOffset", { dy: "20" }),
-                  /* @__PURE__ */ jsxRuntime.jsx("feGaussianBlur", { stdDeviation: "12" }),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feColorMatrix",
-                    {
-                      type: "matrix",
-                      values: "0 0 0 0 0.0392157 0 0 0 0 0.0496732 0 0 0 0 0.0705882 0 0 0 0.08 0"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in2: "effect2_dropShadow_1182_2741",
-                      result: "effect3_dropShadow_1182_2741"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "feBlend",
-                    {
-                      mode: "normal",
-                      in: "SourceGraphic",
-                      in2: "effect3_dropShadow_1182_2741",
-                      result: "shape"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "documents-gradient-01-lg",
-                x1: "60.9966",
-                y1: "124.418",
-                x2: "19.197",
-                y2: "49.0089",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-100"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "1",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "documents-gradient-02-lg",
-                x1: "86.2723",
-                y1: "105.223",
-                x2: "80.2585",
-                y2: "19.2131",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-100"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "1",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            ),
-            /* @__PURE__ */ jsxRuntime.jsxs(
-              "linearGradient",
-              {
-                id: "documents-gradient-03-lg",
-                x1: "116.773",
-                y1: "97.4951",
-                x2: "147.672",
-                y2: "17.0024",
-                gradientUnits: "userSpaceOnUse",
-                children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-100"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntime.jsx(
-                    "stop",
-                    {
-                      offset: "1",
-                      stopColor: "currentColor",
-                      className: "text-utility-neutral-50"
-                    }
-                  )
-                ]
-              }
-            )
-          ] })
-        ]
-      }
-    ),
-    children && /* @__PURE__ */ jsxRuntime.jsx(
-      "span",
-      {
-        className: cx(
-          "absolute bottom-5 left-1/2 z-10 flex size-14 -translate-x-1/2 items-center justify-center rounded-full bg-alpha-black/20 text-fg-white backdrop-blur-xs",
-          childrenClassName
-        ),
-        children
-      }
-    )
-  ] });
-};
-var sizes12 = {
-  sm: sm5,
-  md: md5,
-  lg: lg4
-};
-var types = {
-  box: BoxIllustration,
-  cloud: CloudIllustration,
-  documents: DocumentsIllustration,
-  "credit-card": CreditCardIllustration
-};
-var Illustration = (props) => {
-  const { type } = props;
-  const Component = types[type];
-  return /* @__PURE__ */ jsxRuntime.jsx(Component, { ...props });
-};
 var NotFoundIllustration01 = () => {
   return /* @__PURE__ */ jsxRuntime.jsx("section", { className: "grid min-h-screen flex-1 bg-primary py-16 md:py-24", children: /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "mx-auto grid h-full max-w-container grid-cols-1 items-center gap-8 px-4 md:grid-cols-2 md:px-8", children: [
     /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "flex h-full flex-1 flex-col items-start gap-8 md:justify-center md:gap-12 md:pr-8", children: [
-      /* @__PURE__ */ jsxRuntime.jsx("div", { className: "md:hidden", children: /* @__PURE__ */ jsxRuntime.jsx(Illustration, { type: "cloud", size: "sm", children: /* @__PURE__ */ jsxRuntime.jsx(icons.SearchLg, {}) }) }),
+      /* @__PURE__ */ jsxRuntime.jsx("div", { className: "md:hidden", children: /* @__PURE__ */ jsxRuntime.jsx(Illustration, { name: "cloud", size: "sm", children: /* @__PURE__ */ jsxRuntime.jsx(icons.SearchLg, {}) }) }),
       /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "flex flex-col items-start gap-4 md:gap-6", children: [
         /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "flex flex-col gap-3", children: [
           /* @__PURE__ */ jsxRuntime.jsx("span", { className: "text-md font-semibold text-brand-secondary", children: "404 error" }),
@@ -19354,7 +19085,7 @@ var NotFoundIllustration01 = () => {
     /* @__PURE__ */ jsxRuntime.jsx("div", { className: "relative hidden h-full flex-1 items-center justify-center px-14 md:flex", children: /* @__PURE__ */ jsxRuntime.jsx(
       Illustration,
       {
-        type: "cloud",
+        name: "cloud",
         size: "lg",
         className: "h-64 w-100 shrink-0 xl:h-87.25 xl:w-120",
         childrenClassName: "size-22 xl:size-30.5",
@@ -19382,18 +19113,8 @@ var useBreakpoint = (size) => {
   return matches;
 };
 
-exports.AffirmIcon = AffirmIcon_default;
-exports.AfterpayIcon = AfterpayIcon_default;
-exports.AlipayIcon = AlipayIcon_default;
-exports.AmazonIcon = AmazonIcon_default;
-exports.AmexIcon = AmexIcon_default;
-exports.AngelList = AngelList_default;
-exports.AppGalleryButton = AppGalleryButton;
-exports.AppStoreButton = AppStoreButton;
-exports.Apple = apple_default;
-exports.ApplePayIcon = ApplePayIcon_default;
+exports.AppStoreBadge = AppStoreBadge;
 exports.AvatarLabelGroup = AvatarLabelGroup;
-exports.AydenIcon = AydenIcon_default;
 exports.Badge = Badge;
 exports.BadgeGroup = BadgeGroup;
 exports.BadgeIcon = BadgeIcon;
@@ -19402,14 +19123,7 @@ exports.BadgeWithDot = BadgeWithDot;
 exports.BadgeWithFlag = BadgeWithFlag;
 exports.BadgeWithIcon = BadgeWithIcon;
 exports.BadgeWithImage = BadgeWithImage;
-exports.BancontactIcon = BancontactIcon_default;
 exports.BannerCountdownBrand = BannerCountdownBrand;
-exports.BinancePayIcon = BinancePayIcon_default;
-exports.BitcoinCashIcon = BitcoinCashIcon_default;
-exports.BitcoinIcon = BitcoinIcon_default;
-exports.BitpayIcon = BitpayIcon_default;
-exports.BoltIcon = BoltIcon_default;
-exports.BraintreeIcon = BraintreeIcon_default;
 exports.Button = Button;
 exports.ButtonGroup = ButtonGroup;
 exports.ButtonGroupItem = ButtonGroupItem;
@@ -19420,161 +19134,79 @@ exports.CardFooter = CardFooter;
 exports.CardHeader = CardHeader;
 exports.CardTitle = CardTitle;
 exports.CareersSimple01Brand = CareersSimple01Brand;
-exports.CashAppPayIcon = CashAppPayIcon_default;
-exports.ChatGPTIcon = ChatgptIcon_default;
 exports.Checkbox = Checkbox;
 exports.CheckboxBase = CheckboxBase;
-exports.CitadeleIcon = CitadeleIcon_default;
-exports.ClaudeIcon = ClaudeIcon_default;
-exports.Clubhouse = clubhouse_default;
-exports.CoinbaseIcon = CoinbaseIcon_default;
+exports.CloseButton = CloseButton;
 exports.ComboBox = ComboBox;
 exports.ContactCenteredMap = ContactCenteredMap;
 exports.ContentLargeImage01 = ContentLargeImage01;
 exports.CreditCard = CreditCard;
-exports.CreditCardIllustration = CreditCardIllustration;
-exports.CursorIcon = CursorIcon_default;
 exports.Dialog = Dialog;
-exports.DinersClubIcon = DinersClubIcon_default;
-exports.Discord = discord_default;
-exports.DiscoverIcon = DiscoverIcon_default;
-exports.Dot = Dot;
-exports.Dribbble = dribbble_default;
 exports.Dropdown = Dropdown;
 exports.DropdownAccountBreadcrumb = DropdownAccountBreadcrumb;
 exports.DropdownMenuFeatureCard = DropdownMenuFeatureCard;
-exports.EloIcon = EloIcon_default;
-exports.EtheriumIcon = EtheriumIcon_default;
 exports.FAQAccordion01Brand = FAQAccordion01Brand;
-exports.Facebook = facebook_default;
 exports.FeaturedIcon = FeaturedIcon;
 exports.FeaturesAlternatingLayout01 = FeaturesAlternatingLayout01;
-exports.Figma = figma_default;
-exports.FigmaIcon = FigmaIcon_default;
 exports.FileTrigger = FileTrigger;
-exports.FolderIcon = FolderIcon;
 exports.FooterLarge01Brand = FooterLarge01Brand;
-exports.ForbrugsforeningenIcon = ForbrugsforeningenIcon_default;
 exports.FormField = FormField;
-exports.GalaxyStoreButton = GalaxyStoreButton;
-exports.GeminiIcon = GeminiIcon_default;
-exports.GiropayIcon = GiropayIcon_default;
-exports.GitHub = github_default;
-exports.GitHubIcon = GithubIcon_default;
-exports.Google = google_default;
-exports.GooglePayIcon = GooglePayIcon_default;
-exports.GooglePlayButton = GooglePlayButton;
-exports.GooglePlayWhiteButton = GooglePlayWhiteButton;
 exports.GradientScan = GradientScan;
 exports.GridCheck = GridCheck;
-exports.GrokIcon = GrokIcon_default;
 exports.HeaderCenteredBrand = HeaderCenteredBrand;
 exports.HintText = HintText;
 exports.HookForm = HookForm;
 exports.IPhoneMockup = IPhoneMockup;
-exports.IdealIcon = IdealIcon_default;
+exports.Icon = Icon;
+exports.Illustration = Illustration;
 exports.ImageCropper = ImageCropper;
 exports.Img = Img;
 exports.Input = Input;
 exports.InputGroup = InputGroup;
 exports.InputPrefix = InputPrefix;
-exports.Instagram = instagram_default;
-exports.InteracIcon = InteracIcon_default;
-exports.JCBIcon = JcbIcon_default;
-exports.KlarnaIcon = KlarnaIcon_default;
 exports.Label = Label;
-exports.Layers = layers_default;
-exports.LightcoinIcon = LightcoinIcon_default;
-exports.LinkedIn = linkedin_default;
 exports.LoginCardCombined = LoginCardCombined;
-exports.LovableIcon = LovableIcon_default;
-exports.MaestroIcon = MaestroIcon_default;
-exports.MastercardIcon = MastercardIcon_default;
 exports.MetricsCardGrayLight = MetricsCardGrayLight;
 exports.MultiSelect = MultiSelect;
 exports.NativeSelect = NativeSelect;
 exports.NewsletterIPhoneMockup01 = NewsletterIPhoneMockup01;
-exports.NextjsIcon = NextjsIcon_default;
 exports.NotFoundIllustration01 = NotFoundIllustration01;
-exports.PayPalIcon = PaypalIcon_default;
-exports.PayoneerIcon = PayoneerIcon_default;
-exports.PaysafeIcon = PaysafeIcon_default;
-exports.PerplexityIcon = PerplexityIcon_default;
-exports.Pinterest = pinterest_default;
 exports.PlayButtonIcon = PlayButtonIcon;
 exports.Popover = Popover;
 exports.PricingAbstractAngles = PricingAbstractAngles;
 exports.ProgressBarCircle = ProgressBarCircle;
 exports.ProgressBarHalfCircle = ProgressBarHalfCircle;
 exports.QRCode = QRCode;
-exports.QiwiIcon = QiwiIcon_default;
 exports.RadioButton = RadioButton;
 exports.RadioButtonBase = RadioButtonBase;
 exports.RadioGroup = RadioGroup;
 exports.RatingBadge = RatingBadge;
 exports.RatingStar = RatingStar;
 exports.RatingStars = RatingStars;
-exports.RazorpayIcon = RazorpayIcon_default;
-exports.ReactIcon = ReactIcon_default;
-exports.Reddit = reddit_default;
-exports.ReplitIcon = ReplitIcon_default;
-exports.RevolutIcon = RevolutIcon_default;
-exports.RuPayIcon = RuPayIcon_default;
-exports.SEPAIcon = SepaIcon_default;
-exports.SamsungPayIcon = SamsungPayIcon_default;
 exports.SectionDivider = SectionDivider;
 exports.Select = _Select;
-exports.ShopPayIcon = ShopPayIcon_default;
-exports.ShopeePayIcon = ShopeePayIcon_default;
-exports.Signal = signal_default;
 exports.SignupCardCombined = SignupCardCombined;
-exports.SkrillIcon = SkrillIcon_default;
 exports.Slider = Slider;
-exports.Snapchat = snapchat_default;
+exports.SocialButton = SocialButton;
 exports.SocialProofCardBrand = SocialProofCardBrand;
-exports.SofortIcon = SofortIcon_default;
 exports.StarIcon = StarIcon;
 exports.Step1CheckEmail = Step1CheckEmail;
 exports.Step1ForgotPassword = Step1ForgotPassword;
-exports.StripeIcon = StripeIcon_default;
 exports.Tag = Tag;
 exports.TagAvatar = TagAvatar;
 exports.TagGroup = TagGroup;
 exports.TagList = TagList;
 exports.TagSelect = TagSelect;
-exports.TailwindCSSIcon = TailwindCssIcon_default;
 exports.TeamSectionSimple01 = TeamSectionSimple01;
-exports.Telegram = telegram_default;
 exports.TestimonialCardBrand = TestimonialCardBrand;
 exports.TextArea = TextArea;
 exports.TextAreaBase = TextAreaBase;
 exports.ThemeProvider = ThemeProvider;
-exports.TikTok = tiktok_default;
 exports.Toggle = Toggle;
 exports.ToggleBase = ToggleBase;
 exports.Tooltip = Tooltip;
 exports.TooltipTrigger = TooltipTrigger;
-exports.Tumblr = tumblr_default;
-exports.Twitter = twitter_default;
-exports.UPIIcon = UpiIcon_default;
-exports.UnionPayIcon = UnionPayIcon_default;
-exports.UntitledLogo = UntitledLogo;
-exports.UntitledLogoMinimal = UntitledLogoMinimal;
-exports.V0Icon = V0Icon_default;
-exports.VenmoIcon = VenmoIcon_default;
-exports.VerifoneIcon = VerifoneIcon_default;
-exports.VisaIcon = VisaIcon_default;
-exports.ViteIcon = ViteIcon_default;
-exports.WeChatIcon = WeChatIcon_default;
-exports.WeChatPayIcon = WeChatPayIcon_default;
-exports.WebmoneyIcon = WebmoneyIcon_default;
-exports.WiseIcon = WiseIcon_default;
 exports.Wreath = Wreath;
-exports.X = x_default;
-exports.YandexIcon = YandexIcon_default;
-exports.YouTube = youtube_default;
-exports.ZelleIcon = ZelleIcon_default;
-exports.ZipPayIcon = ZipPayIcon_default;
 exports.cn = cn;
 exports.cx = cx;
 exports.defaultTheme = defaultTheme;
@@ -19587,7 +19219,7 @@ exports.neutralTheme = neutralTheme;
 exports.sortCx = sortCx;
 exports.styleNames = styleNames;
 exports.themeNames = themeNames;
-exports.themes = themes;
+exports.themes = themes2;
 exports.uiDensities = uiDensities;
 exports.uiStyles = uiStyles;
 exports.useBreakpoint = useBreakpoint;

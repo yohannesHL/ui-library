@@ -1,16 +1,22 @@
+# Dependencies and generated build output
 node_modules/
 storybook-static/
 *.tsbuildinfo
-.DS_Store
 dist-ssr
 examples/dist/
-*.local
-.env
 .nitro
 .tanstack
 .wrangler
 .output
 .vinxi
 __unconfig*
+
+# Local files and logs
+.DS_Store
+*.local
+*.log
+.env
+
+# Local task state
 todos.json
 mcp-todos.json
