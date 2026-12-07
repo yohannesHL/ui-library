@@ -38,9 +38,6 @@ Then install the package:
 npm install @yohanneshl/ui-library
 ```
 
-The token needs the `read:packages` permission. 
-
-
 
 ## Browse and develop
 
